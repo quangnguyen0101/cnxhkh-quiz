@@ -15,7 +15,7 @@
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const DIFF_LABELS = { easy: 'Dễ', medium: 'Trung bình', hard: 'Khó' };
   const MODE_LABELS = { practice: 'Luyện tập', exam: 'Thi thử' };
-  const ROUTES = ['home', 'practice', 'exam', 'quiz', 'result', 'handbook', 'progress'];
+  const ROUTES = ['home', 'practice', 'exam', 'quiz', 'result', 'handbook', 'map', 'progress'];
   const SOURCE_LABELS = {
     all: 'Tất cả câu hỏi',
     unmastered: 'Câu chưa nắm',
@@ -118,6 +118,8 @@
     blueprint: null,
     blueprintItems: new Map(),
     presets: [],
+    mindmap: null,
+    trees: [],
     totalQuestions: 0,
   };
 
@@ -139,6 +141,15 @@
   let redemptionOpen = false;
   let redemptionPick = new Set();
   let redemptionForId = null;
+  // Sơ đồ: mindmap & cây quyết định
+  let mapTab = 'mindmap';
+  let mapChapter = null;
+  let mapView = { scale: 1, x: 0, y: 0 };
+  let mapDrag = null;
+  let suppressMapClick = false;
+  let mapTreeId = null;
+  let mapTreeHistory = [];
+  let mapTreeNode = null;
 
   // ---------------------------------------------------------------------------
   // Lưu trữ cục bộ
@@ -605,10 +616,12 @@
   }
 
   async function loadData() {
-    const [manifest, blueprint, presetFile] = await Promise.all([
+    const [manifest, blueprint, presetFile, mindmapFile, treesFile] = await Promise.all([
       fetchJson('assets/data/chapters.json'),
       fetchJson('assets/data/blueprint.json'),
       fetchJson('assets/data/presets.json').catch(() => null),
+      fetchJson('assets/data/mindmap.json').catch(() => null),
+      fetchJson('assets/data/decision-trees.json').catch(() => null),
     ]);
     if (!manifest || !Array.isArray(manifest.chapters)) throw new Error('chapters.json không đúng định dạng.');
     if (!blueprint || !Array.isArray(blueprint.groups)) throw new Error('blueprint.json không đúng định dạng.');
@@ -640,6 +653,8 @@
     DATA.presets = (presetFile && Array.isArray(presetFile.sets) ? presetFile.sets : [])
       .map((p) => ({ ...p, qids: (p.qids || []).filter((id) => DATA.byId.has(id)) }))
       .filter((p) => p.qids.length > 0);
+    DATA.mindmap = mindmapFile && Array.isArray(mindmapFile.chapters) ? mindmapFile : null;
+    DATA.trees = treesFile && Array.isArray(treesFile.trees) ? treesFile.trees : [];
   }
 
   // ---------------------------------------------------------------------------
@@ -775,6 +790,7 @@
       case 'quiz': renderQuiz(); break;
       case 'result': renderResult(); break;
       case 'handbook': renderHandbook(); break;
+      case 'map': renderMap(); break;
       case 'progress': renderProgress(); break;
       default: renderHome();
     }
@@ -1012,7 +1028,7 @@
           <div class="hero-copy">
             <p class="eyebrow">Chủ nghĩa xã hội khoa học · SP1035</p>
             <h1 id="home-title">Ôn đúng trọng tâm.<br><em>Nắm chắc từng chương.</em></h1>
-            <p class="lead">Ngân hàng <strong>${totalQuestions} câu hỏi trắc nghiệm</strong> bám sát đề cương &amp; chuẩn đầu ra môn <strong>Chủ nghĩa xã hội khoa học</strong> (HCMUT – SP1035): gồm <strong>bộ đề HK261</strong>, đề các kì trước và câu biên soạn theo 7 chương, giải thích chi tiết. Luyện theo chương, ôn câu sai, tra sổ tay và mô phỏng <strong>bài thi cuối kỳ ${bp ? bp.totalQuestions : 40} câu / ${bp ? bp.durationMin : 50} phút</strong>.</p>
+            <p class="lead">Ngân hàng <strong>${totalQuestions} câu hỏi trắc nghiệm</strong> bám sát đề cương &amp; chuẩn đầu ra môn <strong>Chủ nghĩa xã hội khoa học</strong> (HCMUT – SP1035): gồm <strong>bộ đề HK261</strong>, đề các kì trước và câu biên soạn theo 7 chương, giải thích chi tiết. Luyện theo chương, ôn câu sai, xem mindmap &amp; cây quyết định, tra sổ tay và mô phỏng <strong>bài thi cuối kỳ ${bp ? bp.totalQuestions : 40} câu / ${bp ? bp.durationMin : 50} phút</strong>.</p>
             <div class="hero-actions">
               <button type="button" class="btn btn-primary btn-lg" data-action="go" data-route="exam">Thi cuối kỳ mô phỏng →</button>
               <button type="button" class="btn btn-ghost btn-lg" data-action="go" data-route="practice">Luyện theo chương</button>
@@ -1119,6 +1135,10 @@
               <button type="button" class="quick-card" data-action="quick-bookmarks" ${stats.bookmarks ? '' : 'disabled'}>
                 <span><strong>Câu đã đánh dấu</strong><small>${stats.bookmarks ? 'Ôn lại những câu bạn đã gắn cờ ★' : 'Đánh dấu câu hỏi khi làm bài để xem lại sau'}</small></span>
                 <span class="quick-count">${stats.bookmarks}</span>
+              </button>
+              <button type="button" class="quick-card" data-action="go" data-route="map">
+                <span><strong>Sơ đồ tri thức</strong><small>Mindmap 7 chương &amp; cây quyết định chọn đáp án trắc nghiệm</small></span>
+                <span class="quick-count">↗</span>
               </button>
               <button type="button" class="quick-card" data-action="go" data-route="handbook">
                 <span><strong>Sổ tay ôn tập</strong><small>Tóm tắt ý chính, quy tắc nhanh, cạm bẫy và thuật ngữ của 7 chương</small></span>
@@ -2983,6 +3003,399 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Sơ đồ: mindmap 7 chương & cây quyết định chọn đáp án
+  // ---------------------------------------------------------------------------
+  const MM_OVERVIEW = { w: 1000, h: 720, cx: 500, cy: 360, rx: 342, ry: 245 };
+  const MM_DETAIL = { w: 1100, h: 760, cx: 550, cy: 380, rx: 348, ry: 252 };
+
+  function mmChapterColor(id) {
+    const ch = DATA.mindmap && (DATA.mindmap.chapters || []).find((c) => c.id === Number(id));
+    return ch ? ch.color : '#5b4bf5';
+  }
+
+  function renderMindmapHtml() {
+    const mm = DATA.mindmap;
+    if (!mm || !Array.isArray(mm.chapters) || !mm.chapters.length) {
+      return '<p class="empty-state">Chưa có dữ liệu mindmap. Hãy thêm <code>assets/data/mindmap.json</code>.</p>';
+    }
+    const chapters = mm.chapters.map((c) => ({ ...c, qCount: (DATA.byChapter.get(c.id) || []).length }));
+    const active = mapChapter ? chapters.find((c) => c.id === mapChapter) : null;
+    if (mapChapter && !active) mapChapter = null;
+
+    const chips = chapters.map((c) => `<button type="button" class="mm-chip${active && active.id === c.id ? ' is-active' : ''}" style="--c:${esc(c.color)}" data-action="mm-open-chapter" data-chapter="${c.id}"><i aria-hidden="true"></i>C${c.id} · ${esc(c.short || c.title)}</button>`).join('');
+
+    const toolbar = `<div class="mm-toolbar">
+      <div class="mm-toolbar-left">
+        ${active
+          ? '<button type="button" class="btn btn-ghost btn-sm" data-action="mm-back">← Về 7 chương</button>'
+          : '<span class="mm-hint">💡 Bấm vào một chương để xem nhánh chi tiết</span>'}
+      </div>
+      <div class="mm-toolbar-right">
+        <button type="button" class="mm-tool-btn" data-action="mm-zoom-out" aria-label="Thu nhỏ" title="Thu nhỏ">−</button>
+        <span class="mm-zoom-label" aria-live="polite">100%</span>
+        <button type="button" class="mm-tool-btn" data-action="mm-zoom-in" aria-label="Phóng to" title="Phóng to">+</button>
+        <button type="button" class="mm-tool-btn mm-fit-btn" data-action="mm-fit" title="Vừa khung">⤢ Vừa khung</button>
+      </div>
+    </div>`;
+
+    let detailHead = '';
+    let canvasHtml = '';
+    if (!active) {
+      const L = MM_OVERVIEW;
+      const n = chapters.length;
+      const pos = chapters.map((c, i) => {
+        const a = ((-90 + (360 / n) * i) * Math.PI) / 180;
+        return { c, x: L.cx + L.rx * Math.cos(a), y: L.cy + L.ry * Math.sin(a) };
+      });
+      const paths = pos.map(({ c, x, y }) => `<path d="M ${L.cx} ${L.cy} C ${((L.cx + x) / 2).toFixed(1)} ${L.cy}, ${((L.cx + x) / 2).toFixed(1)} ${y.toFixed(1)}, ${x.toFixed(1)} ${y.toFixed(1)}" stroke="${esc(c.color)}"/>`).join('');
+      const nodes = pos.map(({ c, x, y }) => `<button type="button" class="mm-node" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;--c:${esc(c.color)}" data-action="mm-open-chapter" data-chapter="${c.id}" aria-label="Mở mindmap Chương ${c.id}: ${esc(c.title)}">
+          <span class="mm-node-code">C${c.id}</span>
+          <span class="mm-node-body"><strong>${esc(c.short || c.title)}</strong><small>${c.branches.length} nhánh · ${c.qCount} câu</small></span>
+        </button>`).join('');
+      canvasHtml = `<div class="mm-viewport" id="mm-viewport" tabindex="0" aria-label="Mindmap 7 chương — kéo để di chuyển, nút cộng trừ để phóng to, Ctrl + lăn chuột để zoom">
+        <div class="mm-canvas" data-w="${L.w}" data-h="${L.h}" style="width:${L.w}px;height:${L.h}px">
+          <svg class="mm-links" viewBox="0 0 ${L.w} ${L.h}" width="${L.w}" height="${L.h}" aria-hidden="true">${paths}</svg>
+          <div class="mm-root-node" style="left:${L.cx}px;top:${L.cy}px">
+            <span class="mm-root-star" aria-hidden="true">★</span>
+            <strong>CNXHKH · SP1035</strong>
+            <small>7 chương · ${DATA.totalQuestions} câu</small>
+          </div>
+          ${nodes}
+        </div>
+      </div>`;
+    } else {
+      const L = MM_DETAIL;
+      const branches = active.branches || [];
+      const n = Math.max(1, branches.length);
+      const pos = branches.map((b, i) => {
+        const a = ((-90 + (360 / n) * i) * Math.PI) / 180;
+        return { b, x: L.cx + L.rx * Math.cos(a), y: L.cy + L.ry * Math.sin(a) };
+      });
+      const paths = pos.map(({ x, y }) => `<path d="M ${L.cx} ${L.cy} C ${((L.cx + x) / 2).toFixed(1)} ${L.cy}, ${((L.cx + x) / 2).toFixed(1)} ${y.toFixed(1)}, ${x.toFixed(1)} ${y.toFixed(1)}" stroke="${esc(active.color)}"/>`).join('');
+      const cards = pos.map(({ b, x, y }) => `<div class="mm-branch-card" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;--c:${esc(active.color)}">
+          <h4>${esc(b.title)}</h4>
+          <ul>${(b.items || []).map((it) => `<li>${esc(it)}</li>`).join('')}</ul>
+        </div>`).join('');
+      detailHead = `<div class="mm-detail-head">
+        <div class="mm-detail-title">
+          <span class="mm-detail-icon" style="--c:${esc(active.color)}" aria-hidden="true">${esc(active.icon || '📘')}</span>
+          <div>
+            <p class="eyebrow" style="margin-bottom:4px">Chương ${active.id} · Mindmap chi tiết</p>
+            <h2>${esc(active.title)}</h2>
+          </div>
+        </div>
+        <div class="mm-detail-actions">
+          <button type="button" class="btn btn-accent btn-sm" data-action="mm-practice" data-chapter="${active.id}">Luyện chương ${active.id} →</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-action="mm-handbook" data-chapter="${active.id}">Mở sổ tay</button>
+        </div>
+      </div>`;
+      canvasHtml = `<div class="mm-viewport" id="mm-viewport" tabindex="0" aria-label="Mindmap chi tiết Chương ${active.id} — kéo để di chuyển, nút cộng trừ để phóng to">
+        <div class="mm-canvas" data-w="${L.w}" data-h="${L.h}" style="width:${L.w}px;height:${L.h}px">
+          <svg class="mm-links" viewBox="0 0 ${L.w} ${L.h}" width="${L.w}" height="${L.h}" aria-hidden="true">${paths}</svg>
+          <div class="mm-center-node" style="left:${L.cx}px;top:${L.cy}px;--c:${esc(active.color)}">
+            <span class="mm-center-code">C${active.id}</span>
+            <strong>${esc(active.title)}</strong>
+            <small>${branches.length} nhánh trọng tâm</small>
+          </div>
+          ${cards}
+        </div>
+      </div>`;
+    }
+
+    // Bản mobile: cây dọc dễ đọc (thay cho canvas thu nhỏ)
+    let mobileHtml = '';
+    if (active) {
+      mobileHtml = `<div class="mm-mobile mm-mobile-detail" style="--c:${esc(active.color)}">
+        ${(active.branches || []).map((b, i) => `<div class="mm-m-branch">
+          <div class="mm-m-branch-head"><span>${String(i + 1).padStart(2, '0')}</span><h4>${esc(b.title)}</h4></div>
+          <ul>${(b.items || []).map((it) => `<li>${esc(it)}</li>`).join('')}</ul>
+        </div>`).join('')}
+      </div>`;
+    } else {
+      mobileHtml = `<div class="mm-mobile mm-mobile-overview">
+        <div class="mm-m-root"><span class="mm-root-star" aria-hidden="true">★</span><div><strong>CNXHKH · SP1035</strong><small>7 chương · ${DATA.totalQuestions} câu · bấm vào chương để mở rộng</small></div></div>
+        ${chapters.map((c) => `<details class="mm-m-chapter" style="--c:${esc(c.color)}">
+          <summary><span class="mm-m-code">C${c.id}</span><span class="mm-m-title">${esc(c.icon || '')} ${esc(c.title)}</span><small>${c.branches.length} nhánh</small></summary>
+          <div class="mm-m-branches">${(c.branches || []).map((b) => `<div class="mm-m-branch"><h4>${esc(b.title)}</h4><ul>${(b.items || []).map((it) => `<li>${esc(it)}</li>`).join('')}</ul></div>`).join('')}</div>
+        </details>`).join('')}
+      </div>`;
+    }
+
+    return `<div class="mm-wrap${active ? ' is-detail' : ''}">
+      ${detailHead}
+      ${toolbar}
+      ${canvasHtml}
+      ${mobileHtml}
+      <div class="mm-chips" aria-label="Chọn nhanh chương">${chips}</div>
+    </div>`;
+  }
+
+  function applyMindmapTransform() {
+    const canvas = document.querySelector('.mm-canvas');
+    if (!canvas) return;
+    canvas.style.transform = `translate(${mapView.x.toFixed(1)}px, ${mapView.y.toFixed(1)}px) scale(${mapView.scale.toFixed(3)})`;
+    const label = document.querySelector('.mm-zoom-label');
+    if (label) label.textContent = `${Math.round(mapView.scale * 100)}%`;
+  }
+
+  function fitMindmap() {
+    const vp = document.querySelector('.mm-viewport');
+    const canvas = vp ? vp.querySelector('.mm-canvas') : null;
+    if (!vp || !canvas) return;
+    const W = Number(canvas.dataset.w) || 1000;
+    const H = Number(canvas.dataset.h) || 720;
+    const vw = vp.clientWidth || 1;
+    const vh = vp.clientHeight || 1;
+    const s = Math.max(0.35, Math.min(1.12, Math.min(vw / W, vh / H) * 0.97));
+    mapView = { scale: s, x: (vw - W * s) / 2, y: (vh - H * s) / 2 };
+    applyMindmapTransform();
+  }
+
+  function zoomMindmap(factor, clientX, clientY) {
+    const vp = document.querySelector('.mm-viewport');
+    if (!vp) return;
+    const rect = vp.getBoundingClientRect();
+    const px = clientX != null ? clientX - rect.left : vp.clientWidth / 2;
+    const py = clientY != null ? clientY - rect.top : vp.clientHeight / 2;
+    const next = Math.max(0.35, Math.min(2.4, mapView.scale * factor));
+    const k = next / mapView.scale;
+    mapView.x = px - (px - mapView.x) * k;
+    mapView.y = py - (py - mapView.y) * k;
+    mapView.scale = next;
+    applyMindmapTransform();
+  }
+
+  function setupMindmapCanvas() {
+    const vp = document.querySelector('.mm-viewport');
+    if (!vp) return;
+    fitMindmap();
+    vp.addEventListener('pointerdown', (e) => {
+      if (e.button !== undefined && e.button !== 0) return;
+      mapDrag = { id: e.pointerId, sx: e.clientX, sy: e.clientY, ox: mapView.x, oy: mapView.y, moved: false };
+      try { vp.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    });
+    vp.addEventListener('pointermove', (e) => {
+      if (!mapDrag || mapDrag.id !== e.pointerId) return;
+      const dx = e.clientX - mapDrag.sx;
+      const dy = e.clientY - mapDrag.sy;
+      if (!mapDrag.moved && Math.hypot(dx, dy) < 5) return;
+      mapDrag.moved = true;
+      vp.classList.add('is-dragging');
+      mapView.x = mapDrag.ox + dx;
+      mapView.y = mapDrag.oy + dy;
+      applyMindmapTransform();
+    });
+    const endDrag = (e) => {
+      if (!mapDrag || (e.pointerId !== undefined && mapDrag.id !== e.pointerId)) return;
+      const moved = mapDrag.moved;
+      mapDrag = null;
+      vp.classList.remove('is-dragging');
+      if (moved) {
+        suppressMapClick = true;
+        setTimeout(() => { suppressMapClick = false; }, 160);
+      }
+    };
+    vp.addEventListener('pointerup', endDrag);
+    vp.addEventListener('pointercancel', endDrag);
+    vp.addEventListener('wheel', (e) => {
+      if (!(e.ctrlKey || e.metaKey)) return;
+      e.preventDefault();
+      zoomMindmap(e.deltaY > 0 ? 0.9 : 1.1, e.clientX, e.clientY);
+    }, { passive: false });
+  }
+
+  function renderTreeHtml() {
+    const trees = DATA.trees || [];
+    if (!trees.length) {
+      return '<p class="empty-state">Chưa có dữ liệu cây quyết định. Hãy thêm <code>assets/data/decision-trees.json</code>.</p>';
+    }
+    let tree = trees.find((t) => t.id === mapTreeId) || trees[0];
+    if (mapTreeId !== tree.id) {
+      mapTreeId = tree.id;
+      mapTreeNode = tree.start;
+      mapTreeHistory = [];
+    }
+    if (!mapTreeNode || !tree.nodes || !tree.nodes[mapTreeNode]) mapTreeNode = tree.start;
+    const node = (tree.nodes && tree.nodes[mapTreeNode]) || tree.nodes[tree.start];
+
+    const pickHtml = trees.map((t) => `<button type="button" class="tree-pick${t.id === tree.id ? ' is-active' : ''}" data-action="tree-select" data-tree="${esc(t.id)}">
+        <span class="tp-icon" aria-hidden="true">${esc(t.icon || '🌳')}</span>
+        <span class="tp-body"><strong>${esc(t.title)}</strong><small>${esc(t.chapterLabel || '')} · ${esc(t.subtitle || '')}</small></span>
+      </button>`).join('');
+
+    const pathHtml = mapTreeHistory.length
+      ? `<div class="tree-path" aria-label="Các lựa chọn đã đi qua">
+          <span class="tree-path-start">Bắt đầu</span>
+          ${mapTreeHistory.map((h) => `<span class="tree-path-arrow" aria-hidden="true">→</span><span class="tree-path-step" title="${esc(h.choice)}">${esc(h.choice)}</span>`).join('')}
+        </div>`
+      : '';
+
+    let stageHtml = '';
+    if (node.type === 'question') {
+      stageHtml = `<div class="tree-node tree-question">
+        <span class="tree-step-badge">Bước ${mapTreeHistory.length + 1}</span>
+        <h3 class="tree-question-text">${esc(node.text)}</h3>
+        ${node.hint ? `<p class="tree-hint"><span aria-hidden="true">💡</span> ${esc(node.hint)}</p>` : ''}
+        <div class="tree-options" role="group" aria-label="Các nhánh quyết định">
+          ${(node.options || []).map((o, i) => `<button type="button" class="tree-option" data-action="tree-choose" data-next="${esc(o.next)}" data-label="${esc(o.label)}">
+            <span class="tree-option-key" aria-hidden="true">${i + 1}</span>
+            <span class="tree-option-label">${esc(o.label)}</span>
+            <span class="tree-option-arrow" aria-hidden="true">→</span>
+          </button>`).join('')}
+        </div>
+        <div class="tree-node-actions">
+          ${mapTreeHistory.length ? '<button type="button" class="btn btn-ghost btn-sm" data-action="tree-back">← Quay lại bước trước</button>' : ''}
+          <button type="button" class="btn btn-ghost btn-sm" data-action="tree-restart">↺ Làm lại từ đầu</button>
+        </div>
+      </div>`;
+    } else {
+      const ch = node.chapter ? chapterById(node.chapter) : null;
+      const color = node.chapter ? mmChapterColor(node.chapter) : '#5b4bf5';
+      const practiceBtns = [];
+      if (node.chapter) {
+        practiceBtns.push(`<button type="button" class="btn btn-accent btn-sm" data-action="tree-practice" data-chapter="${node.chapter}">Luyện chương ${node.chapter} →</button>`);
+      } else if (Array.isArray(tree.practiceChapters) && tree.practiceChapters.length) {
+        practiceBtns.push(`<button type="button" class="btn btn-accent btn-sm" data-action="tree-practice-list" data-chapters="${tree.practiceChapters.join(',')}">Luyện chương ${tree.practiceChapters.join(' + ')} →</button>`);
+      }
+      stageHtml = `<div class="tree-node tree-result" style="--c:${esc(color)}">
+        <div class="tree-result-badge"><span aria-hidden="true">✅</span> Kết luận${ch ? ` · Chương ${ch.number}` : ''}</div>
+        <h3 class="tree-result-title">${esc(node.title)}</h3>
+        <p class="tree-result-summary">${esc(node.summary)}</p>
+        ${Array.isArray(node.tips) && node.tips.length ? `<ul class="tree-tips">${node.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+        ${node.memory ? `<div class="tree-memory"><span class="tree-memory-icon" aria-hidden="true">🧠</span><div><small>Mẹo nhớ</small><strong>${esc(node.memory)}</strong></div></div>` : ''}
+        <div class="tree-result-actions">
+          ${practiceBtns.join('')}
+          <button type="button" class="btn btn-primary btn-sm" data-action="tree-restart">↺ Làm lại cây này</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-action="map-go-handbook"${node.chapter ? ` data-chapter="${node.chapter}"` : ''}>Mở sổ tay${node.chapter ? ` chương ${node.chapter}` : ''}</button>
+        </div>
+      </div>`;
+    }
+
+    return `<div class="tree-layout">
+      <aside class="tree-side" aria-label="Danh sách cây quyết định">
+        <p class="tree-side-title">Chọn cây quyết định</p>
+        <div class="tree-pick-list">${pickHtml}</div>
+      </aside>
+      <section class="tree-main">
+        <div class="tree-head">
+          <span class="tree-icon" aria-hidden="true">${esc(tree.icon || '🌳')}</span>
+          <div>
+            <p class="eyebrow" style="margin-bottom:4px">${esc(tree.chapterLabel || 'Cây quyết định')} · Cây quyết định</p>
+            <h2>${esc(tree.title)}</h2>
+            <p>${esc(tree.subtitle || '')}</p>
+          </div>
+        </div>
+        ${pathHtml}
+        ${stageHtml}
+        <p class="tree-footnote">Cây quyết định là khung tư duy luyện phản xạ chọn đáp án — luôn đối chiếu lại với sổ tay và phần giải thích từng câu.</p>
+      </section>
+    </div>`;
+  }
+
+  function renderMap() {
+    const view = $('#view-map');
+    if (!view) return;
+    view.innerHTML = `
+      <div class="view-inner map-shell">
+        <header class="page-head map-head">
+          <p class="eyebrow">Sơ đồ ôn tập</p>
+          <h1 id="map-title" class="page-title">Bản đồ tri thức &amp; Cây quyết định</h1>
+          <p class="page-lead">Nhìn toàn cảnh 7 chương bằng mindmap tương tác, rồi dùng cây quyết định để chọn đúng đáp án khi gặp câu hỏi dễ nhầm.</p>
+        </header>
+        <div class="map-tabs" role="tablist" aria-label="Chọn chế độ xem">
+          <button type="button" role="tab" class="map-tab${mapTab === 'mindmap' ? ' is-active' : ''}" aria-selected="${mapTab === 'mindmap'}" data-map-tab="mindmap"><span aria-hidden="true">🕸️</span> Mindmap 7 chương</button>
+          <button type="button" role="tab" class="map-tab${mapTab === 'tree' ? ' is-active' : ''}" aria-selected="${mapTab === 'tree'}" data-map-tab="tree"><span aria-hidden="true">🌳</span> Cây quyết định chọn đáp án</button>
+        </div>
+        <div id="map-panel" class="map-panel">${mapTab === 'mindmap' ? renderMindmapHtml() : renderTreeHtml()}</div>
+      </div>`;
+    if (mapTab === 'mindmap') setupMindmapCanvas();
+  }
+
+  function bindMapEvents() {
+    const view = $('#view-map');
+    if (!view) return;
+    view.addEventListener('click', (e) => {
+      const tabBtn = e.target.closest('[data-map-tab]');
+      if (tabBtn) {
+        mapTab = tabBtn.dataset.mapTab;
+        mapView = { scale: 1, x: 0, y: 0 };
+        renderMap();
+        return;
+      }
+      const btn = e.target.closest('[data-action]');
+      if (!btn || btn.disabled) return;
+      const action = btn.dataset.action;
+      if (action === 'mm-open-chapter') {
+        if (suppressMapClick) { suppressMapClick = false; return; }
+        mapChapter = Number(btn.dataset.chapter);
+        mapView = { scale: 1, x: 0, y: 0 };
+        renderMap();
+        return;
+      }
+      if (action === 'mm-back') { mapChapter = null; mapView = { scale: 1, x: 0, y: 0 }; renderMap(); return; }
+      if (action === 'mm-zoom-in') { zoomMindmap(1.18); return; }
+      if (action === 'mm-zoom-out') { zoomMindmap(1 / 1.18); return; }
+      if (action === 'mm-fit') { fitMindmap(); return; }
+      if (action === 'mm-practice') {
+        const chId = Number(btn.dataset.chapter);
+        quickPracticeFromPool((DATA.byChapter.get(chId) || []).slice(), 'all');
+        return;
+      }
+      if (action === 'mm-handbook' || action === 'map-go-handbook') {
+        const chId = Number(btn.dataset.chapter) || mapChapter;
+        if (chId) { handbookTab = chId; handbookQuery = ''; }
+        navigate('handbook');
+        return;
+      }
+      if (action === 'tree-select') {
+        mapTreeId = btn.dataset.tree;
+        const tree = DATA.trees.find((t) => t.id === mapTreeId);
+        mapTreeNode = tree ? tree.start : null;
+        mapTreeHistory = [];
+        renderMap();
+        return;
+      }
+      if (action === 'tree-choose') {
+        const next = btn.dataset.next;
+        if (!next) return;
+        mapTreeHistory.push({ from: mapTreeNode, choice: btn.dataset.label || '' });
+        mapTreeNode = next;
+        renderMap();
+        return;
+      }
+      if (action === 'tree-back') {
+        const last = mapTreeHistory.pop();
+        if (last) mapTreeNode = last.from;
+        renderMap();
+        return;
+      }
+      if (action === 'tree-restart') {
+        const tree = DATA.trees.find((t) => t.id === mapTreeId);
+        mapTreeNode = tree ? tree.start : null;
+        mapTreeHistory = [];
+        renderMap();
+        return;
+      }
+      if (action === 'tree-practice') {
+        const chId = Number(btn.dataset.chapter);
+        quickPracticeFromPool((DATA.byChapter.get(chId) || []).slice(), 'all');
+        return;
+      }
+      if (action === 'tree-practice-list') {
+        const ids = String(btn.dataset.chapters || '').split(',').map(Number).filter(Boolean);
+        const pool = ids.flatMap((id) => DATA.byChapter.get(id) || []);
+        quickPracticeFromPool(pool, 'all');
+      }
+    });
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      if (currentRoute !== 'map' || mapTab !== 'mindmap') return;
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => fitMindmap(), 150);
+    });
+  }
+
+  // ---------------------------------------------------------------------------
   // Tiến độ
   // ---------------------------------------------------------------------------
   function renderProgress() {
@@ -3195,6 +3608,7 @@
     bindQuizEvents();
     bindResultEvents();
     bindHandbookEvents();
+    bindMapEvents();
     bindProgressEvents();
     bindKeyboard();
 

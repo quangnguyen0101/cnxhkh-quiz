@@ -4,6 +4,7 @@ Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP103
 
 - 🌐 **Học trực tuyến (GitHub Pages):** <https://quangnguyen0101.github.io/cnxhkh-quiz/> · **Mã nguồn:** <https://github.com/quangnguyen0101/cnxhkh-quiz>
 - 🎮 **Lớp trò chơi hoá (Aurora Arcade):** điểm số, chuỗi đúng 🔥, xếp hạng S+ → F, 7 **vật phẩm hỗ trợ** (2x, 50-50, Power Play, Streak Saver, Time Freeze, Eraser, Supersonic), **cứu trợ câu sai** để gỡ điểm và xem lại toàn bộ bài làm.
+- 🧠 **Sơ đồ tri thức:** **mindmap tương tác 7 chương** (35 nhánh – 118 ý chính, kéo/thu phóng, bấm chương xem chi tiết) và **7 cây quyết định chọn đáp án** (quy trình tổng quát + phân biệt khái niệm từng chương, 26 câu hỏi – 55 kết luận), kèm nút luyện ngay chương tương ứng.
 
 - 🎯 **Thi cuối kỳ mô phỏng:** 40 câu / 50 phút, bốc ngẫu nhiên đúng số câu theo ma trận CĐR 7 chương (tỉ lệ giờ lý thuyết), không hiện đáp án khi làm, hết giờ tự nộp.
 - 📝 **Bộ đề HK261 gốc:** 3 đề 20 câu / 25 phút (Chương 1+2, 3+4+5, 6+7) — thi tính giờ hoặc luyện có giải thích. Phần *Giới thiệu môn học* (không nằm trong đề thi cuối kỳ) đã được lược khỏi phạm vi ôn tập.
@@ -26,6 +27,7 @@ Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP103
 | **Trò chơi hoá** | Điểm ⭐, chuỗi đúng 🔥, xếp hạng, 7 vật phẩm hỗ trợ ngẫu nhiên (xem bảng bên dưới). Trong chế độ thi, đáp án được **chốt** khi chuyển câu; kết quả có thống kê điểm, chuỗi dài nhất và vật phẩm đã dùng. |
 | **Cứu trợ câu sai** | Sau khi nộp bài, chọn tối đa 5 câu sai/bỏ trống để làm lại: mỗi câu đúng gỡ +50 điểm và +50% tỷ lệ ước tính cho câu đó, cải thiện xếp hạng hiển thị (không thay đổi kết quả chính thức của lượt gốc). |
 | **Xem lại bài làm** | Danh sách từng câu kèm đáp án đúng, phương án bạn chọn, giải thích chi tiết và nguồn câu; lọc tất cả / sai – bỏ trống / đúng; câu sai mở sẵn. |
+| **Sơ đồ tri thức** | **Mindmap 7 chương** tương tác (toàn cảnh → chi tiết từng chương, kéo để di chuyển, nút zoom / Ctrl + lăn chuột, tự chuyển cây dọc trên điện thoại) và **cây quyết định chọn đáp án** (7 cây, chọn nhánh từng bước, xem lại đường đi, quay lại, làm lại, mở sổ tay hoặc luyện chương tương ứng). |
 | **Thi thử tự thiết kế** | Tự chọn chương, số câu (20 / 30 / 40 / 50 / tất cả), thời gian (tự động 1,25 phút/câu, 15–60 phút, không giới hạn), ngưỡng đạt 50–80%. |
 | **Sổ tay ôn tập** | Ý chính, quy tắc – mô hình, cạm bẫy & hiểu nhầm thường gặp, thuật ngữ (có tìm kiếm) cho 7 chương theo đề cương; link mở slide PDF gốc, đề cương SP1035 và bảng CĐR. |
 | **Theo dõi tiến độ** | Câu đã nắm, độ chính xác, lịch sử từng lượt làm, câu đánh dấu ★, xóa dữ liệu học tập bất cứ lúc nào. |
@@ -53,6 +55,25 @@ Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP103
 
 - **Cứu trợ (Redemption Question):** ở màn hình kết quả, chọn tối đa 5 câu sai/bỏ trống để làm lại. Mỗi câu đúng: **+50 điểm** (cộng vào điểm trò chơi) và **+50% tỷ lệ ước tính** của câu đó (ví dụ bài 20 câu: mỗi câu cứu trợ đúng +2,5% → làm tròn), giúp cải thiện **xếp hạng** (S+ ≥ 95%, S ≥ 90%, A ≥ 80%, B ≥ 70%, C ≥ 60%, D ≥ 50%, F < 50%). Điểm cứu trợ là điểm luyện tập, không thay đổi kết quả chính thức của lượt làm gốc.
 - **Xem lại (Review):** toàn bộ câu hỏi, đáp án đã chọn/đáp án đúng, giải thích và nguồn câu được hiển thị sau khi nộp bài.
+
+
+### Sơ đồ tri thức: mindmap & cây quyết định
+
+Trang **Sơ đồ** (menu `Sơ đồ`) gồm 2 chế độ:
+
+- **Mindmap 7 chương** (`assets/data/mindmap.json`):
+  - *Toàn cảnh:* 7 chương xếp quanh tâm CNXHKH, mỗi chương một màu (khớp màu blueprint) kèm số nhánh và số câu.
+  - *Chi tiết:* bấm một chương (hoặc chip bên dưới) để xem 5 nhánh trọng tâm và 118 ý chính; nút **Luyện chương N →** mở ngay bộ luyện tập chương đó, **Mở sổ tay** chuyển sang lý thuyết chương.
+  - *Điều khiển:* kéo để di chuyển, nút `+` / `−` / `Vừa khung`, `Ctrl + lăn chuột` để zoom (trên điện thoại tự chuyển thành cây dọc dạng accordion để đọc rõ).
+- **Cây quyết định chọn đáp án** (`assets/data/decision-trees.json`) — 7 cây:
+  1. **Quy trình chọn đáp án trắc nghiệm** (tổng quát: khái niệm / so sánh / tình huống / từ phủ định).
+  2. **Chương 1–2:** CNXHKH hay GCCN?
+  3. **Chương 3:** CNXH – thời kỳ quá độ – Việt Nam – sức sống CNTB.
+  4. **Chương 4:** dân chủ XHCN hay nhà nước XHCN / nhà nước pháp quyền.
+  5. **Chương 5:** cơ cấu XH-GC hay liên minh (kinh tế – chính trị – văn hóa; lực lượng ở VN).
+  6. **Chương 6:** dân tộc hay tôn giáo (Cương lĩnh dân tộc, tín ngưỡng – tôn giáo – mê tín, chính sách).
+  7. **Chương 7:** gia đình (chức năng, cơ sở, biến đổi, phương hướng).
+  - Mỗi bước chọn nhánh sẽ hiện câu hỏi tiếp theo; đường đi được ghi lại bằng breadcrumb; kết luận gồm tóm tắt, các gạch đầu dòng cần nhớ và **mẹo nhớ**; có nút quay lại / làm lại, mở sổ tay hoặc **luyện ngay chương** liên quan.
 
 ### Ma trận đề thi cuối kỳ mô phỏng & độ phủ ngân hàng
 
@@ -114,6 +135,8 @@ on-tap-cnxhkh/
 │       ├── chapters.json             # Danh sách 7 chương theo đề cương
 │       ├── blueprint.json            # Ma trận đề thi cuối kỳ (40 câu / 50 phút / 26 mục tiêu CĐR)
 │       ├── presets.json              # 3 bộ đề HK261 gốc
+│       ├── mindmap.json              # Dữ liệu mindmap 7 chương (35 nhánh, 118 ý chính)
+│       ├── decision-trees.json       # 7 cây quyết định chọn đáp án (26 câu hỏi, 55 kết luận)
 │       ├── questions/ch01.json … ch07.json
 │       └── handbook/ch01.json … ch07.json
 ├── materials/                        # Slide bài giảng PDF 7 chương + đề cương + CĐR
@@ -191,7 +214,7 @@ Muốn xóa: vào **Tiến độ → Xóa toàn bộ dữ liệu học tập** (
 1. **Làm thử bộ đề HK261 (Chương 1+2 → 3+4+5 → 6+7)** ở chế độ *Thi tính giờ* để làm quen đề và định vị chương yếu. Xem lại câu sai ngay sau khi nộp.
 2. **Luyện theo chương yếu**: chọn chương đó, nguồn câu *“Câu chưa nắm”* hoặc *“Câu sai gần nhất”* — mỗi câu được chấm ngay kèm giải thích. Chú ý các câu có nhãn nguồn `Biên soạn`/`Quiz chương` nếu muốn ôn sâu phần ngân hàng gốc còn thiếu.
 3. **Đọc Sổ tay** phần *Cạm bẫy & hiểu nhầm thường gặp* của các chương hay sai (đặc biệt C3, C4, C6, C7); ghi nhớ các mẹo nhớ (3 nội dung SMLS, 4 nguyên tắc tôn giáo, 4 chức năng gia đình…).
-4. **Thi cuối kỳ mô phỏng 40 câu / 50 phút** ít nhất 2–3 lần; mỗi lần xem bảng điểm theo CĐR để biết mục nào còn hổng. Dùng *“Luyện lại câu sai”* sau mỗi đề.
+4. **Thi cuối kỳ mô phỏng 40 câu / 50 phút** ít nhất 2–3 lần; mỗi lần xem bảng điểm theo CĐR để biết mục nào còn hổng. Dùng *“Luyện lại câu sai”* sau mỗi đề, và mở **Sơ đồ → Cây quyết định** cho chương hay nhầm trước khi làm lại các câu đó.
 5. **Trước ngày thi:** lướt *Câu đã đánh dấu ★*, *Câu sai gần nhất* và sổ tay; làm lại một bộ đề HK261 với áp lực thời gian 25 phút/20 câu.
 
 Mẹo làm bài trắc nghiệm: đọc kỹ từ phủ định (“KHÔNG”, “chưa đúng”), loại phương án chứa từ tuyệt đối khi câu hỏi mang tính khái quát, chú ý các cặp dễ nhầm (dân chủ XHCN vs. dân chủ tư sản; quá độ trực tiếp vs. gián tiếp; tín ngưỡng vs. tôn giáo vs. mê tín dị đoan; CNXH vs. CNC).

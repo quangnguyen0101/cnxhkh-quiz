@@ -297,6 +297,69 @@ if (presets) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Kiểm tra sơ đồ: mindmap.json & decision-trees.json
+// ---------------------------------------------------------------------------
+const mindmapFile = readJson('assets/data/mindmap.json');
+if (mindmapFile) {
+  if (!mindmapFile.root || !mindmapFile.root.label) err('mindmap.json: thiếu root.label.');
+  if (!Array.isArray(mindmapFile.chapters) || mindmapFile.chapters.length === 0) err('mindmap.json: thiếu mảng chapters.');
+  else {
+    const expectedIds = (manifest.chapters || []).filter((c) => c.status === 'available').map((c) => c.id).sort((a, b) => a - b);
+    const gotIds = mindmapFile.chapters.map((c) => c.id).sort((a, b) => a - b);
+    if (JSON.stringify(expectedIds) !== JSON.stringify(gotIds)) err(`mindmap.json: danh sách chương (${gotIds.join(',')}) không khớp chapters.json (${expectedIds.join(',')}).`);
+    let branchCount = 0, leafCount = 0;
+    for (const c of mindmapFile.chapters) {
+      if (!c.title || !/^#[0-9a-f]{6}$/i.test(c.color || '')) err(`mindmap.json: chương ${c.id} thiếu title hoặc color dạng #rrggbb.`);
+      if (!Array.isArray(c.branches) || c.branches.length === 0) err(`mindmap.json: chương ${c.id} chưa có branches.`);
+      for (const [bi, b] of (c.branches || []).entries()) {
+        if (!b.title || !Array.isArray(b.items) || b.items.length === 0) err(`mindmap.json: chương ${c.id} nhánh #${bi + 1} thiếu title/items.`);
+        branchCount += 1; leafCount += (b.items || []).length;
+      }
+    }
+    console.log(`\nMindmap: ${mindmapFile.chapters.length} chương · ${branchCount} nhánh · ${leafCount} ý chính.`);
+  }
+}
+const treesFile = readJson('assets/data/decision-trees.json');
+if (treesFile) {
+  if (!Array.isArray(treesFile.trees) || treesFile.trees.length === 0) err('decision-trees.json: thiếu mảng trees.');
+  else {
+    const ids = new Set();
+    let qCount = 0, rCount = 0;
+    for (const [ti, t] of treesFile.trees.entries()) {
+      const at = `decision-trees.json · cây #${ti + 1} (${t.id || 'không id'})`;
+      if (!t.id || ids.has(t.id)) err(`${at}: id thiếu hoặc trùng.`); ids.add(t.id);
+      if (!t.title || !t.start || !t.nodes) { err(`${at}: thiếu title/start/nodes.`); continue; }
+      if (!t.nodes[t.start]) err(`${at}: start "${t.start}" không có trong nodes.`);
+      const reachable = new Set(); const stack = [t.start];
+      while (stack.length) {
+        const nid = stack.pop();
+        if (reachable.has(nid) || !t.nodes[nid]) continue;
+        reachable.add(nid);
+        for (const o of (t.nodes[nid].options || [])) stack.push(o.next);
+      }
+      for (const [nid, n] of Object.entries(t.nodes)) {
+        if (n.type === 'question') {
+          qCount += 1;
+          if (!n.text || !Array.isArray(n.options) || n.options.length < 2) err(`${at}: câu hỏi ${nid} thiếu text/options.`);
+          for (const o of (n.options || [])) {
+            if (!o.label || !o.next) err(`${at}: lựa chọn ở ${nid} thiếu label/next.`);
+            else if (!t.nodes[o.next]) err(`${at}: ${nid} trỏ tới "${o.next}" không tồn tại.`);
+          }
+        } else if (n.type === 'result') {
+          rCount += 1;
+          if (!n.title || !n.summary || !Array.isArray(n.tips) || n.tips.length === 0) err(`${at}: kết quả ${nid} thiếu title/summary/tips.`);
+        } else {
+          err(`${at}: node ${nid} có type không hợp lệ (${n.type}).`);
+        }
+      }
+      const orphan = Object.keys(t.nodes).filter((nid) => !reachable.has(nid));
+      if (orphan.length) warn(`${at}: node không được nối tới từ start: ${orphan.join(', ')}.`);
+    }
+    console.log(`Cây quyết định: ${treesFile.trees.length} cây · ${qCount} câu hỏi · ${rCount} kết luận.`);
+  }
+}
+
 console.log(`\nTổng: ${availableChapters}/${manifest.chapters.length} chương đã mở · ${allQuestionIds.size} câu hỏi · độ khó: dễ ${difficultyCount.easy} / TB ${difficultyCount.medium} / khó ${difficultyCount.hard} · single ${typeCount.single} / multi ${typeCount.multi}`);
 console.log(`Đáp án đúng rơi vào vị trí A/B/C/D/E: ${answerPositions.join(' / ')}`);
 const totalSlots = answerPositions.reduce((a, b) => a + b, 0);

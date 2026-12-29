@@ -21,6 +21,8 @@ Script kiểm tra JSON hợp lệ, id/đề bài trùng, đáp án hợp lệ, n
 | `questions/chXX.json` | Ngân hàng câu hỏi của một chương (`01`–`07`). |
 | `handbook/chXX.json` | Sổ tay ôn tập của chương: ý chính, quy tắc/mô hình, cạm bẫy, thuật ngữ. |
 | `presets.json` | Các bộ đề gốc HK261 (3 đề 20 câu: Chương 1+2, 3+4+5, 6+7) để thi tính giờ hoặc luyện tập. |
+| `mindmap.json` | Dữ liệu mindmap 7 chương: tâm, màu chương, các nhánh trọng tâm và ý chính. |
+| `decision-trees.json` | Các cây quyết định chọn đáp án: câu hỏi, nhánh rẽ và kết luận (tiêu đề, tóm tắt, tips, mẹo nhớ). |
 
 > `XX` trong tên file phải trùng với `id` chương trong `chapters.json`. Trong code, `id` chương dùng để nối câu hỏi với chương. Phần *Giới thiệu môn học* (đề HK261) không nằm trong đề thi cuối kỳ nên không đưa vào ngân hàng ôn tập.
 
@@ -156,7 +158,79 @@ Mỗi phần tử `sets` là một bộ đề gốc: `qids` là danh sách id c�
 
 ---
 
-## 7. Dữ liệu học tập được lưu ở đâu?
+
+---
+
+## 7. `mindmap.json`
+
+```json
+{
+  "root": { "label": "CNXHKH · SP1035", "sub": "7 chương · 266 câu · 26 mục tiêu CĐR" },
+  "chapters": [
+    {
+      "id": 4,
+      "code": "C4",
+      "title": "Dân chủ & Nhà nước XHCN",
+      "short": "Dân chủ – Nhà nước",
+      "color": "#f59e0b",
+      "icon": "🏛️",
+      "branches": [
+        { "title": "Tên nhánh trọng tâm", "items": ["Ý chính 1…", "Ý chính 2…"] }
+      ]
+    }
+  ]
+}
+```
+
+- `id` phải khớp với `chapters.json`; validator kiểm tra đủ 7 chương.
+- `color` dạng `#rrggbb` (dùng cho đường nối, badge và nền node trung tâm); `short` hiển thị trên node toàn cảnh; mỗi chương nên có 4–6 `branches`, mỗi nhánh 2–5 `items` ngắn gọn.
+
+## 8. `decision-trees.json`
+
+```json
+{
+  "trees": [
+    {
+      "id": "c3",
+      "chapter": 3,
+      "chapterLabel": "Chương 3",
+      "icon": "🌅",
+      "title": "CNXH – Thời kỳ quá độ – Việt Nam",
+      "subtitle": "Chọn đúng khái niệm và giai đoạn trong Chương 3",
+      "practiceChapters": [3],
+      "start": "n_start",
+      "nodes": {
+        "n_start": {
+          "type": "question",
+          "text": "Câu hỏi tại nút hiện tại…",
+          "hint": "Gợi ý suy luận (không bắt buộc).",
+          "options": [
+            { "label": "Nhánh trả lời 1", "next": "r_a" },
+            { "label": "Nhánh trả lời 2", "next": "n_tiep" }
+          ]
+        },
+        "r_a": {
+          "type": "result",
+          "title": "Kết luận: …",
+          "summary": "Tóm tắt kiến thức chuẩn…",
+          "tips": ["Điểm cần nhớ 1…", "Điểm cần nhớ 2…"],
+          "memory": "Mẹo nhớ ngắn",
+          "chapter": 3
+        }
+      }
+    }
+  ]
+}
+```
+
+- `start`: node bắt đầu; mọi `options[].next` phải trỏ tới node tồn tại (validator kiểm tra + cảnh báo node mồ côi).
+- Node `type: "question"` cần `text`, `options` (≥ 2 lựa chọn `label` + `next`), có thể thêm `hint`.
+- Node `type: "result"` cần `title`, `summary`, `tips` (≥ 1); nên thêm `memory` và `chapter` để hiện nút **Luyện chương N →** + **Mở sổ tay**.
+- Cây có `practiceChapters` sẽ hiện nút luyện nhiều chương (ví dụ `[1, 2]` cho Chương 1–2).
+
+---
+
+## 9. Dữ liệu học tập được lưu ở đâu?
 
 Tất cả nằm trong **localStorage / sessionStorage** của trình duyệt (không có máy chủ, không thu thập dữ liệu cá nhân):
 

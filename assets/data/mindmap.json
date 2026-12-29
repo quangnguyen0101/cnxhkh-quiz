@@ -1,0 +1,372 @@
+{
+  "updated": "2026-12-29",
+  "root": {
+    "label": "CNXHKH · SP1035",
+    "sub": "7 chương · 266 câu · 26 mục tiêu CĐR"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "code": "C1",
+      "title": "Nhập môn CNXHKH",
+      "short": "Nhập môn",
+      "color": "#5b4bf5",
+      "icon": "📘",
+      "branches": [
+        {
+          "title": "Hoàn cảnh ra đời",
+          "items": [
+            "KT–XH: đại công nghiệp TBCN phát triển, GCCN trưởng thành",
+            "Tư tưởng – lý luận: Triết học cổ điển Đức, KTCT cổ điển Anh, CNXH không tưởng Pháp",
+            "KHTN: bảo toàn & chuyển hóa năng lượng, học thuyết tế bào, thuyết tiến hóa"
+          ]
+        },
+        {
+          "title": "C. Mác – Ph. Ăngghen",
+          "items": [
+            "Hai phát kiến vĩ đại: chủ nghĩa duy vật lịch sử + học thuyết giá trị thặng dư",
+            "Đưa chủ nghĩa xã hội từ không tưởng trở thành khoa học",
+            "Tuyên ngôn Đảng Cộng sản (2/1848): cương lĩnh chính trị, kim chỉ nam hành động"
+          ]
+        },
+        {
+          "title": "Các giai đoạn phát triển",
+          "items": [
+            "1848–1895: C. Mác và Ph. Ăngghen sáng lập, phát triển",
+            "1895–1924: V.I. Lênin bảo vệ, phát triển trong chủ nghĩa đế quốc",
+            "1924 đến nay: các Đảng Cộng sản vận dụng, bổ sung; từ 1986 Việt Nam đổi mới"
+          ]
+        },
+        {
+          "title": "Đối tượng & phương pháp",
+          "items": [
+            "Đối tượng: quy luật, tính quy luật chính trị – xã hội của quá trình phát sinh, hình thành, phát triển hình thái KT–XH cộng sản chủ nghĩa",
+            "Phương pháp luận chung: chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+            "Đặc trưng: kết hợp lôgíc và lịch sử; ngoài ra so sánh, phân tích – tổng hợp…"
+          ]
+        },
+        {
+          "title": "Ý nghĩa & giá trị",
+          "items": [
+            "Nhận thức: cung cấp triết lý khoa học về xã hội, hiểu đúng bản chất",
+            "Thực tiễn: hướng dẫn hành động cách mạng, xây dựng CNXH",
+            "Phương pháp luận: công cụ phân tích; giáo dục tư duy khoa học, yêu nước",
+            "Nghĩa rộng = chủ nghĩa Mác – Lênin; nghĩa hẹp = một trong ba bộ phận hợp thành"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "code": "C2",
+      "title": "Sứ mệnh lịch sử của GCCN",
+      "short": "Sứ mệnh GCCN",
+      "color": "#0d9f9d",
+      "icon": "🛠️",
+      "branches": [
+        {
+          "title": "Khái niệm GCCN",
+          "items": [
+            "KT–XH: không sở hữu TLSX chủ yếu, bán sức lao động, làm thuê, tạo giá trị thặng dư",
+            "Chính trị – xã hội: giai cấp lãnh đạo cách mạng, sản phẩm của nền đại công nghiệp",
+            "Đặc điểm: lao động phương thức công nghiệp, tổ chức – kỷ luật, xu hướng trí tuệ hóa"
+          ]
+        },
+        {
+          "title": "Nội dung sứ mệnh lịch sử",
+          "items": [
+            "Kinh tế: xóa bỏ chế độ tư hữu TLSX, xây dựng QHSX mới, CNH–HĐH",
+            "Chính trị – xã hội: giành chính quyền, xây dựng nhà nước kiểu mới, phát huy dân chủ XHCN",
+            "Văn hóa – tư tưởng: xây dựng nền văn hóa mới, đấu tranh chống hệ tư tưởng tư sản"
+          ]
+        },
+        {
+          "title": "Điều kiện khách quan",
+          "items": [
+            "Địa vị kinh tế – xã hội của GCCN trong QHSX tư bản chủ nghĩa",
+            "Mâu thuẫn cơ bản: LLSX xã hội hóa ngày càng cao vs chiếm hữu tư nhân TBCN",
+            "Sứ mệnh lịch sử do quy luật khách quan quy định, không do chủ quan định ra"
+          ]
+        },
+        {
+          "title": "Điều kiện chủ quan",
+          "items": [
+            "Đảng Cộng sản lãnh đạo — nhân tố quyết định",
+            "Liên minh công – nông – trí thức; tổ chức công đoàn",
+            "Sự trưởng thành về số lượng, chất lượng và ý thức chính trị – xã hội"
+          ]
+        },
+        {
+          "title": "GCCN Việt Nam hiện nay",
+          "items": [
+            "Ra đời muộn; đa số xuất thân từ nông dân và tầng lớp lao động khác",
+            "Tập trung ở thành phố, khu công nghiệp; truyền thống yêu nước, gắn bó nông dân",
+            "Đảng Cộng sản Việt Nam lãnh đạo; tiên phong CNH–HĐH, hội nhập",
+            "Yêu cầu hàng đầu: nâng cao chất lượng nguồn nhân lực; phản bác quan điểm xuyên tạc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "code": "C3",
+      "title": "CNXH & thời kỳ quá độ",
+      "short": "CNXH & TKQĐ",
+      "color": "#ff6b4a",
+      "icon": "🌅",
+      "branches": [
+        {
+          "title": "CNXH – giai đoạn đầu HTKT-XH CSCN",
+          "items": [
+            "Ra đời từ đại công nghiệp TBCN; là giai đoạn thấp của hình thái cộng sản chủ nghĩa",
+            "Đặc trưng: nhân dân làm chủ, nhà nước kiểu mới, kinh tế phát triển cao, công hữu TLSX chủ yếu, phân phối theo lao động",
+            "Con người phát triển toàn diện; quan hệ hữu nghị, hợp tác quốc tế"
+          ]
+        },
+        {
+          "title": "Thời kỳ quá độ",
+          "items": [
+            "Tất yếu khách quan: cải biến cách mạng sâu sắc — “những cơn đau đẻ kéo dài”",
+            "Đặc điểm: cũ – mới đan xen, nhiều thành phần kinh tế, nhiều giai cấp tầng lớp",
+            "Hai hình thức: quá độ trực tiếp và quá độ gián tiếp"
+          ]
+        },
+        {
+          "title": "So sánh CNXH – CNC",
+          "items": [
+            "Phân phối: theo lao động (CNXH) vs theo nhu cầu (CNC)",
+            "Nhà nước còn tồn tại (CNXH) vs tiêu vong (CNC); còn giai cấp vs không còn giai cấp",
+            "Quy luật giá trị còn tác động trong giai đoạn thấp"
+          ]
+        },
+        {
+          "title": "Quá độ ở Việt Nam",
+          "items": [
+            "Bỏ qua chế độ TBCN: bỏ qua xác lập vị trí thống trị của QHSX & KTTT TBCN, tiếp thu thành tựu nhân loại",
+            "Đặc trưng CNXH VN (Cương lĩnh 2011): dân giàu, nước mạnh, dân chủ, công bằng, văn minh…",
+            "Phương hướng: Đảng lãnh đạo – Nhà nước quản lý – nhân dân làm chủ; KTTT định hướng XHCN; phát triển văn hóa – con người; hội nhập"
+          ]
+        },
+        {
+          "title": "Sức sống của CNTB hiện nay",
+          "items": [
+            "Còn sức sống nhờ tự điều chỉnh: KH–CN, toàn cầu hóa, phúc lợi xã hội",
+            "Không giải quyết được mâu thuẫn cơ bản: khủng hoảng, phân hóa giàu nghèo, xung đột",
+            "Xu hướng tất yếu đi lên CNXH không thay đổi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "code": "C4",
+      "title": "Dân chủ & Nhà nước XHCN",
+      "short": "Dân chủ – Nhà nước",
+      "color": "#f59e0b",
+      "icon": "🏛️",
+      "branches": [
+        {
+          "title": "Quan niệm dân chủ",
+          "items": [
+            "Thuật ngữ ra đời khoảng thế kỷ VII–VI TCN: demos (nhân dân) + kratos (cai trị)",
+            "Mác – Lênin: dân chủ là quyền lực thuộc về nhân dân; vừa là giá trị xã hội, vừa là hình thức nhà nước",
+            "Các nền dân chủ: nguyên thủy → chủ nô → tư sản → vô sản/XHCN (phong kiến là chuyên chế)"
+          ]
+        },
+        {
+          "title": "Dân chủ XHCN",
+          "items": [
+            "Phôi thai từ Công xã Pari (1871), xác lập từ Cách mạng Tháng Mười Nga (1917)",
+            "Bản chất: của đại đa số nhân dân lao động; GCCN lãnh đạo qua Đảng; công hữu TLSX chủ yếu; phân phối theo lao động; hệ tư tưởng Mác – Lênin chủ đạo",
+            "Vừa là mục tiêu, vừa là động lực của công cuộc xây dựng CNXH"
+          ]
+        },
+        {
+          "title": "Nhà nước XHCN",
+          "items": [
+            "Ra đời: kết quả cuộc cách mạng của GCCN và nhân dân lao động dưới sự lãnh đạo của Đảng",
+            "Bản chất: GCCN; đồng thời có tính nhân dân rộng rãi, tính dân tộc sâu sắc",
+            "Chức năng: giai cấp (chuyên chính — đầu tiên) & xã hội; đối nội – đối ngoại",
+            "Nguyên tắc: tập trung dân chủ; quản lý xã hội bằng pháp luật"
+          ]
+        },
+        {
+          "title": "Dân chủ & Nhà nước pháp quyền XHCN Việt Nam",
+          "items": [
+            "Chế độ dân chủ nhân dân xác lập sau Cách mạng Tháng Tám 1945; dân chủ trực tiếp + gián tiếp",
+            "Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân; quản lý bằng Hiến pháp & pháp luật; đặt dưới sự lãnh đạo của Đảng",
+            "Quyền lực thống nhất, có phân công, phối hợp, kiểm soát lập pháp – hành pháp – tư pháp",
+            "Quốc hội là cơ quan quyền lực nhà nước cao nhất; bầu cử từ 18 tuổi, ứng cử từ 21 tuổi (Hiến pháp 2013)"
+          ]
+        },
+        {
+          "title": "Giải pháp hiện nay",
+          "items": [
+            "Hoàn thiện thể chế KTTT định hướng XHCN; xây dựng Đảng trong sạch vững mạnh",
+            "Hoàn thiện pháp luật, cải cách hành chính – tư pháp; phòng chống tham nhũng",
+            "Phát huy dân chủ cơ sở, giám sát & phản biện xã hội, phòng ngừa tha hóa quyền lực"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "code": "C5",
+      "title": "Cơ cấu XH-GC & liên minh",
+      "short": "Cơ cấu & liên minh",
+      "color": "#ec4899",
+      "icon": "🤝",
+      "branches": [
+        {
+          "title": "Cơ cấu xã hội – giai cấp",
+          "items": [
+            "Hệ thống giai cấp, tầng lớp; xác định qua quan hệ sở hữu TLSX, vai trò tổ chức quản lý, phân phối thu nhập",
+            "Giữ vị trí trung tâm, cơ bản nhất, chi phối các loại cơ cấu xã hội khác",
+            "CNXHKH tập trung nghiên cứu cơ cấu xã hội – giai cấp"
+          ]
+        },
+        {
+          "title": "Biến đổi có tính quy luật",
+          "items": [
+            "Gắn liền và bị quy định bởi biến đổi cơ cấu kinh tế — suy đến cùng là phương thức sản xuất",
+            "Diễn ra phức tạp, đa dạng, xuất hiện tầng lớp mới; vừa hợp tác vừa đấu tranh",
+            "Xu hướng xích lại gần nhau về lợi ích, từng bước xóa bỏ bất bình đẳng"
+          ]
+        },
+        {
+          "title": "Tính tất yếu của liên minh",
+          "items": [
+            "Các giai cấp, tầng lớp có lợi ích cơ bản thống nhất (độc lập, tự do, hạnh phúc, CNXH)",
+            "GCCN cần lực lượng đồng minh; nông dân là “người bạn đồng minh tự nhiên”",
+            "Quy luật phổ biến của cách mạng XHCN; quyết định thắng lợi của đổi mới ở Việt Nam"
+          ]
+        },
+        {
+          "title": "Nội dung & nguyên tắc liên minh",
+          "items": [
+            "Nội dung kinh tế: cơ bản, quyết định nhất",
+            "Nội dung chính trị – xã hội: giữ vững lập trường GCCN, vai trò lãnh đạo của Đảng",
+            "Nội dung văn hóa – xã hội: gắn tăng trưởng kinh tế với tiến bộ, công bằng, văn hóa, con người",
+            "Nguyên tắc: bình đẳng, tự nguyện, hợp tác, cùng có lợi, kết hợp hài hòa lợi ích"
+          ]
+        },
+        {
+          "title": "Liên minh ở Việt Nam",
+          "items": [
+            "GCCN: lãnh đạo, nòng cốt; nông dân: chủ lực; trí thức: tiên phong, đòn bẩy",
+            "Đội ngũ doanh nhân, cán bộ công chức… đóng góp xây dựng đất nước",
+            "Mặt trận Tổ quốc Việt Nam: hình thức tổ chức rộng nhất (Đảng lãnh đạo, không phải thành viên)",
+            "Chính sách: bảo đảm công bằng, hài hòa lợi ích, giải quyết mâu thuẫn mới"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "code": "C6",
+      "title": "Dân tộc & Tôn giáo",
+      "short": "Dân tộc – Tôn giáo",
+      "color": "#8b5cf6",
+      "icon": "🌏",
+      "branches": [
+        {
+          "title": "Dân tộc",
+          "items": [
+            "Nghĩa rộng: quốc gia dân tộc; nghĩa hẹp: tộc người",
+            "Đặc trưng: cộng đồng ngôn ngữ, lãnh thổ, đời sống kinh tế, tâm lý – văn hóa",
+            "Các hình thức cộng đồng: thị tộc → bộ lạc → bộ tộc → dân tộc"
+          ]
+        },
+        {
+          "title": "Quan điểm Mác – Lênin về dân tộc",
+          "items": [
+            "Hai xu hướng khách quan: tách ra thành quốc gia độc lập & liên hiệp các dân tộc",
+            "Cương lĩnh dân tộc Lênin: bình đẳng; quyền tự quyết; liên hiệp công nhân các dân tộc",
+            "Liên hiệp công nhân các dân tộc là cơ sở vững chắc, sợi chỉ đỏ xuyên suốt"
+          ]
+        },
+        {
+          "title": "Dân tộc ở Việt Nam",
+          "items": [
+            "54 dân tộc; Kinh đông nhất; trình độ phát triển không đồng đều",
+            "Cư trú đan xen trên cả nước; DTTS chủ yếu ở miền núi, biên giới",
+            "Truyền thống yêu nước, đoàn kết; Đảng & Nhà nước nhất quán đại đoàn kết dân tộc",
+            "Chính sách: bình đẳng, đoàn kết, tôn trọng, giúp đỡ nhau cùng phát triển"
+          ]
+        },
+        {
+          "title": "Tôn giáo – bản chất & nguồn gốc",
+          "items": [
+            "Hình thái ý thức xã hội phản ánh hư ảo hiện thực; hiện tượng xã hội – văn hóa do con người sáng tạo",
+            "Nguồn gốc: kinh tế – xã hội, nhận thức, tâm lý",
+            "Tính chất: lịch sử, quần chúng, chính trị",
+            "Phân biệt: tín ngưỡng – tôn giáo – mê tín dị đoan"
+          ]
+        },
+        {
+          "title": "Tôn giáo ở Việt Nam & chính sách",
+          "items": [
+            "Đa dạng, đan xen tín ngưỡng bản địa với tôn giáo du nhập và nội sinh",
+            "Nguyên tắc giải quyết: tôn trọng tự do tín ngưỡng; khắc phục dần ảnh hưởng tiêu cực; phân biệt hai mặt chính trị – tư tưởng; quan điểm lịch sử cụ thể",
+            "Chính sách: tự do tín ngưỡng, tôn giáo & không tín ngưỡng; bình đẳng trước pháp luật; tách biệt tôn giáo – Nhà nước",
+            "Công tác tôn giáo là nhiệm vụ của cả hệ thống chính trị; phòng chống lợi dụng tôn giáo, dân tộc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "code": "C7",
+      "title": "Vấn đề gia đình",
+      "short": "Gia đình",
+      "color": "#10b981",
+      "icon": "🏠",
+      "branches": [
+        {
+          "title": "Khái niệm & vị trí",
+          "items": [
+            "Hình thức cộng đồng xã hội đặc biệt; cơ sở: hôn nhân, huyết thống, nuôi dưỡng, đạo đức – pháp lý",
+            "Tế bào của xã hội; tổ ấm; cầu nối giữa cá nhân và xã hội",
+            "Phân biệt với hộ gia đình (đơn vị hành chính – dân sự, thống kê)"
+          ]
+        },
+        {
+          "title": "Chức năng gia đình",
+          "items": [
+            "Tái sản xuất ra con người (quyết định mật độ dân cư, nguồn lực lao động)",
+            "Nuôi dưỡng, giáo dục con cái (xã hội hóa; kết hợp gia đình – nhà trường – xã hội)",
+            "Kinh tế và tổ chức tiêu dùng (sản xuất, tiêu dùng, tích lũy)",
+            "Thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm; bảo tồn văn hóa dân tộc"
+          ]
+        },
+        {
+          "title": "Cơ sở xây dựng gia đình trong TKQĐ",
+          "items": [
+            "Kinh tế – xã hội: xóa bỏ tư hữu TLSX, củng cố QHSX XHCN (quyết định)",
+            "Chính trị – xã hội: Nhà nước XHCN, pháp luật, chính sách xã hội, bình đẳng giới",
+            "Văn hóa: hệ giá trị văn hóa mới, nâng cao dân trí, giáo dục",
+            "Chế độ hôn nhân tiến bộ: tự nguyện, một vợ một chồng, bình đẳng, được pháp luật bảo vệ"
+          ]
+        },
+        {
+          "title": "Biến đổi của gia đình Việt Nam",
+          "items": [
+            "Quy mô – kết cấu: gia đình hạt nhân 2 thế hệ phổ biến, quy mô nhỏ dần",
+            "Chức năng: sinh đẻ chủ động hơn; kinh tế chuyển sang hàng hóa; giáo dục có phối hợp xã hội",
+            "Quan hệ: bình đẳng nam nữ hơn; nhưng rời rạc, ly hôn tăng, lối sống thực dụng",
+            "Luật Hôn nhân và Gia đình 2014: nam từ 20, nữ từ 18 tuổi; tài sản chung & riêng"
+          ]
+        },
+        {
+          "title": "Phương hướng xây dựng & phát triển",
+          "items": [
+            "Tăng cường sự lãnh đạo của Đảng, nâng cao nhận thức xã hội",
+            "Đẩy mạnh phát triển KT–XH, nâng cao đời sống vật chất – tinh thần",
+            "Kế thừa giá trị truyền thống tốt đẹp + tiếp thu tinh hoa nhân loại",
+            "Kết hợp giáo dục gia đình – nhà trường – xã hội; phòng chống bạo lực gia đình"
+          ]
+        }
+      ]
+    }
+  ]
+}
