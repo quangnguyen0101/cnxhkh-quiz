@@ -1,0 +1,400 @@
+{
+ "chapter": 7,
+ "rawCount": 24,
+ "items": [
+  {
+   "code": "C7.1",
+   "short": "Khái niệm, vị trí, chức năng của gia đình",
+   "examCount": 1,
+   "bankCount": 5,
+   "targetBank": 7,
+   "authorNew": 2
+  },
+  {
+   "code": "C7.2",
+   "short": "Cơ sở xây dựng gia đình trong TKQĐ",
+   "examCount": 1,
+   "bankCount": 7,
+   "targetBank": 6,
+   "authorNew": 0
+  },
+  {
+   "code": "C7.3",
+   "short": "Sự biến đổi của gia đình Việt Nam trong TKQĐ",
+   "examCount": 2,
+   "bankCount": 5,
+   "targetBank": 8,
+   "authorNew": 3
+  },
+  {
+   "code": "C7.4",
+   "short": "Phương hướng xây dựng & phát triển gia đình Việt Nam",
+   "examCount": 1,
+   "bankCount": 7,
+   "targetBank": 6,
+   "authorNew": 0
+  }
+ ],
+ "questions": [
+  {
+   "source": "HK261",
+   "src_id": "c67-01",
+   "chapter": 7,
+   "item": "C7.2",
+   "prompt": "Trong các yếu tố sau, yếu tố nào được xem là cơ sở kinh tế - xã hội chủ yếu để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội theo quan điểm Mác – Lênin?",
+   "options": [
+    "Xóa bỏ chế độ tư hữu, củng cố quan hệ sản xuất xã hội chủ nghĩa",
+    "Tăng cường chế độ tư hữu về tư liệu sản xuất",
+    "Đề cao vai trò tuyệt đối của nam giới trong kinh tế gia đình",
+    "Phát triển nền kinh tế hàng hóa quy mô lớn, chú trọng công nghệ"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-02",
+   "chapter": 7,
+   "item": "C7.4",
+   "prompt": "Việc xây dựng chế độ hôn nhân tiến bộ trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam chủ yếu nhằm mục tiêu nào dưới đây?",
+   "options": [
+    "Khuyến khích hôn nhân đa thê nhằm duy trì nòi giống, đảm bảo nguồn lực",
+    "Đảm bảo quyền tự do lựa chọn bạn đời, xây dựng hôn nhân bình đẳng",
+    "Giới hạn quyền ly hôn để bảo vệ tài sản gia đình, tránh tình trạng bạo lực",
+    "Duy trì các hình thức hôn nhân truyền thống để bảo tồn văn hóa"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-03",
+   "chapter": 7,
+   "item": "C7.3",
+   "prompt": "Việc chuyển từ kinh tế tự cấp tự túc sang kinh tế hàng hóa hiện đại đã ảnh hưởng như thế nào đến các chức năng truyền thống của gia đình Việt Nam?",
+   "options": [
+    "Gia đình trở nên phụ thuộc hoàn toàn vào sự hỗ trợ của xã hội, kinh tế hộ gia đình phải đặt trong sự cạnh tranh quyết liệt",
+    "Gia đình chỉ thực hiện chức năng tiêu dùng, không còn vai trò sản xuất, chú trọng đảm bảo nhu cầu tâm sinh lý, duy trì tình cảm",
+    "Gia đình giữ nguyên vai trò truyền thống, không có biến đổi nào đáng kể",
+    "Gia đình mở rộng khả năng tham gia vào kinh tế thị trường, nhưng cũng đối mặt với nhiều khó khăn, thách thức mới"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-10",
+   "chapter": 7,
+   "item": "C7.3",
+   "prompt": "Chức năng giáo dục của gia đình trong xã hội hiện đại có mối quan hệ như thế nào với giáo dục xã hội?",
+   "options": [
+    "Giáo dục gia đình và xã hội vận hành hoàn toàn tách biệt nhau",
+    "Giáo dục gia đình đóng vai trò duy nhất, quyết định toàn bộ nhân cách cá nhân",
+    "Giáo dục xã hội hoàn toàn thay thế chức năng giáo dục của gia đình",
+    "Giáo dục xã hội bao trùm lên giáo dục gia đình, đặt ra yêu cầu và mục tiêu mới"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-11",
+   "chapter": 7,
+   "item": "C7.3",
+   "prompt": "Trong điều kiện phát triển của kinh tế thị trường định hướng xã hội chủ nghĩa, mâu thuẫn cơ bản nào đặt ra đối với gia đình Việt Nam hiện đại?",
+   "options": [
+    "Tăng cường sự gắn bó giữa các thế hệ trong đại gia đình, các thành viên quan tâm nhau",
+    "Sự rời rạc, lỏng lẻo trong quan hệ giữa các thành viên do ảnh hưởng của lối sống mới",
+    "Gia đình truyền thống phát triển mạnh mẽ, lấn át gia đình hạt nhân",
+    "Quy mô gia đình ngày càng tăng, giảm thiểu các mâu thuẫn thế hệ và việc phân chia tài sản"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-12",
+   "chapter": 7,
+   "item": "C7.3",
+   "prompt": "Sự biến đổi về quy mô và kết cấu của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội phản ánh đặc điểm nào sau đây?",
+   "options": [
+    "Gia đình hạt nhân quy mô nhỏ ngày càng phổ biến ở đô thị và nông thôn",
+    "Gia đình nhiều thế hệ sống chung vẫn phổ biến, đóng vai trò chủ đạo",
+    "Gia đình đơn thân hoàn toàn thay thế mô hình gia đình cũ",
+    "Số lượng gia đình truyền thống tăng nhanh trong xã hội hiện đại"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-16",
+   "chapter": 7,
+   "item": "C7.4",
+   "prompt": "Trong bối cảnh hội nhập quốc tế và phát triển kinh tế tri thức, giải pháp nào sau đây có ý nghĩa quyết định nhằm nâng cao chất lượng giáo dục, xây dựng gia đình Việt Nam vững mạnh thời kỳ quá độ lên chủ nghĩa xã hội?",
+   "options": [
+    "Đầu tư phát triển hệ thống giáo dục, kết hợp hài hòa giáo dục gia đình và giáo dục xã hội",
+    "Giới hạn vai trò trung tâm của nhà trường, đề cao tuyệt đối vai trò giáo dục gia đình",
+    "Bỏ qua các giá trị đạo đức truyền thống, chỉ tập trung vào giáo dục kỹ năng sống, ngoại ngữ",
+    "Ưu tiên phát triển các mô hình gia đình truyền thống, không tiếp thu giá trị mới"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-17",
+   "chapter": 7,
+   "item": "C7.2",
+   "prompt": "Phân tích vai trò của nhà nước xã hội chủ nghĩa trong việc bảo đảm bình đẳng giới trong gia đình thời kỳ quá độ lên chủ nghĩa xã hội, nhận định nào phù hợp nhất với luận điểm của V.I.Lênin?",
+   "options": [
+    "Nhà nước xã hội chủ nghĩa xóa bỏ đặc quyền của nam giới, bảo vệ quyền bình đẳng phụ nữ",
+    "Nhà nước xã hội chủ nghĩa duy trì các quy định pháp luật cũ, bảo vệ đặc quyền của nam giới",
+    "Nhà nước xã hội chủ nghĩa giao toàn bộ quyền lực kinh tế cho các gia đình truyền thống",
+    "Nhà nước xã hội chủ nghĩa thúc đẩy hôn nhân đa thê để phát triển dân số"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-18",
+   "chapter": 7,
+   "item": "C7.1",
+   "prompt": "Theo quan điểm của C. Mác và Ph. Ăngghen, đặc trưng cơ bản nào xác định vai trò quyết định của gia đình đối với sự tồn tại và phát triển xã hội trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+   "options": [
+    "Gia đình tạo điều kiện cho sự cạnh tranh cá nhân phát triển tự do nhất",
+    "Gia đình thực hiện chức năng tái sản xuất ra con người",
+    "Gia đình duy trì quyền lực kinh tế của nam giới trong xã hội hiện đại",
+    "Gia đình là nơi bảo lưu các tập quán văn hóa truyền thống lạc hậu"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-20",
+   "chapter": 7,
+   "item": "C7.4",
+   "prompt": "Chọn phương án thể hiện đúng nhất nguyên tắc xây dựng gia đình văn hóa trong thời kỳ công nghiệp hóa, hiện đại hóa đất nước theo quan điểm của Đảng và Nhà nước Việt Nam hiện nay.",
+   "options": [
+    "Kết hợp hài hòa giữa giá trị truyền thống tốt đẹp và tinh hoa văn hoá nhân loại",
+    "Nhấn mạnh thành tích phong trào, xét danh hiệu dựa trên cảm tính của cộng đồng",
+    "Đánh giá chất lượng gia đình văn hóa chỉ dựa trên thu nhập kinh tế",
+    "Đề cao vai trò của truyền thống, loại bỏ hoàn toàn các giá trị gia đình hiện đại"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-08",
+   "chapter": 7,
+   "item": "C7.1",
+   "prompt": "Chức năng nào sau đây của gia đình quyết định đến mật độ dân cư và nguồn lực lao động của một quốc gia và quốc tế?",
+   "options": [
+    "Chức năng thoả mãn nhu cầu tâm, sinh lý",
+    "Chức năng tái sản xuất ra con người",
+    "Chức năng kinh tế và tổ chức tiêu dùng",
+    "Chức năng nuôi dưỡng, giáo dục"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-09",
+   "chapter": 7,
+   "item": "C7.2",
+   "prompt": "Hôn nhân tự nguyện là hôn nhân được xây dựng dựa trên cơ sở",
+   "options": [
+    "mai mối",
+    "tình cảm nam nữ",
+    "tình yêu chân chính",
+    "môn đăng hộ đối"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-12",
+   "chapter": 7,
+   "item": "C7.1",
+   "prompt": "Điền vào chỗ trống cụm từ thích hợp để hoàn chỉnh khái niệm sau: “Gia đình là một hình thức … xã hội đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình”.",
+   "options": [
+    "tập hợp",
+    "chủ thể",
+    "tế bào",
+    "cộng đồng"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-17",
+   "chapter": 7,
+   "item": "C7.3",
+   "prompt": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay thể hiện ở những khía cạnh nào?",
+   "options": [
+    "Quy mô, kết cấu gia đình; Các chức năng của gia đình; Quan hệ gia đình",
+    "Quy mô, kết cấu gia đình; Các chức năng của gia đình",
+    "Quy mô, kết cấu gia đình; Các chức năng của gia đình; Chuẩn mực văn hoá gia đình",
+    "Quy mô, kết cấu gia đình; Quan hệ giữa các thế hệ, các giá trị, chuẩn mực văn hoá gia đình"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-18",
+   "chapter": 7,
+   "item": "C7.4",
+   "prompt": "Ngày gia đình Việt Nam là ngày",
+   "options": [
+    "28/4",
+    "28/7",
+    "28/5",
+    "28/6"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-20",
+   "chapter": 7,
+   "item": "C7.2",
+   "prompt": "Cơ sở hình thành gia đình dựa trên các mối quan hệ cơ bản nào?",
+   "options": [
+    "Quan hệ giữa nghĩa vụ và quyền lợi",
+    "Quan hệ giữa cha mẹ và con cái",
+    "Quan hệ quần tụ trong một không gian sinh tồn",
+    "Quan hệ hôn nhân và quan hệ huyết thống"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-01",
+   "chapter": 7,
+   "item": "C7.1",
+   "prompt": "Gia đình là:",
+   "options": [
+    "Đơn vị hành chính",
+    "Tế bào cơ bản của xã hội",
+    "Đơn vị sản xuất",
+    "Tổ chức chính trị"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-02",
+   "chapter": 7,
+   "item": "C7.2",
+   "prompt": "Tuổi kết hôn theo Luật Hôn nhân GT 2014:",
+   "options": [
+    "Nam 18, Nữ 18",
+    "Nam 20, Nữ 18",
+    "Nam 20, Nữ 20",
+    "Nam 22, Nữ 20"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-03",
+   "chapter": 7,
+   "item": "C7.2",
+   "prompt": "Nguyên tắc KHÔNG phải của hôn nhân gia đình tiến bộ:",
+   "options": [
+    "Tự nguyện",
+    "Tiến bộ",
+    "Đa thê / Đa phu",
+    "Bình đẳng"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-04",
+   "chapter": 7,
+   "item": "C7.4",
+   "prompt": "Giai đoạn \"Thích ứng dân số\" (2020 nay) tập trung:",
+   "options": [
+    "Giảm sinh suất mạnh",
+    "Chất lượng, cấu trúc, phân bố dân số",
+    "Tăng sinh suất",
+    "Kiểm soát di cư"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-05",
+   "chapter": 7,
+   "item": "C7.4",
+   "prompt": "Mất cân bằng giới tính khi sinh tại VN 2023:",
+   "options": [
+    "105 nam/100 nữ",
+    "109 nam/100 nữ",
+    "112 nam/100 nữ",
+    "115 nam/100 nữ"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-06",
+   "chapter": 7,
+   "item": "C7.2",
+   "prompt": "Luật Hôn nhân GT 2014 quy định về tài sản vợ chồng:",
+   "options": [
+    "Chỉ có tài sản chung",
+    "Chỉ có tài sản riêng",
+    "Cả tài sản chung và tài sản riêng (rõ ràng)",
+    "Không quy định"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-07",
+   "chapter": 7,
+   "item": "C7.4",
+   "prompt": "Mô hình \"Gia đình văn hóa\" tiêu chí \"5 Không, 3 Sạch\" — \"5 Không\" KHÔNG bao gồm:",
+   "options": [
+    "Không tranh cãi, cãi vã, bạo lực",
+    "Không tệ nạn",
+    "Không con cái bỏ học, đi tù",
+    "Không có người già"
+   ],
+   "answer": 3,
+   "note": "(người già là đối tượng chăm sóc, không phải \"không\")"
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq7-08",
+   "chapter": 7,
+   "item": "C7.1",
+   "prompt": "Hộ gia đình khác Gia đình ở chỗ:",
+   "options": [
+    "Hộ là đơn vị xã hội, Gia đình là đơn vị hành chính",
+    "Hộ là đơn vị hành chính, Gia đình là đơn vị xã hội (hôn nhân, máu mủ)",
+    "Hộ và Gia đình là một",
+    "Hộ chỉ có người giàu, Gia đình chỉ có người nghèo"
+   ],
+   "answer": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "chapter": 1,
+ "rawCount": 28,
+ "items": [
+  {
+   "code": "C1.1",
+   "short": "Hoàn cảnh ra đời & vai trò C. Mác – Ph. Ăngghen",
+   "examCount": 2,
+   "bankCount": 14,
+   "targetBank": 9,
+   "authorNew": 0
+  },
+  {
+   "code": "C1.2",
+   "short": "Tuyên ngôn Đảng Cộng sản & các giai đoạn phát triển",
+   "examCount": 1,
+   "bankCount": 2,
+   "targetBank": 6,
+   "authorNew": 4
+  },
+  {
+   "code": "C1.3",
+   "short": "Đối tượng, phương pháp, ý nghĩa nghiên cứu",
+   "examCount": 2,
+   "bankCount": 12,
+   "targetBank": 8,
+   "authorNew": 0
+  }
+ ],
+ "questions": [
+  {
+   "source": "HK261",
+   "src_id": "c12-03",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Yếu tố phân biệt cơ bản giữa chủ nghĩa xã hội khoa học với chủ nghĩa xã hội không tưởng là:",
+   "options": [
+    "Luận giải tính tất yếu lịch sử",
+    "Ưu tiên thị trường tự do",
+    "Xây dựng mô hình kinh tế",
+    "Nhấn mạnh vai trò tư sản"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-04",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Ý nghĩa thực tiễn lớn nhất của việc nghiên cứu chủ nghĩa xã hội khoa học đối với sinh viên đại học hiện nay là:",
+   "options": [
+    "Quản lý doanh nghiệp thị trường",
+    "Lựa chọn nghề nghiệp toàn cầu",
+    "Trang bị nhận thức và niềm tin",
+    "Hội nhập văn hóa quốc tế"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-07",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Chủ nghĩa xã hội khoa học được hiểu theo nghĩa hẹp là:",
+   "options": [
+    "Bộ phận của chủ nghĩa Mác – Lênin",
+    "Một trong ba bộ phận chủ nghĩa Mác – Lênin",
+    "Lý luận phát triển tất yếu xã hội",
+    "Hệ tư tưởng của giai cấp công nhân"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-08",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Trong ba phát kiến vĩ đại của C. Mác và Ph. Ăngghen, học thuyết về giá trị thặng dư có ý nghĩa như thế nào?",
+   "options": [
+    "Khẳng định diệt vong tư bản",
+    "Nguyên nhân khởi nghĩa nông dân",
+    "Tầng lớp trung lưu tăng",
+    "Vai trò của nhà nước"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-09",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Khi vận dụng phương pháp luận của chủ nghĩa xã hội khoa học để khảo sát thực tiễn xã hội Việt Nam hiện nay, yếu tố nào sau đây cần chú ý nhất?",
+   "options": [
+    "Đề cao lý thuyết phương Tây",
+    "Phân tích điều kiện kinh tế – xã hội",
+    "Áp dụng mô hình Đông Âu",
+    "Xem nhẹ truyền thống bản địa"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-11",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Một trong những nhiệm vụ quan trọng của chủ nghĩa xã hội khoa học là:",
+   "options": [
+    "Khẳng định sở hữu tư nhân",
+    "Luận chứng thay thế tư bản",
+    "Đề cao vai trò thương nghiệp",
+    "Xây dựng mô hình kinh tế"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-12",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Trong các tiền đề cho sự ra đời của chủ nghĩa xã hội khoa học, thành tựu khoa học tự nhiên nào sau đây KHÔNG phải là tiền đề quan trọng trực tiếp?",
+   "options": [
+    "Định luật bảo toàn và chuyển hoá năng lượng",
+    "Học thuyết tiến hóa",
+    "Thuyết tương đối",
+    "Học thuyết tế bào"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-17",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Để phân biệt chủ nghĩa xã hội khoa học với các khoa học chính trị – xã hội khác, sinh viên cần tập trung vào:",
+   "options": [
+    "Đối tượng nghiên cứu môn học",
+    "Đấu tranh kinh tế nông dân",
+    "Lịch sử phong trào công nhân",
+    "Mô hình tổ chức nhà nước"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-19",
+   "chapter": 1,
+   "item": "C1.2",
+   "prompt": "Vận dụng kiến thức về các giai đoạn phát triển của chủ nghĩa xã hội khoa học, sinh viên có thể lý giải nguyên nhân thành công của công cuộc đổi mới ở Việt Nam chủ yếu ở khía cạnh nào?",
+   "options": [
+    "Vận dụng lý luận sáng tạo, phù hợp",
+    "Xây dựng nông nghiệp truyền thống",
+    "Áp dụng chính sách Liên Xô",
+    "Phát triển công nghiệp quốc phòng"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-01",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Ph.Ăngghen đã đánh giá: “Hai phát kiến vĩ đại này đã đưa chủ nghĩa xã hội trở thành một khoa học”. Hai phát kiến đó là gì?",
+   "options": [
+    "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+    "Chủ nghĩa duy vật lịch sử và học thuyết giá trị thặng dư",
+    "Sứ mệnh lịch sử của giai cấp công nhân và học thuyết giá thặng dư",
+    "Chủ nghĩa duy vật lịch sử và sứ mệnh lịch sử của giai cấp công nhân"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-06",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Chủ nghĩa xã hội khoa học ra đời dựa trên những tiền đề khoa học tự nhiên nào?",
+   "options": [
+    "Thuyết tiến hóa, thuyết tế bào, thuyết hiện sinh",
+    "Thuyết tế bào, định luật bảo toàn và chuyển hóa năng lượng, định luật vạn vật hấp dẫn",
+    "Định luật bảo toàn và chuyển hóa năng lượng, thuyết tiến hóa, thuyết tế bào",
+    "Thuyết duy vật và thuyết duy tâm"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-08",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Một trong các phương pháp nghiên cứu chủ nghĩa xã hội khoa học, trên cơ sở những tư liệu thực tiễn của các sự thật lịch sử mà phân tích để rút ra những nhận định, những khái quát về lý luận có kết cấu chặt chẽ khoa học, được gọi là phương pháp:",
+   "options": [
+    "Tổng hợp",
+    "So sánh",
+    "Phân tích",
+    "Lôgíc và lịch sử"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-10",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Tiền đề tư tưởng - lý luận trực tiếp cho sự ra đời của chủ nghĩa xã hội khoa học là:",
+   "options": [
+    "Triết học cổ điển Đức",
+    "Kinh tế chính trị học cổ điển Anh",
+    "Chủ nghĩa xã hội không tưởng - phê phán đầu thế kỷ XIX",
+    "Chủ nghĩa xã hội không tưởng trước Mác"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-18",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Tác phẩm nào đánh dấu sự ra đời của chủ nghĩa xã hội khoa học?",
+   "options": [
+    "Hệ tư tưởng Đức",
+    "Tuyên ngôn của Đảng cộng sản",
+    "Tình cảnh giai cấp lao động ở Anh",
+    "Gia đình thần thánh"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-19",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Theo nghĩa rộng, chủ nghĩa xã hội khoa học được hiểu là gì?",
+   "options": [
+    "Chủ nghĩa cộng sản",
+    "Chủ nghĩa Mác",
+    "Chủ nghĩa Mác - Ăngghen",
+    "Chủ nghĩa Mác - Lênin"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-06",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Đối tượng nghiên cứu của chủ nghĩa xã hội khoa học là gì?",
+   "options": [
+    "Những quy luật, tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+    "Những quy luật hình thành và phát triển của các hình thái kinh tế - xã hội",
+    "Những quy luật và tính quy luật chính trị - xã hội của quá trình phát sinh, hình thành và phát triển hình thái kinh tế - xã hội xã hội chủ nghĩa xã hội",
+    "Những quy luật và tính quy luật của tự nhiên và tư duy"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-07",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Tiền đề tư tưởng - lý luận trực tiếp cho sự ra đời của chủ nghĩa xã hội khoa học?",
+   "options": [
+    "Triết học cổ điển Đức",
+    "Chủ nghĩa xã hội không tưởng trước Mác",
+    "Chủ nghĩa xã hội không tưởng - phê phán đầu thế kỷ XIX",
+    "Kinh tế chính trị học cổ điển Anh"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-08",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Theo nghĩa hẹp, chủ nghĩa xã hội khoa học - một trong ba bộ phận hợp thành chủ nghĩa Mác-Lênin - ra đời dựa trên những tiền đề lý luận nào?",
+   "options": [
+    "Triết học Anh, kinh tế chính trị học Đức và chủ nghĩa xã hội Pháp",
+    "Triết học Anh, kinh tế chính trị học Pháp và chủ nghĩa xã hội Đức",
+    "Triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh và chủ nghĩa xã hội không tưởng Pháp",
+    "Triết học Đức, kinh tế chính trị học Pháp và chủ nghĩa xã hội Anh"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-10",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Tác phẩm nào đánh dấu sự ra đời của chủ nghĩa xã hội khoa học?",
+   "options": [
+    "Tuyên ngôn của Đảng cộng sản",
+    "Hệ tư tưởng Đức",
+    "Gia đình thần thánh",
+    "Tình cảnh giai cấp lao động ở Anh"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-13",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Chủ nghĩa xã hội khoa học ra đời dựa vào tiền đề kinh tế - xã hội nào?",
+   "options": [
+    "Sự phát triển của lực lượng sản xuất và khoa học kỹ thuật hiện đại",
+    "Sự phát triển của công cụ sản xuất và giao lưu kinh tế quốc tế",
+    "Phương thức sản xuất phong kiến đã lỗi thời",
+    "Sự phát triển của nền đại công nghiệp tư bản chủ nghĩa, cùng với sự phát triển và trưởng thành của phong trào công nhân"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-16",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Ph.Ăngghen đã đánh giá: “Hai phát hiện vĩ đại này đã đưa chủ nghĩa xã hội trở thành một khoa học”. Hai phát kiến đó là gì?",
+   "options": [
+    "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+    "Chủ nghĩa duy vật lịch sử và Sứ mệnh lịch sử của giai cấp công nhân",
+    "Sứ mệnh lịch sử của giai cấp công nhân và Học thuyết giá thặng dư",
+    "Chủ nghĩa duy vật lịch sử và học thuyết giá trị thặng dư"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-18",
+   "chapter": 1,
+   "item": "C1.2",
+   "prompt": "Đối với toàn bộ phong trào cộng sản và công nhân quốc tế, “Tuyên ngôn của Đảng cộng sản” được xem như là:",
+   "options": [
+    "Ngọn cờ dẫn dắt nhân dân lao động thế giới",
+    "Cương lĩnh chính trị, kim chỉ nam hành động",
+    "Sách lược để xây dựng xã hội mới",
+    "Học thuyết đấu tranh giai cấp"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq1-01",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Đối tượng nghiên cứu của CNXHKH là:",
+   "options": [
+    "Quy luật phát triển của tự nhiên",
+    "Quy luật tư duy",
+    "Quy luật xây dựng chủ nghĩa xã hội",
+    "Quy luật sản xuất tư bản"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq1-02",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "CNXHKH được sáng lập bởi:",
+   "options": [
+    "Lên-nin",
+    "Mác và Ăng-ghen",
+    "Stalin",
+    "Mao Trạch Đông"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq1-03",
+   "chapter": 1,
+   "item": "C1.1",
+   "prompt": "Tác phẩm \"Chủ nghĩa xã hội: từ không gian tưởng tượng đến khoa học\" của ai?",
+   "options": [
+    "Mác",
+    "Ăng-ghen",
+    "Lên-nin",
+    "Hồ Chí Minh"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq1-04",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Quan hệ giữa CNXHKH với Triết học và Kinh tế học chính trị Mác:",
+   "options": [
+    "Ba thành phần tách biệt",
+    "CNXHKH là tổng hòa",
+    "Ba thành phần thống nhất trong Triết học Mác - Lênin",
+    "Triết học là một phần của CNXHKH"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq1-05",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Phương pháp nghiên cứu ĐẶC TRƯNG của CNXHKH:",
+   "options": [
+    "So sánh",
+    "Lịch sử - Logic",
+    "Thống kê",
+    "Thí nghiệm"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq1-06",
+   "chapter": 1,
+   "item": "C1.3",
+   "prompt": "Giá trị NHẬN THỨC của CNXHKH:",
+   "options": [
+    "Hướng dẫn hành động cách mạng",
+    "Cung cấp triết lý, khoa học xã hội",
+    "Cung cấp công cụ phân tích",
+    "Huấn luyện tư duy yêu nước"
+   ],
+   "answer": 1,
+   "note": ""
+  }
+ ]
+}

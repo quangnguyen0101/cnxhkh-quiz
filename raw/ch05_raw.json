@@ -1,0 +1,377 @@
+{
+ "chapter": 5,
+ "rawCount": 23,
+ "items": [
+  {
+   "code": "C5.1",
+   "short": "Cơ cấu XH-GC & biến đổi có tính quy luật",
+   "examCount": 1,
+   "bankCount": 5,
+   "targetBank": 7,
+   "authorNew": 2
+  },
+  {
+   "code": "C5.2",
+   "short": "Tính tất yếu của liên minh giai cấp, tầng lớp",
+   "examCount": 1,
+   "bankCount": 6,
+   "targetBank": 7,
+   "authorNew": 1
+  },
+  {
+   "code": "C5.3",
+   "short": "Cơ cấu XH-GC & liên minh ở Việt Nam hiện nay",
+   "examCount": 2,
+   "bankCount": 12,
+   "targetBank": 8,
+   "authorNew": 0
+  }
+ ],
+ "questions": [
+  {
+   "source": "HK261",
+   "src_id": "c345-08",
+   "chapter": 5,
+   "item": "C5.2",
+   "prompt": "Vì sao liên minh giữa giai cấp công nhân, nông dân và đội ngũ trí thức có ý nghĩa quyết định đối với sự nghiệp xây dựng chủ nghĩa xã hội ở Việt Nam?",
+   "options": [
+    "Tạo thành nền tảng chính trị – xã hội vững chắc cho đổi mới",
+    "Loại bỏ hoàn toàn mọi hình thức phân hóa giàu nghèo trong xã hội",
+    "Hạn chế tối đa mâu thuẫn nội bộ trong các tổ chức kinh tế",
+    "Xóa bỏ nhanh chóng sự khác biệt về trình độ học vấn"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-16",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Sự biến đổi cơ cấu xã hội – giai cấp trong quá trình phát triển kinh tế thị trường định hướng xã hội chủ nghĩa tại Việt Nam đòi hỏi giải pháp nào dưới đây?",
+   "options": [
+    "Xây dựng chính sách bảo đảm công bằng và phát triển bền vững",
+    "Ưu tiên phát triển công nghiệp nặng thay thế hoàn toàn nông nghiệp",
+    "Tăng cường tập trung quyền lực vào một nhóm lãnh đạo chính trị",
+    "Giảm thiểu các hình thức sở hữu đa thành phần trong nền kinh tế"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-17",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Khó khăn lớn nhất trong việc duy trì khối liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+   "options": [
+    "Xuất hiện mâu thuẫn lợi ích mới giữa các nhóm xã hội",
+    "Tối ưu hóa vai trò của cá nhân trong phát triển xã hội",
+    "Tăng cường hợp tác giữa các tổ chức xã hội truyền thống",
+    "Đơn giản hóa mọi hình thức sở hữu trong nền kinh tế"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-19",
+   "chapter": 5,
+   "item": "C5.1",
+   "prompt": "Biến đổi của cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội chịu tác động trực tiếp nhất từ:",
+   "options": [
+    "Tác động của hệ thống giáo dục đại chúng",
+    "Ảnh hưởng của các trào lưu văn hóa quốc tế",
+    "Sự thay đổi của phương thức sản xuất",
+    "Các yếu tố tự nhiên và điều kiện địa lý vùng miền"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-20",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Chính sách xã hội nào sau đây góp phần trực tiếp thúc đẩy sự đồng thuận trong khối liên minh giai cấp, tầng lớp?",
+   "options": [
+    "Đảm bảo quyền lợi chính đáng và giải quyết hài hòa lợi ích",
+    "Tăng cường kiểm soát sản xuất của các doanh nghiệp nhà nước",
+    "Phân bổ nguồn lực xã hội dựa vào lợi thế địa lý truyền thống",
+    "Ưu tiên đầu tư tuyệt đối cho các ngành công nghiệp nặng"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-03",
+   "chapter": 5,
+   "item": "C5.2",
+   "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, nguyên nhân nào quyết định sự liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức?",
+   "options": [
+    "Do có những lợi ích cơ bản thống nhất với nhau",
+    "Do giai cấp công nhân mong muốn",
+    "Do mục tiêu về chính trị của giai cấp công nhân",
+    "Do cùng mâu thuẫn với giai cấp tư sản"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-15",
+   "chapter": 5,
+   "item": "C5.2",
+   "prompt": "Theo C.Mác và Ph.Ăngghen, những “người bạn đồng minh tự nhiên” của giai cấp công nhân là",
+   "options": [
+    "tầng lớp trí thức",
+    "giai cấp vô sản",
+    "giai cấp tư sản",
+    "giai cấp nông dân"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-16",
+   "chapter": 5,
+   "item": "C5.1",
+   "prompt": "Chủ nghĩa xã hội khoa học tập trung nghiên cứu cơ cấu xã hội nào?",
+   "options": [
+    "Cơ cấu xã hội - giai cấp",
+    "Cơ cấu xã hội - dân tộc",
+    "Cơ cấu xã hội - dân cư",
+    "Cơ cấu xã hội - nghề nghiệp"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-19",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Trong cơ cấu xã hội - giai cấp của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, giai cấp nào là giữ vai trò chủ đạo, tiên phong trong quá trình công nghiệp hóa, hiện đại hóa đất nước, cải tạo xã hội cũ, xây dựng xã hội mới?",
+   "options": [
+    "Tầng lớp trí thức",
+    "Giai cấp nông dân",
+    "Giai cấp tư sản",
+    "Giai cấp công nhân"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-03",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Đội ngũ nào được xem là rường cột của nước nhà, chủ nhân tương lai của đất nước ?",
+   "options": [
+    "Đội ngũ lao động",
+    "Đội ngũ thanh niên",
+    "Đội ngũ trí thức",
+    "Đội ngũ doanh nhân"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-07",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Nội dung nào mang tính quyết định nhất trong các nội dung của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam ?",
+   "options": [
+    "Nội dung chính trị của liên minh",
+    "Nội dung kinh tế của liên minh",
+    "Nội dung xã hội của liên minh",
+    "Nội dung văn hóa của liên minh"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-08",
+   "chapter": 5,
+   "item": "C5.1",
+   "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta, cơ cấu xã hội - giai cấp cũng vận động, biến đổi theo đúng quy luật nào?",
+   "options": [
+    "Sự biến đổi của cơ cấu xã hội - giai cấp bị chi phối bởi những biến đổi trong cơ cấu kinh tế",
+    "Tồn tại xã hội quyết định ý thức xã hội",
+    "Kinh tế tác động đến chính trị và ngược lại",
+    "Quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-10",
+   "chapter": 5,
+   "item": "C5.1",
+   "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta, sự biến đổi của cơ cấu xã hội - giai cấp bị chi phối bởi những biến đổi trong:",
+   "options": [
+    "Cơ cơ dân tộc",
+    "Cơ cấu kinh tế",
+    "Cơ cấu xã hội",
+    "Cơ cơ cấu giai cấp"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-11",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Hiện nay, trước yêu cầu đẩy mạnh công nghiệp hoá, hiện đại hoá gắn với phát triển kinh tế tri thức và cuộc cách mạng công nghiệp lần thứ tư thì vai trò của lực lượng nào càng trở nên quan trọng?",
+   "options": [
+    "Đội ngũ trí thức",
+    "Giai cấp công nhân",
+    "Nhân dân lao động",
+    "Đội ngũ doanh nhân"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-13",
+   "chapter": 5,
+   "item": "C5.1",
+   "prompt": "Dưới góc độ chính trị - xã hội, môn Chủ nghĩa xã hội khoa học tập trung nghiên cứu về:",
+   "options": [
+    "cơ cấu xã hội – nghề nghiệp",
+    "cơ cấu xã hội - dân tộc",
+    "cơ cấu xã hội - giai cấp",
+    "cơ cấu xã hội - tôn giáo"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-15",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Nội dung văn hoá, xã hội của liên minh giai cấp, tầng lớp ở nước ta hiện nay đòi hỏi phải đảm bảo điều gì?",
+   "options": [
+    "Nâng cao đời sống vật chất và tinh thần của nhân dân lao động",
+    "Gắn kết giữa nâng cao chất lượng nguồn nhân lực đi đôi với xoá đói, giảm nghèo bền vững",
+    "Gắn tăng trưởng kinh tế với phát triển văn hoá, phát triển, xây dựng con người và thực hiện tiến bộ và công bằng xã hội",
+    "Vai trò lãnh đạo của Đảng Cộng sản"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq5-01",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Lực lượng CỐT LÕI của Liên minh giai cấp tổng lập:",
+   "options": [
+    "Nông dân",
+    "Trí thức",
+    "Giai cấp Công nhân",
+    "Doanh nhân"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq5-02",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Lực lượng CHỦ LỰC của Liên minh giai cấp tổng lập:",
+   "options": [
+    "GCCN",
+    "Nông dân, Trí thức",
+    "Doanh nhân",
+    "Tiểu tư sản"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq5-03",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Hình thức tổ chức CHÍNH của Liên minh giai cấp tổng lập tại VN:",
+   "options": [
+    "Đảng Cộng sản",
+    "Mặt trận Tổ quốc Việt Nam",
+    "Quốc hội",
+    "Hội Nông dân"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq5-04",
+   "chapter": 5,
+   "item": "C5.2",
+   "prompt": "Cơ sở KHÁCH QUAN của Liên minh giai cấp tổng lập:",
+   "options": [
+    "Sự lãnh đạo của Đảng",
+    "Lợi ích chung: Độc lập, Tự do, Hạnh phúc, CNXH",
+    "Sự tổ chức của Mặt trận",
+    "Pháp luật"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq5-05",
+   "chapter": 5,
+   "item": "C5.2",
+   "prompt": "Mối quan hệ giữa GCCN và Nông dân trong TKQD:",
+   "options": [
+    "Chỉ hợp tác",
+    "Chỉ đấu tranh",
+    "Hợp tác - Đấu tranh",
+    "Không liên quan"
+   ],
+   "answer": 2,
+   "note": "(liên minh chiến lược)"
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq5-06",
+   "chapter": 5,
+   "item": "C5.2",
+   "prompt": "\"Tổng lập\" trong \"Liên minh giai cấp tổng lập\" có nghĩa:",
+   "options": [
+    "Không có khác biệt, hoàn toàn giống nhau",
+    "Có khác biệt nhưng đoàn kết trên cơ sở lợi ích chung",
+    "Chỉ liên minh giữa GCCN và Nông dân",
+    "Liên minh vĩnh viễn không bao giờ thay đổi"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq5-07",
+   "chapter": 5,
+   "item": "C5.3",
+   "prompt": "Tổ chức nào KHÔNG phải tổ chức thành viên của Mặt trận Tổ quốc VN:",
+   "options": [
+    "Hội Nông dân VN",
+    "Hội Phụ nữ VN",
+    "Đoàn TNCS HCM",
+    "Đảng Cộng sản VN"
+   ],
+   "answer": 3,
+   "note": "(Đảng lãnh đạo Mặt trận, không phải thành viên)"
+  }
+ ]
+}

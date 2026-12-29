@@ -1,0 +1,110 @@
+{
+  "updated": "2026-12-29",
+  "note": "Manifest trung tâm của web ôn tập CNXHKH (SP1035). Chương 1–7 bám sát đề cương & slide bài giảng; chương 8 (id 8) là bộ câu hỏi Giới thiệu môn học từ đề HK261, không nằm trong ma trận thi cuối kỳ.",
+  "chapters": [
+    {
+      "id": 1,
+      "number": "1",
+      "slug": "nhap-mon-cnxhkh",
+      "title": "Nhập môn CNXHKH",
+      "fullTitle": "Chương 1 — Nhập môn Chủ nghĩa xã hội khoa học",
+      "description": "Hoàn cảnh lịch sử ra đời, vai trò của C. Mác và Ph. Ăngghen, Tuyên ngôn của Đảng Cộng sản, các giai đoạn phát triển, đối tượng – phương pháp – ý nghĩa nghiên cứu.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch01.json",
+      "handbookFile": "assets/data/handbook/ch01.json",
+      "pdf": "materials/chuong-01-nhap-mon-cnxhkh.pdf",
+      "pdfLabel": "Chương 1 — Slide bài giảng (PDF)"
+    },
+    {
+      "id": 2,
+      "number": "2",
+      "slug": "su-menh-lich-su-gccn",
+      "title": "Sứ mệnh lịch sử của GCCN",
+      "fullTitle": "Chương 2 — Sứ mệnh lịch sử của giai cấp công nhân",
+      "description": "Khái niệm, đặc điểm giai cấp công nhân; nội dung sứ mệnh lịch sử; điều kiện khách quan – chủ quan; giai cấp công nhân Việt Nam và việc thực hiện sứ mệnh hiện nay.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch02.json",
+      "handbookFile": "assets/data/handbook/ch02.json",
+      "pdf": "materials/chuong-02-su-menh-lich-su-gccn.pdf",
+      "pdfLabel": "Chương 2 — Slide bài giảng (PDF)"
+    },
+    {
+      "id": 3,
+      "number": "3",
+      "slug": "cnxh-va-thoi-ky-qua-do",
+      "title": "CNXH & Thời kỳ quá độ",
+      "fullTitle": "Chương 3 — Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+      "description": "CNXH – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa; đặc trưng bản chất; tính tất yếu và đặc điểm thời kỳ quá độ; quá độ lên CNXH ở Việt Nam.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch03.json",
+      "handbookFile": "assets/data/handbook/ch03.json",
+      "pdf": "materials/chuong-03-cnxh-va-thoi-ky-qua-do.pdf",
+      "pdfLabel": "Chương 3 — Slide bài giảng (PDF)"
+    },
+    {
+      "id": 4,
+      "number": "4",
+      "slug": "dan-chu-nha-nuoc-xhcn",
+      "title": "Dân chủ & Nhà nước XHCN",
+      "fullTitle": "Chương 4 — Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa",
+      "description": "Quan niệm về dân chủ, các nền dân chủ trong lịch sử; dân chủ XHCN; nhà nước XHCN; dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch04.json",
+      "handbookFile": "assets/data/handbook/ch04.json",
+      "pdf": "materials/chuong-04-dan-chu-nha-nuoc-xhcn.pdf",
+      "pdfLabel": "Chương 4 — Slide bài giảng (PDF)"
+    },
+    {
+      "id": 5,
+      "number": "5",
+      "slug": "co-cau-xh-gc-va-lien-minh",
+      "title": "Cơ cấu XH-GC & Liên minh",
+      "fullTitle": "Chương 5 — Cơ cấu xã hội – giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH",
+      "description": "Khái niệm, vị trí cơ cấu xã hội – giai cấp; sự biến đổi có tính quy luật; tính tất yếu liên minh giai cấp, tầng lớp; liên minh ở Việt Nam hiện nay.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch05.json",
+      "handbookFile": "assets/data/handbook/ch05.json",
+      "pdf": "materials/chuong-05-co-cau-xh-gc-va-lien-minh.pdf",
+      "pdfLabel": "Chương 5 — Slide bài giảng (PDF)"
+    },
+    {
+      "id": 6,
+      "number": "6",
+      "slug": "dan-toc-va-ton-giao",
+      "title": "Dân tộc & Tôn giáo",
+      "fullTitle": "Chương 6 — Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+      "description": "Dân tộc và quan điểm Mác – Lênin (Cương lĩnh dân tộc); đặc điểm dân tộc Việt Nam và chính sách dân tộc; tôn giáo, nguồn gốc – bản chất và chính sách tôn giáo ở Việt Nam.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch06.json",
+      "handbookFile": "assets/data/handbook/ch06.json",
+      "pdf": "materials/chuong-06-dan-toc-va-ton-giao.pdf",
+      "pdfLabel": "Chương 6 — Slide bài giảng (PDF)"
+    },
+    {
+      "id": 7,
+      "number": "7",
+      "slug": "van-de-gia-dinh",
+      "title": "Vấn đề gia đình",
+      "fullTitle": "Chương 7 — Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội",
+      "description": "Khái niệm, vị trí, chức năng của gia đình; cơ sở xây dựng gia đình trong thời kỳ quá độ; sự biến đổi của gia đình Việt Nam; phương hướng xây dựng và phát triển.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch07.json",
+      "handbookFile": "assets/data/handbook/ch07.json",
+      "pdf": "materials/chuong-07-van-de-gia-dinh.pdf",
+      "pdfLabel": "Chương 7 — Slide bài giảng (PDF)"
+    },
+    {
+      "id": 8,
+      "number": "0",
+      "slug": "gioi-thieu-mon-hoc",
+      "title": "Giới thiệu môn học",
+      "fullTitle": "Giới thiệu môn học & quy định đánh giá (SP1035 — HK261)",
+      "description": "Cấu trúc điểm, hình thức thi kết thúc môn, điều kiện dự thi và các quy định của môn học theo đề cương SP1035.",
+      "status": "available",
+      "questionsFile": "assets/data/questions/ch08.json",
+      "handbookFile": "assets/data/handbook/ch08.json",
+      "pdf": "materials/de-cuong-SP1035.pdf",
+      "pdfLabel": "Đề cương học phần SP1035 (PDF)"
+    }
+  ]
+}

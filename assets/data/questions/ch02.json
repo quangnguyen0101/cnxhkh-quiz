@@ -1,0 +1,781 @@
+{
+  "chapter": 2,
+  "title": "Chương 2 — Sứ mệnh lịch sử của giai cấp công nhân",
+  "updated": "2026-12-29",
+  "questions": [
+    {
+      "id": "c02-01",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 1",
+      "prompt": "Sứ mệnh lịch sử của giai cấp công nhân trước hết được xác định bởi yếu tố nào?",
+      "options": [
+        "Địa vị kinh tế trong sản xuất hiện đại",
+        "Sự tăng trưởng về số lượng công nhân",
+        "Trình độ phát triển ý thức giai cấp",
+        "Vai trò trong lĩnh vực chính trị – xã hội"
+      ],
+      "answer": 0,
+      "explanation": "Sứ mệnh lịch sử của giai cấp công nhân do địa vị kinh tế – xã hội khách quan của nó trong quan hệ sản xuất tư bản chủ nghĩa quy định; trước hết là địa vị kinh tế trong nền sản xuất công nghiệp hiện đại. Số lượng công nhân tăng hay ý thức giai cấp phát triển mới là biểu hiện và điều kiện chủ quan, không phải cơ sở quy định đầu tiên. Vai trò chính trị – xã hội là kết quả của quá trình thực hiện sứ mệnh, không phải yếu tố xác định sứ mệnh."
+    },
+    {
+      "id": "c02-02",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 2",
+      "prompt": "Mâu thuẫn cơ bản giữa giai cấp công nhân và tư sản trong chủ nghĩa tư bản chủ yếu thể hiện ở khía cạnh nào?",
+      "options": [
+        "Quan hệ với tổ chức công đoàn truyền thống",
+        "Phân phối các nguồn lực thị trường lao động",
+        "Đối lập lợi ích về sở hữu tư liệu sản xuất",
+        "Định hướng phát triển ngành nghề lao động"
+      ],
+      "answer": 2,
+      "explanation": "Mâu thuẫn cơ bản giữa giai cấp công nhân và giai cấp tư sản bắt nguồn từ quan hệ sở hữu: giai cấp tư sản chiếm hữu tư liệu sản xuất chủ yếu, giai cấp công nhân không có tư liệu sản xuất nên phải bán sức lao động và bị bóc lột giá trị thặng dư. Vì vậy, xung đột lợi ích cốt lõi là sự đối lập về lợi ích kinh tế gắn với sở hữu tư liệu sản xuất. Công đoàn, phân phối nguồn lực thị trường hay định hướng nghề nghiệp chỉ là những khía cạnh phái sinh, không phải gốc rễ của mâu thuẫn."
+    },
+    {
+      "id": "c02-03",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 5",
+      "prompt": "Theo chủ nghĩa xã hội khoa học, điều kiện kinh tế – xã hội nào dẫn đến sự xuất hiện của giai cấp vô sản với tư cách lực lượng chính trị độc lập?",
+      "options": [
+        "Giáo dục phổ biến rộng rãi",
+        "Đại công nghiệp phát triển",
+        "Đô thị hóa mạnh mẽ",
+        "Tăng trưởng dân số nhanh"
+      ],
+      "answer": 1,
+      "explanation": "Nền đại công nghiệp phát triển đã tập trung đông đảo công nhân trong các nhà máy, xí nghiệp, tạo điều kiện để giai cấp công nhân hình thành ý thức giai cấp và tổ chức thành lực lượng chính trị độc lập. Giáo dục phổ biến rộng rãi, đô thị hóa hay tăng trưởng dân số nhanh mới là những yếu tố hỗ trợ, không phải điều kiện kinh tế – xã hội quyết định sự ra đời của giai cấp vô sản với tư cách lực lượng chính trị độc lập."
+    },
+    {
+      "id": "c02-04",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 6",
+      "prompt": "Theo chủ nghĩa Mác – Lênin, đặc điểm nổi bật nhất giúp giai cấp công nhân trở thành lực lượng cách mạng là gì?",
+      "options": [
+        "Đại diện lực lượng sản xuất tiên tiến",
+        "Có số lượng đông đảo trong xã hội",
+        "Tham gia công nghiệp hóa, hiện đại hóa",
+        "Sở hữu tri thức khoa học công nghệ"
+      ],
+      "answer": 0,
+      "explanation": "Theo chủ nghĩa Mác – Lênin, giai cấp công nhân đại diện cho phương thức sản xuất tiên tiến, là lực lượng sản xuất hàng đầu trong nền đại công nghiệp nên có vai trò cách mạng to lớn nhất. Số lượng đông đảo mới tạo lợi thế về lực lượng, không đủ để xác định tính cách mạng triệt để. Việc tham gia công nghiệp hóa hay sở hữu tri thức khoa học – công nghệ không phải tiêu chí phân định bản chất giai cấp công nhân."
+    },
+    {
+      "id": "c02-05",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 10",
+      "prompt": "Một điều kiện chủ quan quan trọng để thực hiện sứ mệnh lịch sử của giai cấp công nhân là gì?",
+      "options": [
+        "Trưởng thành về ý thức chính trị – xã hội",
+        "Ổn định sản xuất trong nền kinh tế mở",
+        "Gia tăng phúc lợi cho các tầng lớp khác",
+        "Mở rộng số lượng các doanh nghiệp mới"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện chủ quan để giai cấp công nhân thực hiện sứ mệnh lịch sử là sự trưởng thành của bản thân giai cấp về ý thức chính trị – xã hội, khả năng tổ chức và giác ngộ lý luận cách mạng. Khi ý thức chính trị trưởng thành, giai cấp công nhân chuyển từ đấu tranh tự phát sang tự giác, đặt dưới sự lãnh đạo của Đảng Cộng sản. Ổn định sản xuất, gia tăng phúc lợi hay mở rộng doanh nghiệp là những chỉ báo kinh tế, không phản ánh sự trưởng thành chính trị của giai cấp."
+    },
+    {
+      "id": "c02-06",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 13",
+      "prompt": "Trong điều kiện hiện nay, yêu cầu hàng đầu để giai cấp công nhân thực hiện sứ mệnh lịch sử là gì?",
+      "options": [
+        "Mở rộng giao lưu kinh tế quốc tế",
+        "Tăng cường đầu tư vào công nghệ",
+        "Nâng cao chất lượng nguồn nhân lực",
+        "Đổi mới phương thức quản lý sản xuất"
+      ],
+      "answer": 2,
+      "explanation": "Trong điều kiện hiện nay, giai cấp công nhân Việt Nam phải nâng cao chất lượng nguồn nhân lực để làm chủ khoa học – công nghệ, đáp ứng công nghiệp hóa, hiện đại hóa và hội nhập quốc tế. Đây là yêu cầu hàng đầu vì chất lượng, trình độ chuyên môn, kỹ năng nghề nghiệp và bản lĩnh chính trị quyết định khả năng thực hiện sứ mệnh lịch sử. Mở rộng giao lưu kinh tế, đầu tư công nghệ hay đổi mới quản lý sản xuất là những giải pháp hỗ trợ, không thay thế được chất lượng của chính lực lượng lao động."
+    },
+    {
+      "id": "c02-07",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 14",
+      "prompt": "Đảng Cộng sản giữ vai trò then chốt trong việc thực hiện sứ mệnh lịch sử của giai cấp công nhân vì lý do gì?",
+      "options": [
+        "Là đội tiền phong của giai cấp công nhân",
+        "Lãnh đạo phát triển lực lượng sản xuất",
+        "Đại diện quyền lợi của giới lao động",
+        "Quản lý các lĩnh vực xã hội hiện đại"
+      ],
+      "answer": 0,
+      "explanation": "Đảng Cộng sản là đội tiền phong của giai cấp công nhân, là bộ tham mưu chiến đấu, đại biểu trung thành cho lợi ích của giai cấp công nhân và nhân dân lao động; Đảng lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng, kim chỉ nam hành động. Vai trò then chốt của Đảng xuất phát từ chính tính tiên phong về chính trị, tư tưởng và tổ chức của Đảng trong phong trào công nhân. Các phương án còn lại mới nêu một chức năng cụ thể hoặc chức năng quản lý chung của nhà nước, không phải lý do cốt lõi xác lập vai trò lãnh đạo của Đảng."
+    },
+    {
+      "id": "c02-08",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 15",
+      "prompt": "Ý nghĩa cơ bản nhất của “giải phóng giai cấp công nhân” trong chủ nghĩa Mác – Lênin là gì?",
+      "options": [
+        "Tăng thu nhập cho người lao động sản xuất",
+        "Đấu tranh giành quyền lợi cá nhân kinh tế",
+        "Xóa bỏ chế độ bóc lột người lao động làm thuê",
+        "Loại bỏ các hình thức phân biệt giai cấp"
+      ],
+      "answer": 2,
+      "explanation": "Trong chủ nghĩa Mác – Lênin, giải phóng giai cấp công nhân trước hết là xóa bỏ chế độ bóc lột người lao động làm thuê, chấm dứt quan hệ chủ – thợ và sự tha hóa của lao động. Mục tiêu cao hơn là giải phóng toàn thể nhân loại, xây dựng xã hội không có áp bức, bất công. Tăng thu nhập hay giành quyền lợi cá nhân mới là mục tiêu trước mắt; còn việc loại bỏ các hình thức phân biệt giai cấp là hệ quả lâu dài, không phản ánh đúng nội dung cốt lõi của khái niệm."
+    },
+    {
+      "id": "c02-09",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 16",
+      "prompt": "Nội dung văn hóa – tư tưởng trong sứ mệnh lịch sử của giai cấp công nhân thể hiện chủ yếu ở khía cạnh nào?",
+      "options": [
+        "Xây dựng mạng lưới truyền thông mới",
+        "Thực hiện tự do kinh doanh sản xuất",
+        "Phát triển nền giáo dục phổ thông",
+        "Đấu tranh chống lại ý thức hệ tư sản"
+      ],
+      "answer": 3,
+      "explanation": "Nội dung văn hóa – tư tưởng của sứ mệnh lịch sử giai cấp công nhân là xây dựng nền văn hóa mới, con người mới xã hội chủ nghĩa và đấu tranh bác bỏ hệ tư tưởng tư sản, các quan điểm sai trái, lạc hậu. Giành vị thế về tư tưởng – văn hóa giúp giai cấp công nhân và nhân dân lao động thống nhất nhận thức, củng cố chính quyền và chế độ mới. Mạng lưới truyền thông, tự do kinh doanh hay giáo dục phổ thông có thể là công cụ, điều kiện hỗ trợ nhưng không phải nội dung bản chất được hỏi."
+    },
+    {
+      "id": "c02-10",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 18",
+      "prompt": "Vai trò lãnh đạo của giai cấp công nhân tại Việt Nam hiện nay chủ yếu thể hiện qua nội dung nào?",
+      "options": [
+        "Thực hiện công nghiệp hóa, hiện đại hóa",
+        "Phát triển mạng lưới giao thông vận tải",
+        "Nâng cao mức sống cho dân cư đô thị",
+        "Mở rộng thị trường xuất khẩu lao động"
+      ],
+      "answer": 0,
+      "explanation": "Vai trò lãnh đạo của giai cấp công nhân Việt Nam hiện nay trước hết thể hiện ở việc đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa đất nước, xây dựng nền kinh tế độc lập, tự chủ và hiện đại. Giai cấp công nhân là lực lượng nòng cốt, đại diện phương thức sản xuất tiên tiến, gắn với khoa học – công nghệ. Các phương án còn lại mới là những nhiệm vụ ngành, lĩnh vực cụ thể hoặc khía cạnh đời sống, không phản ánh đúng vai trò lãnh đạo chung của giai cấp công nhân."
+    },
+    {
+      "id": "c02-11",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 1+2 · Câu 20",
+      "prompt": "Điểm mới của giai cấp công nhân Việt Nam trong thời kỳ đổi mới thể hiện rõ ở khía cạnh nào?",
+      "options": [
+        "Tập trung vào các ngành dịch vụ tự do",
+        "Chủ động tiếp cận công nghệ hiện đại",
+        "Phát triển sản xuất nhỏ lẻ truyền thống",
+        "Gia tăng hoạt động ngoại thương xuất khẩu"
+      ],
+      "answer": 1,
+      "explanation": "Điểm mới nổi bật của giai cấp công nhân Việt Nam trong thời kỳ đổi mới là sự chủ động tiếp cận, làm chủ khoa học – công nghệ hiện đại, nâng cao tay nghề, trình độ chuyên môn và khả năng thích ứng với kinh tế thị trường, hội nhập. Xu hướng này gắn với công nghiệp hóa, hiện đại hóa và cuộc Cách mạng công nghiệp lần thứ tư. Chuyển sang dịch vụ tự do, sản xuất nhỏ lẻ truyền thống hoặc ngoại thương xuất khẩu không phải đặc trưng nổi bật của giai cấp công nhân thời kỳ đổi mới."
+    },
+    {
+      "id": "c02-12",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 2",
+      "prompt": "Điểm khác biệt của giai cấp công nhân hiện đại so với công nhân thế kỷ XIX là gì?",
+      "options": [
+        "Là lực lượng sản xuất hàng đầu, giữ vai trò quyết định trong xã hội hiện đại",
+        "Tồn tại xung đột về lợi ích cơ bản giữa giai cấp tư sản và giai cấp công nhân",
+        "Phong trào cộng sản và công nhân ở nhiều nước thường là lực lượng đi đầu trong các cuộc đấu tranh vì hòa bình, hợp tác và phát triển",
+        "Gắn liền với cách mạng khoa học và công nghệ hiện đại, với kinh tế tri thức, có xu hướng trí tuệ hóa"
+      ],
+      "answer": 3,
+      "explanation": "Giai cấp công nhân hiện đại gắn liền với cách mạng khoa học – công nghệ hiện đại, sự phát triển của kinh tế tri thức, có xu hướng trí tuệ hóa và chuyển dịch cơ cấu ngành nghề. Đây là điểm khác biệt căn bản so với công nhân thế kỷ XIX chủ yếu lao động cơ khí, chân tay trong nhà máy. Là lực lượng sản xuất hàng đầu, xung đột lợi ích với tư sản hay vai trò đi đầu trong đấu tranh vì hòa bình là những đặc điểm chung, không phải nét riêng của công nhân hiện đại so với thế kỷ XIX."
+    },
+    {
+      "id": "c02-13",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 3",
+      "prompt": "Đại bộ phận công nhân Việt Nam xuất thân từ đâu?",
+      "options": [
+        "Từ nông dân và các tầng lớp lao động khác",
+        "Từ tầng lớp tri thức và học sinh – sinh viên",
+        "Từ hàng ngũ tay sai của thực dân",
+        "Từ tầng lớp buôn bán nhỏ"
+      ],
+      "answer": 0,
+      "explanation": "Do hoàn cảnh lịch sử Việt Nam, giai cấp công nhân ra đời muộn vào đầu thế kỷ XX trong xã hội nông nghiệp nên đại bộ phận xuất thân từ nông dân và các tầng lớp lao động khác. Sự gắn bó với nông dân tạo nên truyền thống đoàn kết, mối liên hệ chặt chẽ giữa công nhân – nông dân – trí thức trong cách mạng Việt Nam. Tầng lớp tri thức, học sinh – sinh viên, tay sai thực dân hay tiểu thương không phải nguồn gốc chủ yếu của đại bộ phận công nhân Việt Nam."
+    },
+    {
+      "id": "c02-14",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 4",
+      "prompt": "Tổ chức nào sau đây được xem là có vai trò quan trọng trực tiếp trong chăm lo xây dựng giai cấp công nhân?",
+      "options": [
+        "Nhà nước",
+        "Đoàn thanh niên",
+        "Đảng Cộng sản",
+        "Công đoàn"
+      ],
+      "answer": 3,
+      "explanation": "Công đoàn là tổ chức chính trị – xã hội đại diện cho người lao động, có vai trò trực tiếp chăm lo, bảo vệ quyền và lợi ích hợp pháp của công nhân, giáo dục nâng cao giác ngộ giai cấp và phát triển giai cấp công nhân. Ở Việt Nam, Công đoàn là thành viên của Mặt trận Tổ quốc, đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam. Nhà nước, Đoàn Thanh niên hay Đảng Cộng sản có vai trò lớn nhưng không phải tổ chức trực tiếp chăm lo xây dựng giai cấp công nhân như công đoàn."
+    },
+    {
+      "id": "c02-15",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 5",
+      "prompt": "Gắn liền công nghiệp hóa với hiện đại hóa, đẩy mạnh công nghiệp hóa gắn với bảo vệ tài nguyên, môi trường là việc thực hiện nội dung nào trong sứ mệnh lịch sử của giai cấp công nhân?",
+      "options": [
+        "Nội dung kinh tế của sứ mệnh lịch sử",
+        "Nội dung chính trị – xã hội của sứ mệnh lịch sử",
+        "Nội dung văn hóa – tư tưởng của sứ mệnh lịch sử",
+        "Nội dung an ninh – quốc phòng của sứ mệnh lịch sử"
+      ],
+      "answer": 0,
+      "explanation": "Gắn liền công nghiệp hóa với hiện đại hóa, đẩy mạnh công nghiệp hóa gắn với bảo vệ tài nguyên, môi trường là biểu hiện của nội dung kinh tế trong sứ mệnh lịch sử giai cấp công nhân. Nội dung này gồm xóa bỏ chế độ tư hữu về tư liệu sản xuất, xây dựng quan hệ sản xuất mới và phát triển lực lượng sản xuất hiện đại. An ninh – quốc phòng, văn hóa – tư tưởng hay chính trị – xã hội có nội dung khác, không trực tiếp đề cập công nghiệp hóa gắn với bảo vệ tài nguyên, môi trường."
+    },
+    {
+      "id": "c02-16",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 7",
+      "prompt": "Nhận định nào sau đây là đúng?",
+      "options": [
+        "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ triệt để các chế độ sở hữu",
+        "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ chế độ công hữu về tư liệu sản xuất",
+        "Sứ mệnh lịch sử của giai cấp công nhân là thay thế chế độ sở hữu tư nhân này bằng một chế độ sở hữu tư nhân khác",
+        "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ triệt để chế độ tư hữu về tư liệu sản xuất"
+      ],
+      "answer": 3,
+      "explanation": "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ triệt để chế độ tư hữu về tư liệu sản xuất, thay thế bằng chế độ công hữu để loại bỏ nguồn gốc của bóc lột. Không phải xóa bỏ mọi hình thức sở hữu, vì chế độ mới vẫn có các hình thức sở hữu công cộng, tập thể, toàn dân; cũng không phải xóa bỏ công hữu hay thay thế một hình thức tư hữu này bằng một hình thức tư hữu khác. Đây là điểm phân biệt cốt lõi giữa lập trường cách mạng của giai cấp công nhân với các quan điểm cải lương."
+    },
+    {
+      "id": "c02-17",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 9",
+      "prompt": "Tổ chức nào sau đây được xem là đội tiên phong của giai cấp công nhân Việt Nam?",
+      "options": [
+        "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, bộ máy quản lý nhà nước",
+        "Hội Liên hiệp Thanh niên Việt Nam, tổ chức xã hội của thanh niên",
+        "Đảng Cộng sản Việt Nam, chính đảng của giai cấp công nhân",
+        "Mặt trận Tổ quốc Việt Nam, tổ chức liên minh chính trị – xã hội"
+      ],
+      "answer": 2,
+      "explanation": "Đảng Cộng sản Việt Nam là đội tiên phong của giai cấp công nhân, đồng thời là đội tiên phong của nhân dân lao động và của dân tộc Việt Nam. Đảng lấy chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, là nhân tố quyết định thắng lợi của cách mạng Việt Nam. Nhà nước, Mặt trận Tổ quốc hay Hội Liên hiệp Thanh niên là tổ chức đại diện, đoàn thể chính trị – xã hội, không phải đội tiên phong của giai cấp công nhân theo nghĩa chính trị – giai cấp."
+    },
+    {
+      "id": "c02-18",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 11",
+      "prompt": "Công nhân nước nào được C. Mác và Ph. Ăngghen xem là “đứa con đầu lòng của nền công nghiệp hiện đại”?",
+      "options": [
+        "Đức",
+        "Mỹ",
+        "Anh",
+        "Pháp"
+      ],
+      "answer": 2,
+      "explanation": "C. Mác và Ph. Ăngghen nhận định công nhân Anh là “đứa con đầu lòng của nền công nghiệp hiện đại”, vì nước Anh là nơi cách mạng công nghiệp diễn ra sớm nhất và giai cấp công nhân Anh hình thành sớm nhất. Đức, Pháp hay Mỹ tuy cũng có phong trào công nhân phát triển, nhưng không phải nơi được hai ông gắn với hình ảnh này. Đây là luận điểm lịch sử cụ thể, không phải đánh giá về mức độ phát triển sau này của các nước."
+    },
+    {
+      "id": "c02-19",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 12",
+      "prompt": "Vấn đề nổi bật nhất đối với việc thực hiện sứ mệnh lịch sử giai cấp công nhân Việt Nam hiện nay là gì?",
+      "options": [
+        "Phát huy sức mạnh đại đoàn kết dân tộc",
+        "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+        "Phát huy vai trò của giai cấp tiên phong",
+        "Thực hiện khối liên minh công – nông – tri thức"
+      ],
+      "answer": 1,
+      "explanation": "Vấn đề nổi bật nhất đối với việc thực hiện sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay là đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước. Đây là điều kiện vật chất – kỹ thuật để xây dựng chủ nghĩa xã hội, đồng thời tạo môi trường phát triển giai cấp công nhân về số lượng và chất lượng. Đại đoàn kết dân tộc, vai trò tiên phong hay liên minh công – nông – trí thức là những nhân tố, giải pháp quan trọng nhưng không phải vấn đề nổi bật nhất được xác định cho giai đoạn hiện nay."
+    },
+    {
+      "id": "c02-20",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 13",
+      "prompt": "Điền vào chỗ trống từ còn thiếu để hoàn thành quan điểm của Đảng ta khi nói về giai cấp công nhân Việt Nam: “Giai cấp công nhân Việt Nam là một lực lượng xã hội to lớn, đang phát triển, bao gồm những người lao động …… và ……, làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp hoặc sản xuất, kinh doanh, dịch vụ có tính chất công nghiệp.”",
+      "options": [
+        "Chân tay – trí óc",
+        "Chân tay – máy móc",
+        "Giản đơn – phức tạp",
+        "Thủ công – máy móc"
+      ],
+      "answer": 0,
+      "explanation": "Quan điểm của Đảng xác định giai cấp công nhân Việt Nam bao gồm những người lao động chân tay và trí óc, làm công hưởng lương trong các loại hình sản xuất, kinh doanh, dịch vụ công nghiệp hoặc có tính chất công nghiệp. Cách diễn đạt này phản ánh xu hướng trí tuệ hóa, gắn lao động chân tay với lao động trí óc và mở rộng thành phần giai cấp công nhân trong điều kiện mới. Các cặp từ “chân tay – máy móc”, “giản đơn – phức tạp”, “thủ công – máy móc” không đúng với văn kiện và không bao quát được cả lao động trí óc."
+    },
+    {
+      "id": "c02-21",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 14",
+      "prompt": "Mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa về mặt xã hội được biểu hiện thành mâu thuẫn nào sau đây?",
+      "options": [
+        "Mâu thuẫn giữa các nhà tư bản với nhau",
+        "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất",
+        "Mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản",
+        "Mâu thuẫn giữa những người lao động với nhau"
+      ],
+      "answer": 2,
+      "explanation": "Mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa là mâu thuẫn giữa lực lượng sản xuất mang tính xã hội hóa ngày càng cao với quan hệ sản xuất tư nhân tư bản chủ nghĩa về tư liệu sản xuất. Về mặt xã hội, mâu thuẫn cơ bản ấy biểu hiện thành mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản. Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất là cách diễn đạt chung của mâu thuẫn cơ bản; còn mâu thuẫn giữa các nhà tư bản hay giữa những người lao động với nhau mới là mâu thuẫn cục bộ, thứ cấp."
+    },
+    {
+      "id": "c02-22",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 15",
+      "prompt": "Giai cấp nào sau đây được xem là sản phẩm của bản thân nền đại công nghiệp, là chủ thể của quá trình sản xuất vật chất hiện đại?",
+      "options": [
+        "Giai cấp công nhân",
+        "Giai cấp nông dân",
+        "Giai cấp chủ nô",
+        "Giai cấp tư sản"
+      ],
+      "answer": 0,
+      "explanation": "Giai cấp công nhân là sản phẩm của bản thân nền đại công nghiệp, gắn với phương thức sản xuất công nghiệp hiện đại và là chủ thể của quá trình sản xuất vật chất hiện đại. Giai cấp nông dân gắn với sản xuất nhỏ, giai cấp chủ nô là sản phẩm của phương thức chiếm hữu nô lệ, còn giai cấp tư sản tuy phát triển cùng đại công nghiệp nhưng là chủ thể chiếm hữu tư liệu sản xuất, không phải chủ thể trực tiếp của quá trình sản xuất vật chất hiện đại."
+    },
+    {
+      "id": "c02-23",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 16",
+      "prompt": "Điền vào chỗ trống từ còn thiếu để hoàn chỉnh nhận định sau của C. Mác và Ph. Ăngghen: “Các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của nền đại công nghiệp, còn …… lại là sản phẩm của bản thân nền đại công nghiệp.”",
+      "options": [
+        "Giai cấp tư sản",
+        "Tầng lớp tri thức",
+        "Giai cấp nông dân",
+        "Giai cấp vô sản"
+      ],
+      "answer": 3,
+      "explanation": "Trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen khẳng định các giai cấp khác suy tàn và tiêu vong cùng sự phát triển của nền đại công nghiệp, còn giai cấp vô sản (giai cấp công nhân) lại là sản phẩm của bản thân nền đại công nghiệp. Luận điểm này khẳng định vai trò lịch sử của giai cấp công nhân gắn với sự phát triển của lực lượng sản xuất hiện đại. Giai cấp tư sản, tầng lớp tri thức hay giai cấp nông dân không phù hợp với nhận định trong văn kiện."
+    },
+    {
+      "id": "c02-24",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 17",
+      "prompt": "Khái niệm giai cấp công nhân được các nhà kinh điển xác định trên những phương diện cơ bản nào?",
+      "options": [
+        "Phương diện văn hóa – xã hội và phương diện tự nhiên – xã hội",
+        "Phương diện chính trị – xã hội và phương diện văn hóa xã hội",
+        "Phương diện kinh tế – xã hội và phương diện văn hóa xã hội",
+        "Phương diện kinh tế – xã hội và phương diện chính trị – xã hội"
+      ],
+      "answer": 3,
+      "explanation": "Các nhà kinh điển xác định khái niệm giai cấp công nhân trên hai phương diện cơ bản: kinh tế – xã hội và chính trị – xã hội. Về kinh tế – xã hội, đó là những người lao động không sở hữu tư liệu sản xuất, phải bán sức lao động, làm thuê và tạo ra giá trị thặng dư; về chính trị – xã hội, đó là giai cấp lãnh đạo cách mạng, sản phẩm của đại công nghiệp, có sứ mệnh lịch sử thế giới. Các phương án ghép với văn hóa – xã hội, tự nhiên – xã hội hay chính trị – xã hội với văn hóa – xã hội đều không đúng với cách xác định của các nhà kinh điển."
+    },
+    {
+      "id": "c02-25",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 1 · Câu 20",
+      "prompt": "Bảo vệ sự trong sáng của chủ nghĩa Mác – Lênin, chống lại những quan điểm sai trái, sự xuyên tạc của các thế lực thù địch là biểu hiện của việc giải quyết các nhiệm vụ cụ thể thuộc nội dung sứ mệnh lịch sử của giai cấp công nhân trong lĩnh vực nào sau đây?",
+      "options": [
+        "Lĩnh vực chính trị – xã hội",
+        "Lĩnh vực văn hóa tư tưởng",
+        "Lĩnh vực kinh tế",
+        "Lĩnh vực an ninh quốc phòng"
+      ],
+      "answer": 1,
+      "explanation": "Bảo vệ sự trong sáng của chủ nghĩa Mác – Lênin, đấu tranh chống các quan điểm sai trái, xuyên tạc của thế lực thù địch là nhiệm vụ thuộc nội dung văn hóa – tư tưởng của sứ mệnh lịch sử giai cấp công nhân. Nội dung này cũng gồm xây dựng nền văn hóa mới, con người mới và khẳng định hệ tư tưởng của giai cấp công nhân. Chính trị – xã hội tập trung vào giành chính quyền, xây dựng nhà nước kiểu mới; kinh tế gắn với xóa bỏ tư hữu về tư liệu sản xuất; an ninh – quốc phòng không phải một trong ba nội dung cơ bản được phân loại như vậy."
+    },
+    {
+      "id": "c02-26",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 16",
+      "prompt": "Mục tiêu cuối cùng của giai cấp công nhân, của cuộc cách mạng xã hội chủ nghĩa là gì?",
+      "options": [
+        "Đánh đổ chủ nghĩa tư bản",
+        "Giành chính quyền về tay giai cấp bị bóc lột",
+        "Giành quyền lãnh đạo cho giai cấp công nhân",
+        "Giải phóng con người, giải phóng xã hội"
+      ],
+      "answer": 3,
+      "explanation": "Mục tiêu cuối cùng của giai cấp công nhân và cuộc cách mạng xã hội chủ nghĩa là giải phóng con người, giải phóng xã hội khỏi áp bức, bóc lột, xây dựng xã hội cộng sản chủ nghĩa tự do, bình đẳng, hạnh phúc. Đánh đổ chủ nghĩa tư bản, giành chính quyền hay giành quyền lãnh đạo là những mục tiêu, nhiệm vụ trước mắt và phương tiện để đi tới mục tiêu cuối cùng đó. Vì thế, không được đồng nhất các mục tiêu giai đoạn với mục tiêu tối hậu của cách mạng."
+    },
+    {
+      "id": "c02-27",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 3",
+      "prompt": "Quy luật chung, phổ biến cho sự ra đời của Đảng Cộng sản là sự kết hợp giữa những yếu tố nào?",
+      "options": [
+        "Chủ nghĩa Mác – Lênin với phong trào yêu nước",
+        "Phong trào công nhân và phong trào yêu nước",
+        "Chủ nghĩa Mác – Lênin với phong trào công nhân",
+        "Chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước"
+      ],
+      "answer": 2,
+      "explanation": "Quy luật chung, phổ biến của sự ra đời Đảng Cộng sản là sự kết hợp giữa chủ nghĩa Mác – Lênin với phong trào công nhân. Chủ nghĩa Mác – Lênin trang bị lý luận khoa học, còn phong trào công nhân cung cấp lực lượng xã hội và nhu cầu lãnh đạo. Sự kết hợp với phong trào yêu nước là đặc điểm, quy luật ra đời của Đảng Cộng sản Việt Nam; phong trào công nhân với phong trào yêu nước nếu thiếu lý luận Mác – Lênin cũng chưa đủ điều kiện thành lập Đảng."
+    },
+    {
+      "id": "c02-28",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 11",
+      "prompt": "Xét trên phương diện kinh tế – xã hội, giai cấp công nhân là những người:",
+      "options": [
+        "Là những người lao động chân tay thuần túy, không cần trình độ chuyên môn kỹ thuật",
+        "Trực tiếp hoặc gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao",
+        "Trực tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao",
+        "Gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao"
+      ],
+      "answer": 1,
+      "explanation": "Trên phương diện kinh tế – xã hội, giai cấp công nhân gồm những người lao động trực tiếp hoặc gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao. Cụm “trực tiếp hoặc gián tiếp” bao quát cả công nhân đứng máy lẫn kỹ thuật viên, người vận hành, giám sát dây chuyền tự động. Các phương án thu hẹp ở “trực tiếp”, “gián tiếp” hoặc đồng nhất giai cấp công nhân với lao động chân tay thuần túy đều phiến diện, bỏ sót bộ phận lao động trí tuệ hóa."
+    },
+    {
+      "id": "c02-29",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 12",
+      "prompt": "Đặc điểm nổi bật về phương thức lao động của giai cấp công nhân là gì?",
+      "options": [
+        "Lao động bằng phương thức công nghiệp với công cụ là máy móc, năng suất lao động cao, quá trình lao động mang tính xã hội hóa",
+        "Là giai cấp cách mạng, có tinh thần cách mạng triệt để và tính tổ chức cao trong đấu tranh",
+        "Là giai cấp có những phẩm chất đặc biệt về tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp, chủ thể của quá trình sản xuất vật chất hiện đại",
+        "Là sản phẩm của bản thân nền đại công nghiệp, là chủ thể của quá trình sản xuất vật chất hiện đại"
+      ],
+      "answer": 0,
+      "explanation": "Đặc điểm nổi bật về phương thức lao động của giai cấp công nhân là lao động bằng phương thức công nghiệp với công cụ là máy móc, tạo năng suất cao và mang tính xã hội hóa. Các phương án còn lại nêu tinh thần cách mạng, phẩm chất tổ chức – kỷ luật hoặc nguồn gốc, vị trí của giai cấp công nhân, không phải đặc điểm về phương thức lao động đang hỏi. Cần phân biệt đặc điểm lao động với phẩm chất chính trị – xã hội để không chọn nhầm."
+    },
+    {
+      "id": "c02-30",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 15",
+      "prompt": "Nhân tố chủ quan quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình là gì?",
+      "options": [
+        "Liên minh với các giai cấp, tầng lớp khác",
+        "Sự lãnh đạo của Đảng Cộng sản",
+        "Sự lớn mạnh của bản thân giai cấp công nhân",
+        "Sự phát triển của lực lượng sản xuất"
+      ],
+      "answer": 1,
+      "explanation": "Trong các nhân tố chủ quan, sự lãnh đạo của Đảng Cộng sản là nhân tố quan trọng nhất, quyết định thắng lợi việc giai cấp công nhân thực hiện sứ mệnh lịch sử. Đảng là đội tiền phong, tổ chức và giác ngộ giai cấp công nhân, đề ra đường lối đúng đắn và tập hợp lực lượng. Liên minh giai cấp, sự lớn mạnh của bản thân giai cấp công nhân cũng là điều kiện chủ quan nhưng phụ thuộc vào sự lãnh đạo của Đảng; sự phát triển của lực lượng sản xuất lại là điều kiện khách quan."
+    },
+    {
+      "id": "c02-31",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 20",
+      "prompt": "Sứ mệnh lịch sử của giai cấp công nhân do các yếu tố khách quan nào quy định?",
+      "options": [
+        "Sự phát triển của lực lượng sản xuất hiện đại",
+        "Sự lãnh đạo của Đảng Cộng sản",
+        "Địa vị kinh tế và địa vị chính trị – xã hội",
+        "Điều kiện kinh tế – xã hội"
+      ],
+      "answer": 2,
+      "explanation": "Sứ mệnh lịch sử của giai cấp công nhân do địa vị kinh tế và địa vị chính trị – xã hội của giai cấp ấy trong xã hội tư bản quy định một cách khách quan. Địa vị kinh tế (không sở hữu tư liệu sản xuất, bị bóc lột) và địa vị chính trị – xã hội quy định lợi ích, vai trò và sứ mệnh của giai cấp công nhân. Sự lãnh đạo của Đảng Cộng sản là yếu tố chủ quan; sự phát triển của lực lượng sản xuất hiện đại hay điều kiện kinh tế – xã hội mới là những cách diễn đạt chưa đầy đủ hoặc lệch trọng tâm so với phương án đúng."
+    },
+    {
+      "id": "c02-32",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 2 · Câu 1",
+      "prompt": "Cơ sở xác định sứ mệnh lịch sử của giai cấp công nhân không bao gồm yếu tố nào sau đây?",
+      "options": [
+        "Vị trí của giai cấp công nhân trong sản xuất",
+        "Vai trò của giai cấp công nhân trong sản xuất",
+        "Số lượng đông đảo của giai cấp công nhân",
+        "Đặc điểm tổ chức và kỷ luật của giai cấp công nhân"
+      ],
+      "answer": 2,
+      "explanation": "Cơ sở xác định sứ mệnh lịch sử của giai cấp công nhân gồm vị trí trong sản xuất, vai trò trong sản xuất và những đặc điểm về tổ chức, kỷ luật, tư tưởng của giai cấp. Số lượng đông đảo không phải cơ sở quyết định, bởi một giai cấp trở thành lực lượng cách mạng khi nắm vị trí, vai trò kinh tế – xã hội và có tổ chức chặt chẽ. Vì vậy, “số lượng đông đảo” là yếu tố không thuộc cơ sở xác định sứ mệnh lịch sử."
+    },
+    {
+      "id": "c02-33",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 2 · Câu 2",
+      "prompt": "Nhân tố quyết định để giai cấp công nhân hoàn thành sứ mệnh lịch sử là gì?",
+      "options": [
+        "Liên minh chặt chẽ công – nông – trí thức",
+        "Sự hỗ trợ của phong trào cách mạng thế giới",
+        "Sự lãnh đạo của Đảng Cộng sản đối với giai cấp công nhân",
+        "Mức độ phát triển của lực lượng sản xuất hiện đại"
+      ],
+      "answer": 2,
+      "explanation": "Sự lãnh đạo của Đảng Cộng sản là nhân tố chủ quan quyết định nhất để giai cấp công nhân hoàn thành sứ mệnh lịch sử. Đảng giác ngộ lý luận, tập hợp tổ chức, đề ra đường lối và lãnh đạo phong trào từ tự phát lên tự giác. Liên minh công – nông – trí thức và hỗ trợ quốc tế là điều kiện chủ quan quan trọng nhưng không thể thay thế vai trò lãnh đạo của Đảng; mức độ phát triển lực lượng sản xuất là yếu tố khách quan."
+    },
+    {
+      "id": "c02-34",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 2 · Câu 3",
+      "prompt": "Nội dung sứ mệnh lịch sử của giai cấp công nhân không bao gồm nội dung nào sau đây?",
+      "options": [
+        "Xóa bỏ chủ nghĩa tư bản, giải phóng giai cấp công nhân",
+        "Xây dựng chủ nghĩa xã hội và chủ nghĩa cộng sản",
+        "Xây dựng nền kinh tế thị trường tự do theo hướng tư bản chủ nghĩa",
+        "Giải phóng toàn thể nhân loại khỏi áp bức, bóc lột"
+      ],
+      "answer": 2,
+      "explanation": "Sứ mệnh lịch sử của giai cấp công nhân gồm xóa bỏ chủ nghĩa tư bản, xây dựng chủ nghĩa xã hội và chủ nghĩa cộng sản, giải phóng toàn thể nhân loại. Xây dựng nền kinh tế thị trường tự do theo hướng tư bản chủ nghĩa không phải nội dung sứ mệnh lịch sử; ở Việt Nam, kinh tế thị trường được phát triển theo định hướng xã hội chủ nghĩa. Cần phân biệt mục tiêu chiến lược của giai cấp công nhân với các mô hình kinh tế cụ thể."
+    },
+    {
+      "id": "c02-35",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 2 · Câu 4",
+      "prompt": "Sứ mệnh tức thời của giai cấp công nhân Việt Nam trong giai đoạn 1930–1945 là gì?",
+      "options": [
+        "Xây dựng chủ nghĩa xã hội trên phạm vi cả nước",
+        "Thực hiện cách mạng dân tộc dân chủ nhân dân",
+        "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+        "Chủ động hội nhập kinh tế quốc tế toàn diện"
+      ],
+      "answer": 1,
+      "explanation": "Trong giai đoạn 1930–1945, sứ mệnh tức thời của giai cấp công nhân Việt Nam là thực hiện cách mạng dân tộc dân chủ nhân dân, tập trung vào nhiệm vụ chống đế quốc, phong kiến, giành độc lập dân tộc và dân chủ. Thắng lợi của Cách mạng Tháng Tám năm 1945 tạo tiền đề để tiến tới sứ mệnh lịch sử xây dựng chủ nghĩa xã hội. Xây dựng chủ nghĩa xã hội, công nghiệp hóa hay hội nhập quốc tế là những nhiệm vụ của các giai đoạn sau, không phải sứ mệnh tức thời 1930–1945."
+    },
+    {
+      "id": "c02-36",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 2 · Câu 5",
+      "prompt": "Quan hệ giữa sứ mệnh lịch sử và sứ mệnh tức thời của giai cấp công nhân được xác định như thế nào?",
+      "options": [
+        "Sứ mệnh lịch sử là bước đệm chuẩn bị cho sứ mệnh tức thời",
+        "Sứ mệnh tức thời là bước đệm, chuẩn bị cho sứ mệnh lịch sử",
+        "Hai sứ mệnh tồn tại song song và không liên quan nhau",
+        "Sứ mệnh tức thời thay thế sứ mệnh lịch sử trong từng giai đoạn"
+      ],
+      "answer": 1,
+      "explanation": "Sứ mệnh tức thời là những nhiệm vụ trước mắt, cụ thể trong từng giai đoạn, đóng vai trò bước đệm và chuẩn bị điều kiện cho sứ mệnh lịch sử lâu dài. Hoàn thành tốt sứ mệnh tức thời (như cách mạng dân tộc dân chủ nhân dân ở Việt Nam) tạo tiền đề vật chất, chính trị để thực hiện sứ mệnh lịch sử. Hai sứ mệnh gắn bó biện chứng, không song song tách rời và cũng không thay thế nhau."
+    },
+    {
+      "id": "c02-37",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 2 · Câu 6",
+      "prompt": "Đặc điểm tổ chức của giai cấp công nhân được tạo nên chủ yếu từ yếu tố nào?",
+      "options": [
+        "Từ sự giác ngộ lý luận của chủ nghĩa Mác – Lênin",
+        "Từ việc tập trung trong nền sản xuất lớn, xã hội hóa cao",
+        "Từ sự lãnh đạo trực tiếp của Đảng Cộng sản",
+        "Từ quy luật tự nhiên của quá trình tiến hóa xã hội"
+      ],
+      "answer": 1,
+      "explanation": "Tính tổ chức, kỷ luật của giai cấp công nhân được hình thành trước hết do họ lao động tập trung trong nền sản xuất lớn, có trình độ xã hội hóa và phân công hợp tác cao. Chính môi trường đại công nghiệp rèn luyện tính kỷ luật, tinh thần hợp tác và tâm lý lao động công nghiệp. Sự giác ngộ lý luận, vai trò lãnh đạo của Đảng hay quy luật tự nhiên không phải nguồn gốc trực tiếp tạo nên đặc điểm tổ chức này."
+    },
+    {
+      "id": "c02-38",
+      "topic": "2.1 Khái niệm và đặc điểm của giai cấp công nhân",
+      "lo": "C2.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong một nhà máy tự động hóa, anh A là kỹ thuật viên trực tiếp vận hành dây chuyền, không sở hữu máy móc và làm việc theo hợp đồng hưởng lương. Theo quan điểm của chủ nghĩa Mác – Lênin, anh A thuộc giai cấp công nhân chủ yếu vì lý do nào?",
+      "options": [
+        "Thu nhập của anh A thấp hơn mức trung bình chung của xã hội",
+        "Anh A lao động chân tay giản đơn, không sử dụng kiến thức kỹ thuật",
+        "Anh A trực tiếp vận hành công cụ sản xuất công nghiệp, không sở hữu tư liệu sản xuất",
+        "Anh A có bằng đại học nên được xếp vào tầng lớp trí thức, không thuộc giai cấp công nhân"
+      ],
+      "answer": 2,
+      "explanation": "Giai cấp công nhân được xác định theo địa vị kinh tế – xã hội và vai trò trong sản xuất: không sở hữu tư liệu sản xuất chủ yếu, làm thuê và trực tiếp hoặc gián tiếp vận hành công cụ sản xuất công nghiệp hiện đại. Anh A dù là kỹ thuật viên, lao động trí óc hay chân tay, vẫn thuộc giai cấp công nhân vì lao động trong dây chuyền công nghiệp và không sở hữu tư liệu sản xuất. Thu nhập, trình độ học vấn hay bằng cấp không phải tiêu chí phân định giai cấp công nhân; xu hướng trí tuệ hóa không làm mất bản chất giai cấp công nhân."
+    },
+    {
+      "id": "c02-39",
+      "topic": "2.2 Nội dung sứ mệnh lịch sử của giai cấp công nhân",
+      "lo": "C2.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong sứ mệnh lịch sử của giai cấp công nhân, nội dung chính trị – xã hội tập trung vào nhiệm vụ nào sau đây?",
+      "options": [
+        "Xóa bỏ chế độ tư hữu về tư liệu sản xuất, xây dựng quan hệ sản xuất mới",
+        "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc",
+        "Đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với bảo vệ tài nguyên, môi trường",
+        "Giành chính quyền, xây dựng nhà nước kiểu mới và phát huy dân chủ xã hội chủ nghĩa"
+      ],
+      "answer": 3,
+      "explanation": "Nội dung chính trị – xã hội của sứ mệnh lịch sử giai cấp công nhân là giành chính quyền về tay giai cấp công nhân và nhân dân lao động, xây dựng nhà nước kiểu mới, phát huy dân chủ xã hội chủ nghĩa và bảo đảm vai trò lãnh đạo của giai cấp công nhân. Các phương án còn lại thuộc nội dung kinh tế (xóa bỏ tư hữu, công nghiệp hóa gắn với bảo vệ môi trường) hoặc văn hóa – tư tưởng (xây dựng nền văn hóa tiên tiến). Việc phân biệt đúng ba nội dung giúp xác định nhiệm vụ trọng tâm trong từng lĩnh vực."
+    },
+    {
+      "id": "c02-40",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Một cuộc đình công tự phát nổ ra tại nhà máy với mục tiêu đòi tăng lương, chưa có tổ chức chính trị nào lãnh đạo và chưa hình thành ý thức chính trị tự giác. Theo quan điểm của chủ nghĩa Mác – Lênin, hạn chế cốt lõi của phong trào này là gì?",
+      "options": [
+        "Thiếu điều kiện khách quan về địa vị kinh tế – xã hội của giai cấp công nhân",
+        "Thiếu sự lãnh đạo của Đảng Cộng sản và sự trưởng thành về ý thức chính trị",
+        "Giai cấp công nhân chưa đủ đông về số lượng trong xã hội",
+        "Lực lượng sản xuất hiện đại chưa phát triển tới trình độ xã hội hóa cao"
+      ],
+      "answer": 1,
+      "explanation": "Địa vị kinh tế – xã hội khách quan đã đặt cơ sở cho giai cấp công nhân thực hiện sứ mệnh lịch sử, nhưng phong trào tự phát mới dừng ở mục tiêu kinh tế trước mắt. Hạn chế cốt lõi là thiếu sự lãnh đạo của Đảng Cộng sản – nhân tố chủ quan quan trọng nhất – và thiếu sự trưởng thành về ý thức chính trị để chuyển từ đấu tranh tự phát sang tự giác. Số lượng công nhân hay trình độ phát triển lực lượng sản xuất không phải hạn chế chính trị được nêu trong tình huống."
+    },
+    {
+      "id": "c02-41",
+      "topic": "2.3 Điều kiện khách quan và chủ quan quy định sứ mệnh lịch sử",
+      "lo": "C2.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Bên cạnh sự lãnh đạo của Đảng Cộng sản, điều kiện chủ quan nào sau đây góp phần tạo nên sức mạnh để giai cấp công nhân hoàn thành sứ mệnh lịch sử?",
+      "options": [
+        "Liên minh chặt chẽ giữa giai cấp công nhân với nông dân và tầng lớp trí thức",
+        "Sự cạnh tranh gay gắt giữa các tổ chức đại diện cho người lao động",
+        "Sự gia tăng nhanh chóng của lực lượng lao động giản đơn trong dân cư",
+        "Sự mở rộng của khu vực kinh tế tư nhân và doanh nghiệp nước ngoài"
+      ],
+      "answer": 0,
+      "explanation": "Điều kiện chủ quan gồm sự trưởng thành của bản thân giai cấp công nhân, vai trò lãnh đạo của Đảng Cộng sản, sự liên minh với giai cấp nông dân và tầng lớp trí thức cùng các tổ chức chính trị – xã hội như công đoàn. Liên minh công – nông – trí thức tập hợp sức mạnh của khối đại đoàn kết dân tộc, tạo cơ sở xã hội vững chắc cho cách mạng. Cạnh tranh giữa các tổ chức đại diện hay tăng lao động giản đơn không phải điều kiện chủ quan làm tăng sức mạnh của giai cấp công nhân."
+    },
+    {
+      "id": "c02-42",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Một số quan điểm cho rằng khi thu nhập của công nhân ở các nước phát triển tăng cao thì giai cấp công nhân đã “trung lưu hóa”, không còn sứ mệnh lịch sử. Theo quan điểm của chủ nghĩa Mác – Lênin, lập luận nào sau đây phản bác đúng quan điểm đó?",
+      "options": [
+        "Thu nhập và mức sống cao đã đưa giai cấp công nhân trở thành một bộ phận của giai cấp tư sản",
+        "Bản chất giai cấp căn cứ vào địa vị trong quan hệ sản xuất: không sở hữu tư liệu sản xuất chủ yếu, làm thuê",
+        "Công nhân hiện đại đã thoát khỏi quan hệ làm thuê nhờ được chia sẻ cổ phần và thu nhập cao",
+        "Sứ mệnh lịch sử của công nhân phụ thuộc trực tiếp vào mức thu nhập bình quân của họ"
+      ],
+      "answer": 1,
+      "explanation": "Bản chất giai cấp công nhân được quy định bởi địa vị kinh tế – xã hội trong quan hệ sản xuất tư bản chủ nghĩa: không sở hữu tư liệu sản xuất chủ yếu, phải bán sức lao động và bị bóc lột giá trị thặng dư. Thu nhập tăng, mức sống cải thiện hay việc chia sẻ một phần cổ phần không xóa bỏ quan hệ làm thuê, nên giai cấp công nhân hiện đại vẫn giữ bản chất và sứ mệnh lịch sử. Quan điểm “trung lưu hóa” lấy tiêu chí thu nhập, lối sống thay cho tiêu chí quan hệ sản xuất nên sai lầm về phương pháp luận."
+    },
+    {
+      "id": "c02-43",
+      "topic": "2.4 Giai cấp công nhân Việt Nam và thực hiện sứ mệnh lịch sử hiện nay",
+      "lo": "C2.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong một nhà máy, robot và trí tuệ nhân tạo thay thế phần lớn dây chuyền lắp ráp; số công nhân vận hành giảm, nhưng nhiều người được đào tạo lại để giám sát, bảo trì hệ thống tự động. Cách lý giải nào sau đây phù hợp với quan điểm của chủ nghĩa Mác – Lênin về sứ mệnh lịch sử của giai cấp công nhân?",
+      "options": [
+        "Máy móc thay thế lao động chân tay nên giai cấp công nhân không còn vai trò lịch sử",
+        "Giai cấp công nhân thu hẹp về số lượng nên không còn là chủ thể của sứ mệnh lịch sử",
+        "Công nhân được đào tạo lại, trí tuệ hóa, vẫn là lực lượng sản xuất chủ yếu và tiếp tục sứ mệnh lịch sử",
+        "Trí thức kỹ thuật trở thành chủ thể mới thay cho giai cấp công nhân"
+      ],
+      "answer": 2,
+      "explanation": "Tự động hóa và trí tuệ nhân tạo làm thay đổi cơ cấu lao động, giảm lao động giản đơn nhưng không xóa bỏ giai cấp công nhân; giai cấp công nhân hiện đại gắn với khoa học – công nghệ, kinh tế tri thức và có xu hướng trí tuệ hóa. Những công nhân được đào tạo lại để vận hành, giám sát, bảo trì hệ thống tự động vẫn là lực lượng sản xuất chủ yếu và tiếp tục thực hiện sứ mệnh lịch sử. Máy móc do con người chế tạo và vận hành, còn trí thức kỹ thuật là đồng minh, bộ phận của nhân dân lao động chứ không thay thế giai cấp công nhân."
+    }
+  ]
+}

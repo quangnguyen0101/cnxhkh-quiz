@@ -1,0 +1,259 @@
+{
+  "chapter": 8,
+  "title": "Giới thiệu môn học & quy định đánh giá (SP1035 — HK261)",
+  "updated": "2026-12-29",
+  "questions": [
+    {
+      "id": "c08-01",
+      "topic": "Đề cương SP1035 · Cấu trúc đánh giá",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 1",
+      "prompt": "Cách tính điểm môn Chủ nghĩa xã hội khoa học bao gồm các thành phần nào?",
+      "options": [
+        "Bài tập (Khác), Bài tập lớn, Thi kết thúc học phần",
+        "Thi giữa kì, thi cuối kì",
+        "Bài tập, thi kết thúc môn",
+        "Thi kết thúc môn, bài tập lớn"
+      ],
+      "answer": 0,
+      "explanation": "Theo đề cương SP1035, điểm học phần gồm 3 cột: Bài tập (Khác) 20%, Bài tập lớn (BTL) 30% và Thi kết thúc học phần 50%. Môn không có thi giữa kì riêng; cột “Khác” bao gồm chuyên cần và đánh giá tự luận."
+    },
+    {
+      "id": "c08-02",
+      "topic": "Đề cương SP1035 · Giới thiệu môn học",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 2",
+      "prompt": "Môn học Chủ nghĩa xã hội khoa học là một trong ba bộ phận hợp thành của chủ nghĩa nào?",
+      "options": [
+        "Chủ nghĩa duy vật",
+        "Chủ nghĩa duy vật biện chứng",
+        "Chủ nghĩa duy tâm",
+        "Chủ nghĩa Mác – Lênin"
+      ],
+      "answer": 3,
+      "explanation": "Chủ nghĩa Mác – Lênin gồm ba bộ phận cấu thành: Triết học Mác – Lênin, Kinh tế chính trị học Mác – Lênin và Chủ nghĩa xã hội khoa học. CNXHKH là kết quả vận dụng thế giới quan, phương pháp luận triết học và các học thuyết kinh tế chính trị vào việc nghiên cứu quy luật ra đời, phát triển của hình thái kinh tế – xã hội cộng sản chủ nghĩa."
+    },
+    {
+      "id": "c08-03",
+      "topic": "Đề cương SP1035 · Hình thức thi",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 3",
+      "prompt": "Thời gian làm bài thi kết thúc môn Chủ nghĩa xã hội khoa học là bao nhiêu phút?",
+      "options": [
+        "70 phút",
+        "50 phút",
+        "80 phút",
+        "60 phút"
+      ],
+      "answer": 1,
+      "explanation": "Đề cương SP1035 (HK261) quy định thi kết thúc học phần bằng hình thức trắc nghiệm chấm máy trong 50 phút. Đây là cột điểm chiếm 50% tổng điểm học phần."
+    },
+    {
+      "id": "c08-04",
+      "topic": "Đề cương SP1035 · Bài tập lớn",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 4",
+      "prompt": "Hình thức làm bài tập lớn môn Chủ nghĩa xã hội khoa học như thế nào?",
+      "options": [
+        "Làm tiểu luận dưới sự hướng dẫn của giảng viên",
+        "Thảo luận nhóm",
+        "Làm bài tập trắc nghiệm trên lớp",
+        "Thuyết trình"
+      ],
+      "answer": 0,
+      "explanation": "Bài tập lớn (BTL) chiếm 30% điểm học phần, được thực hiện theo nhóm dưới hình thức một bài tiểu luận có sự hướng dẫn của giảng viên (đề tài bốc thăm, có kế hoạch hướng dẫn trên LMS). Thảo luận, thuyết trình và trắc nghiệm trên lớp là hoạt động học tập, không phải hình thức nộp BTL."
+    },
+    {
+      "id": "c08-05",
+      "topic": "Đề cương SP1035 · Cấu trúc đánh giá",
+      "lo": "GT",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 5",
+      "prompt": "Cách tính điểm Bài tập (Khác) môn Chủ nghĩa xã hội khoa học bao gồm các thành phần nào?",
+      "options": [
+        "Thi giữa kì, thảo luận, bài tập trên lớp, bài tập trên BK-LMS",
+        "Bài tập lớn, bài tập trên lớp, bài tập trên BK-LMS",
+        "Xem tất cả các video clip tóm tắt bài giảng và hoàn thành bài kiểm tra trắc nghiệm trên BK-LMS",
+        "Chuyên cần (chiếm 10%): điểm danh, phát biểu,... và Đánh giá tự luận (chiếm 10%): bao gồm 01 bài kiểm tra trên lớp/về nhà"
+      ],
+      "answer": 3,
+      "explanation": "Theo đề cương, cột “Khác” chiếm 20% và gồm hai phần mỗi phần 10%: Chuyên cần (điểm danh, phát biểu, tham gia học tập) và Đánh giá tự luận (01 bài kiểm tra trên lớp hoặc về nhà). Xem video và làm trắc nghiệm trên LMS là hoạt động bắt buộc để học tập/đủ điều kiện, không cấu thành cột điểm “Khác”."
+    },
+    {
+      "id": "c08-06",
+      "topic": "Đề cương SP1035 · Cấu trúc đánh giá",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 6",
+      "prompt": "Phần trăm số điểm Bài tập (Khác), Bài tập lớn, Thi kết thúc môn theo thứ tự nào dưới đây là đúng?",
+      "options": [
+        "10%, 20%, 70%",
+        "20%, 30%, 50%",
+        "10%, 10%, 80%",
+        "20%, 60%, 20%"
+      ],
+      "answer": 1,
+      "explanation": "Đề cương SP1035 phân bổ trọng số: Bài tập (Khác) 20% (Chuyên cần 10% + Tự luận 10%), Bài tập lớn 30%, Thi kết thúc học phần 50%. Môn không có thi giữa kì."
+    },
+    {
+      "id": "c08-07",
+      "topic": "Đề cương SP1035 · Điều kiện dự thi",
+      "lo": "GT",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 7",
+      "prompt": "Điều kiện để được dự thi kết thúc môn Chủ nghĩa xã hội khoa học là gì?",
+      "options": [
+        "Hoàn thành bài kiểm tra trắc nghiệm trên BK-LMS; xem tất cả các video hướng dẫn học tập; không vắng quá 20% số tiết của môn học.",
+        "Hoàn thành bài tập lớn (điểm > 0); xem tất cả các video hướng dẫn học tập và làm trắc nghiệm trên LMS; tham dự ít nhất 80% số buổi học trực tiếp trên lớp.",
+        "Điểm BT (Khác), BTL phải lớn hơn 0 (không); hoàn thành các bài kiểm tra trắc nghiệm trên BK-LMS (mỗi bài đạt từ 5 điểm trở lên); không vắng quá 20% tổng số buổi học trực tiếp trên lớp.",
+        "Điểm BTL phải lớn hơn 0 (không); xem tất cả các video hướng dẫn học tập; hoàn thành các bài kiểm tra trắc nghiệm trên BK-LMS (đạt từ 50% số điểm trở lên mỗi bài)."
+      ],
+      "answer": 1,
+      "explanation": "Theo đề cương và hướng dẫn môn học: sinh viên phải có điểm Bài tập lớn khác 0 (điểm BTL bằng 0 hoặc không đạt loại ĐẠT từ 4,0/10 thì không đủ điều kiện dự thi), tham dự ít nhất 80% số buổi học trực tiếp trên lớp, đồng thời hoàn thành xem video và bài kiểm tra trắc nghiệm trên LMS/BKEL. Các phương án khác nêu sai mốc điều kiện (ví dụ “không vắng quá 20%” là cách nói tương đương nhưng gộp sai thành phần, hoặc thêm ngưỡng điểm 5/10 không có trong đề cương)."
+    },
+    {
+      "id": "c08-08",
+      "topic": "Đề cương SP1035 · Bài tập lớn",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 8",
+      "prompt": "Thời gian nộp bài tập lớn môn Chủ nghĩa xã hội khoa học là khi nào?",
+      "options": [
+        "Ngày đi thi kết thúc môn học",
+        "Ngày kết thúc môn học",
+        "Trước khi kết thúc môn học từ một đến hai tuần (hoặc trước khi kết thúc môn học hai tuần)",
+        "Sau khi kết thúc môn học hai tuần"
+      ],
+      "answer": 2,
+      "explanation": "Bài tập lớn phải được nộp trước khi kết thúc môn học khoảng một đến hai tuần để giảng viên chấm điểm và hoàn tất cột điểm 30% trước khi tổng kết học phần. Nộp sau ngày thi/kết thúc môn sẽ không được tính."
+    },
+    {
+      "id": "c08-09",
+      "topic": "Đề cương SP1035 · Hình thức thi",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 9",
+      "prompt": "Thi kết thúc môn Chủ nghĩa xã hội khoa học theo hình thức nào?",
+      "options": [
+        "Trắc nghiệm (không được sử dụng tài liệu)",
+        "Tự luận (loại hình đề thi mở, được sử dụng tài liệu)",
+        "Tự luận (loại hình đề thi mở, không sử dụng tài liệu)",
+        "20% trắc nghiệm, 80% tự luận (được sử dụng tài liệu)"
+      ],
+      "answer": 0,
+      "explanation": "Đề cương SP1035 quy định thi kết thúc học phần là bài trắc nghiệm chấm máy (MCQ), thời gian 50 phút, sinh viên không được sử dụng tài liệu. Đây là lý do cần luyện phản xạ nhận diện đáp án đúng và loại phương án nhiễu."
+    },
+    {
+      "id": "c08-10",
+      "topic": "Đề cương SP1035 · Bài tập lớn",
+      "lo": "GT",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Bài kiểm tra giới thiệu môn học · Câu 10",
+      "prompt": "Theo bài kiểm tra giới thiệu môn học HK261, bài tập lớn môn Chủ nghĩa xã hội khoa học được thực hiện bao nhiêu sinh viên/nhóm?",
+      "options": [
+        "Đối với lớp từ 120 SV trở lên: chia 5–8 SV/nhóm; dưới 120 SV: chia 3–6 SV/nhóm",
+        "Đối với lớp từ 120 SV trở lên: chia 7–10 SV/nhóm; dưới 120 SV: chia 3–6 SV/nhóm",
+        "Đối với lớp có sĩ số từ 120 SV trở lên: chia từ 6–8 SV/nhóm; đối với lớp có sĩ số dưới 120 SV: chia từ 3–5 SV/nhóm (tối đa 5 SV)",
+        "Đối với lớp từ 120 SV trở lên: chia từ 6–10 SV/nhóm; dưới 120 SV: chia từ 3–5 SV/nhóm"
+      ],
+      "answer": 2,
+      "explanation": "Đáp án theo đề HK261 là C: lớp từ 120 SV trở lên chia 6–8 SV/nhóm; lớp dưới 120 SV chia 3–5 SV/nhóm (tối đa 5 SV). Lưu ý: đề cương SP1035 chỉ nêu chung “thực hiện theo nhóm” và đề cũ HK221 ghi tối đa 5 SV/nhóm; quy mô 6–8 SV cho lớp đông nên được đối chiếu thêm với thông báo trên LMS/buổi học đầu tiên. Đây là câu hỏi về quy định hành chính, không thuộc nội dung thi cuối kỳ."
+    },
+    {
+      "id": "c08-11",
+      "topic": "Đề cương SP1035 · Cấu trúc đánh giá",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Đề cương SP1035 (DCMH) · Mục 5.4 Hướng dẫn cách học",
+      "prompt": "Theo đề cương SP1035, cột điểm “Khác” (chiếm 20%) gồm hai thành phần nào?",
+      "options": [
+        "Chuyên cần (10%) và Đánh giá tự luận (10%)",
+        "Thi giữa kì (10%) và Chuyên cần (10%)",
+        "Bài tập trên lớp (10%) và Bài tập trên LMS (10%)",
+        "Thảo luận nhóm (10%) và Thuyết trình (10%)"
+      ],
+      "answer": 0,
+      "explanation": "Mục 5.4 đề cương SP1035 ghi rõ: cột “Khác” chiếm 20% gồm Đánh giá tự luận (10%: 01 bài kiểm tra trên lớp/về nhà) và Chuyên cần (10%: điểm danh, phát biểu,...). Môn không có thi giữa kì; bài tập trên LMS là hoạt động học tập bắt buộc chứ không tách thành cột điểm riêng."
+    },
+    {
+      "id": "c08-12",
+      "topic": "Đề cương SP1035 · Điều kiện dự thi",
+      "lo": "GT",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Đề cương SP1035 (DCMH) · Mục 5.4 Hướng dẫn cách học",
+      "prompt": "Theo đề cương SP1035, sinh viên cần tham dự tối thiểu bao nhiêu phần trăm số buổi học trực tiếp trên lớp?",
+      "options": [
+        "50%",
+        "65%",
+        "80%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "Đề cương yêu cầu sinh viên tham dự ít nhất 80% các buổi học trực tiếp trên lớp (tương đương không vắng quá 20% số buổi). Đây là một trong các điều kiện để đủ điều kiện dự thi kết thúc môn, bên cạnh điểm bài tập lớn khác 0 và hoàn thành hoạt động học tập trên LMS."
+    },
+    {
+      "id": "c08-13",
+      "topic": "Đề cương SP1035 · Điều kiện dự thi",
+      "lo": "GT",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Đề cương SP1035 (DCMH) · Mục 5.4 Hướng dẫn cách học",
+      "prompt": "Theo đề cương SP1035, đối với sinh viên khóa từ 2021 trở lại đây, mức điểm nào được xem là đạt (loại ĐẠT) để đủ điều kiện dự thi kết thúc môn?",
+      "options": [
+        "Từ 3,0 điểm trở lên trên thang điểm 10",
+        "Từ 4,0 điểm trở lên trên thang điểm 10",
+        "Từ 5,0 điểm trở lên trên thang điểm 10",
+        "Chỉ cần điểm bài tập lớn lớn hơn 0, không phụ thuộc thang điểm đạt"
+      ],
+      "answer": 1,
+      "explanation": "Đề cương nêu rõ: với bậc đại học khóa từ 2021 trở lại đây, loại ĐẠT là từ 4,0 điểm trên thang điểm 10; nếu không đạt mức này (hoặc điểm bài tập lớn bằng 0) thì không đủ điều kiện dự thi kết thúc môn. Ngưỡng 5,0/10 là cách tính điểm đạt theo thang truyền thống, không phải quy định hiện hành trong đề cương."
+    },
+    {
+      "id": "c08-14",
+      "topic": "Đề cương SP1035 · Chuẩn đầu ra",
+      "lo": "GT",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Đề cương SP1035 (DCMH) · Mục 4.2 Chuẩn đầu ra học phần",
+      "prompt": "Theo đề cương SP1035, chuẩn đầu ra LO.2 của học phần thuộc nhóm nào?",
+      "options": [
+        "Kiến thức (K, mức 2)",
+        "Kỹ năng (S, mức 3)",
+        "Mức tự chủ và trách nhiệm (A, mức 2)",
+        "Thái độ chính trị (P, mức 1)"
+      ],
+      "answer": 1,
+      "explanation": "Đề cương xác định 3 nhóm chuẩn đầu ra: LO.1 – Kiến thức (K, mức 2: nhận biết nội dung cốt lõi); LO.2 – Kỹ năng (S, mức 3: sử dụng kiến thức đã học để làm rõ bản chất một số vấn đề chính trị – xã hội trong thực tiễn); LO.3 – Mức tự chủ và trách nhiệm (A, mức 2: thực hiện theo nguyên lý của chủ nghĩa Mác – Lênin về CNXH và đường lối xây dựng CNXH ở Việt Nam)."
+    }
+  ]
+}

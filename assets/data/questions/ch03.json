@@ -1,0 +1,781 @@
+{
+  "chapter": 3,
+  "title": "Chương 3 — CNXH và thời kỳ quá độ lên CNXH",
+  "updated": "2026-12-29",
+  "questions": [
+    {
+      "id": "c03-01",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 2",
+      "prompt": "Đặc trưng cơ bản của chủ nghĩa xã hội về phương diện chính trị là gì?",
+      "options": [
+        "Nền chuyên chính của một nhóm thiểu số cầm quyền",
+        "Hệ thống pháp luật kiểm soát chặt chẽ",
+        "Nhà nước do giai cấp tư sản lãnh đạo",
+        "Nhà nước thuộc về nhân dân lao động"
+      ],
+      "answer": 3,
+      "explanation": "Theo giáo trình, đặc trưng bản chất của CNXH về chính trị là nhà nước kiểu mới mang bản chất giai cấp công nhân, đại biểu cho lợi ích, quyền lực và ý chí của nhân dân lao động – tức nhà nước thuộc về nhân dân lao động. Nhà nước do giai cấp tư sản lãnh đạo là đặc trưng của chủ nghĩa tư bản; pháp luật kiểm soát chặt chẽ hay nền chuyên chính của một nhóm thiểu số đều không phản ánh bản chất dân chủ của CNXH."
+    },
+    {
+      "id": "c03-02",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 3",
+      "prompt": "Đặc trưng nào sau đây thể hiện thuộc tính bản chất của chủ nghĩa xã hội vì con người và do con người?",
+      "options": [
+        "Chủ nghĩa xã hội có mối quan hệ hữu nghị với các nước",
+        "Chủ nghĩa xã hội có nền kinh tế phát triển cao",
+        "Chủ nghĩa xã hội có nhà nước kiểu mới",
+        "Chủ nghĩa xã hội do nhân dân làm chủ"
+      ],
+      "answer": 3,
+      "explanation": "Chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ – thuộc tính bản chất thể hiện con người vừa là mục tiêu, vừa là chủ thể của xã hội mới. Quan hệ hữu nghị với các nước, nền kinh tế phát triển cao hay nhà nước kiểu mới đều là những đặc trưng của CNXH, nhưng không trực tiếp thể hiện tính chất “vì con người và do con người” như quyền làm chủ của nhân dân."
+    },
+    {
+      "id": "c03-03",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 13",
+      "prompt": "Theo chủ nghĩa Mác – Lênin, giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa là gì?",
+      "options": [
+        "Chủ nghĩa xã hội",
+        "Chủ nghĩa cộng sản",
+        "Thời kỳ quá độ",
+        "Chủ nghĩa tư bản"
+      ],
+      "answer": 0,
+      "explanation": "Theo quan điểm của chủ nghĩa Mác – Lênin, hình thái kinh tế – xã hội cộng sản chủ nghĩa phát triển qua hai giai đoạn: giai đoạn đầu là chủ nghĩa xã hội, giai đoạn cao là chủ nghĩa cộng sản. Thời kỳ quá độ là giai đoạn cải biến cách mạng từ xã hội tư bản chủ nghĩa (và tiền tư bản) sang giai đoạn đầu đó, không phải là bản thân giai đoạn đầu; chủ nghĩa tư bản thuộc hình thái kinh tế – xã hội khác."
+    },
+    {
+      "id": "c03-04",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 18",
+      "prompt": "Một trong những đặc trưng cơ bản của chủ nghĩa xã hội là gì?",
+      "options": [
+        "Từng bước xóa bỏ chế độ công hữu, đồng thời thiết lập chế độ tư hữu về tư liệu sản xuất chủ yếu của xã hội",
+        "Thực hiện rộng rãi nguyên tắc phân phối theo nhu cầu của người lao động trong xã hội",
+        "Từng bước xóa bỏ chế độ sở hữu tư nhân tư bản chủ nghĩa, thiết lập chế độ công hữu về tư liệu sản xuất chủ yếu",
+        "Xây dựng nhà nước mang bản chất phi giai cấp, đứng trên các tầng lớp xã hội"
+      ],
+      "answer": 2,
+      "explanation": "Đặc trưng kinh tế của CNXH là từng bước xóa bỏ chế độ sở hữu tư nhân tư bản chủ nghĩa, thiết lập chế độ công hữu về tư liệu sản xuất chủ yếu, phù hợp với tính xã hội hóa ngày càng cao của lực lượng sản xuất. Phương án đảo ngược (xóa công hữu, thiết lập tư hữu) là đặc trưng của chủ nghĩa tư bản; phân phối theo nhu cầu thuộc giai đoạn cao chủ nghĩa cộng sản; nhà nước phi giai cấp là quan niệm sai vì nhà nước XHCN mang bản chất giai cấp công nhân."
+    },
+    {
+      "id": "c03-05",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 19",
+      "prompt": "Một trong những đặc trưng cơ bản của xã hội xã hội chủ nghĩa là gì?",
+      "options": [
+        "Xóa bỏ chế độ sở hữu tư nhân, thiết lập chế độ sở hữu nhà nước về tư liệu sản xuất xã hội",
+        "Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ tư hữu về tư liệu sản xuất chủ yếu của xã hội",
+        "Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
+        "Chủ nghĩa xã hội có nền kinh tế phát triển cao do giai cấp công nhân lãnh đạo và làm chủ xã hội"
+      ],
+      "answer": 2,
+      "explanation": "Đặc trưng kinh tế của CNXH là nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu, tạo cơ sở cho quyền làm chủ của nhân dân lao động và xóa bỏ bóc lột. Phương án nêu “chế độ tư hữu” là đặc trưng của chủ nghĩa tư bản; xóa bỏ sở hữu tư nhân một cách giản đơn hoặc quy xã hội XHCN chỉ do giai cấp công nhân làm chủ đều không đúng với đặc trưng xã hội do nhân dân lao động làm chủ."
+    },
+    {
+      "id": "c03-06",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 20",
+      "prompt": "Phân phối theo lao động là hình thức phân phối cơ bản của xã hội nào?",
+      "options": [
+        "Xã hội xã hội chủ nghĩa",
+        "Xã hội công xã nguyên thủy",
+        "Xã hội tư bản chủ nghĩa",
+        "Xã hội cộng sản chủ nghĩa"
+      ],
+      "answer": 0,
+      "explanation": "Nguyên tắc “làm theo năng lực, hưởng theo lao động” là hình thức phân phối cơ bản của xã hội xã hội chủ nghĩa – giai đoạn thấp của hình thái kinh tế – xã hội cộng sản chủ nghĩa, khi lao động còn là thước đo phân phối. Xã hội cộng sản chủ nghĩa giai đoạn cao phân phối theo nhu cầu; công xã nguyên thủy phân phối bình quân; xã hội tư bản chủ nghĩa phân phối chủ yếu theo tư bản và giá trị thặng dư."
+    },
+    {
+      "id": "c03-07",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 4",
+      "prompt": "Sự khác biệt về chất giữa hình thái kinh tế – xã hội cộng sản chủ nghĩa so với các hình thái kinh tế – xã hội ra đời trước là gì?",
+      "options": [
+        "Bản chất nhân văn, nhân đạo, vì sự nghiệp giải phóng giai cấp, giải phóng xã hội, giải phóng con người",
+        "Việc hội nhập sâu rộng vào nền kinh tế thế giới và tham gia chuỗi giá trị toàn cầu",
+        "Việc sở hữu đối với các tư liệu sản xuất chủ yếu, tổ chức quản lý và phân phối sản phẩm",
+        "Việc áp dụng các thành tựu của khoa học – công nghệ vào sản xuất"
+      ],
+      "answer": 0,
+      "explanation": "Điểm khác biệt về chất của hình thái kinh tế – xã hội cộng sản chủ nghĩa là bản chất nhân văn, nhân đạo sâu sắc: xóa bỏ áp bức, bóc lột, giải phóng giai cấp, dân tộc, xã hội và con người, xây dựng xã hội vì con người. Hội nhập kinh tế, cách thức sở hữu – quản lý – phân phối hay áp dụng khoa học – công nghệ là những đặc điểm chung của nhiều hình thái kinh tế – xã hội, không phải nét khác biệt về chất mang tính bản chất của chủ nghĩa cộng sản."
+    },
+    {
+      "id": "c03-08",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 9",
+      "prompt": "Đặc trưng thể hiện thuộc tính bản chất của chủ nghĩa xã hội là gì?",
+      "options": [
+        "Chủ nghĩa xã hội tạo điều kiện cho con người phát triển toàn diện",
+        "Chế độ công hữu về tư liệu sản xuất chủ yếu",
+        "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại",
+        "Chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ"
+      ],
+      "answer": 3,
+      "explanation": "Thuộc tính bản chất của CNXH là nhân dân lao động làm chủ: quyền lực xã hội thuộc về nhân dân, con người là mục tiêu và động lực phát triển. Công hữu về tư liệu sản xuất, nền kinh tế phát triển cao hay điều kiện phát triển toàn diện con người đều là những đặc trưng quan trọng của CNXH, nhưng quyền làm chủ của nhân dân lao động mới là thuộc tính bản chất chi phối các đặc trưng còn lại."
+    },
+    {
+      "id": "c03-09",
+      "topic": "3.1 Chủ nghĩa xã hội – giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+      "lo": "C3.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Ngoài tư cách là một học thuyết, một phong trào và một chế độ xã hội, chủ nghĩa xã hội còn được tiếp cận với tư cách nào sau đây?",
+      "options": [
+        "Một giai đoạn của hình thái tư bản chủ nghĩa",
+        "Một trào lưu tư tưởng phi giai cấp",
+        "Một hình thái kinh tế – xã hội cộng sản chủ nghĩa",
+        "Một mô hình kinh tế không mang tính lịch sử"
+      ],
+      "answer": 2,
+      "explanation": "Chủ nghĩa xã hội thường được tiếp cận ở bốn góc độ: một học thuyết chính trị – xã hội, một phong trào đấu tranh của nhân dân lao động, một chế độ xã hội tốt đẹp và một hình thái kinh tế – xã hội (hình thái cộng sản chủ nghĩa, giai đoạn đầu là CNXH). Các phương án còn lại đều là cách hiểu sai: CNXH không thuộc hình thái tư bản chủ nghĩa, không phải trào lưu tư tưởng phi giai cấp và cũng không phải mô hình kinh tế thuần túy tách khỏi quan hệ sản xuất."
+    },
+    {
+      "id": "c03-10",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 6",
+      "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, đấu tranh giai cấp thể hiện chủ yếu như thế nào?",
+      "options": [
+        "Giải quyết các xung đột xã hội còn tồn tại",
+        "Xóa bỏ ngay các thành phần kinh tế phi xã hội chủ nghĩa",
+        "Xây dựng xã hội không có đối thoại chính trị",
+        "Quy đấu tranh giai cấp thành mâu thuẫn lao động trí óc – chân tay"
+      ],
+      "answer": 0,
+      "explanation": "Trong thời kỳ quá độ còn tồn tại nhiều giai cấp, tầng lớp với lợi ích khác nhau nên đấu tranh giai cấp vẫn diễn ra, chủ yếu nhằm giải quyết những xung đột xã hội còn tồn tại, bảo vệ và mở rộng thành quả cách mạng. Các phương án còn lại đều sai: không thể xóa bỏ ngay các thành phần kinh tế ngoài nhà nước, không thể xây dựng xã hội không có đối thoại chính trị và không thể quy đấu tranh giai cấp thành mâu thuẫn lao động trí óc – chân tay."
+    },
+    {
+      "id": "c03-11",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 12",
+      "prompt": "Theo quan điểm Mác – Lênin, thời kỳ quá độ lên chủ nghĩa xã hội có gì đặc trưng?",
+      "options": [
+        "Kinh tế tư bản chủ nghĩa vẫn giữ vai trò thống trị",
+        "Nhà nước chuyên chính độc quyền nắm giữ quyền lực",
+        "Không còn giai cấp, xã hội đồng đều về lợi ích",
+        "Xen kẽ nhiều yếu tố kinh tế, xã hội cũ mới"
+      ],
+      "answer": 3,
+      "explanation": "Đặc trưng bao trùm của thời kỳ quá độ là sự đan xen, xen kẽ giữa những yếu tố của xã hội cũ và những nhân tố của xã hội mới trên các lĩnh vực kinh tế, chính trị, văn hóa, xã hội. Trong thời kỳ này kinh tế nhiều thành phần, giai cấp và tầng lớp còn tồn tại, nhà nước chuyên chính vô sản được thiết lập; vì vậy các phương án nói kinh tế TBCN giữ vai trò thống trị, chỉ có nhà nước độc quyền hay không còn giai cấp đều sai."
+    },
+    {
+      "id": "c03-12",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 1",
+      "prompt": "Đâu là tiền đề, điều kiện cho sự ra đời của hình thái kinh tế – xã hội cộng sản chủ nghĩa?",
+      "options": [
+        "Hình thái kinh tế – xã hội cộng sản tự ra đời như một tất yếu",
+        "Sự phát triển của quan hệ sản xuất và sự trưởng thành của giai cấp tư sản trong xã hội",
+        "Có sự lãnh đạo của Đảng Cộng sản chống lại chính quyền giai cấp tư sản",
+        "Sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân"
+      ],
+      "answer": 3,
+      "explanation": "Hai điều kiện khách quan làm xuất hiện hình thái kinh tế – xã hội cộng sản chủ nghĩa là sự phát triển của lực lượng sản xuất (trình độ xã hội hóa ngày càng cao) và sự trưởng thành của giai cấp công nhân – lực lượng có sứ mệnh lịch sử lãnh đạo cách mạng. Hình thái mới không “tự ra đời” mà là kết quả của quá trình cải biến cách mạng; Đảng Cộng sản lãnh đạo là điều kiện chủ quan, còn giai cấp tư sản là lực lượng đối lập chứ không phải chủ thể của sự ra đời hình thái mới."
+    },
+    {
+      "id": "c03-13",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 2",
+      "prompt": "Về phương diện kinh tế, thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội có đặc điểm gì?",
+      "options": [
+        "Thực hiện nguyên tắc phân phối làm theo năng lực hưởng theo nhu cầu",
+        "Còn tồn tại nền kinh tế nhiều thành phần, trong đó có thành phần đối lập",
+        "Còn tồn tại nhiều tư tưởng, nét văn hóa trái ngược nhau",
+        "Còn tồn tại nhiều giai cấp, tầng lớp xã hội vừa hợp tác, vừa đấu tranh với nhau"
+      ],
+      "answer": 1,
+      "explanation": "Về phương diện kinh tế, thời kỳ quá độ tồn tại nền kinh tế nhiều thành phần, trong đó có những thành phần đối lập nhau (kinh tế xã hội chủ nghĩa và những mầm mống của chủ nghĩa tư bản), phản ánh tính đan xen cũ – mới. Phân phối theo nhu cầu là đặc trưng của giai đoạn cao chủ nghĩa cộng sản; phương án về tư tưởng – văn hóa và về kết cấu giai cấp tuy đúng nhưng không phải đặc điểm kinh tế."
+    },
+    {
+      "id": "c03-14",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 8",
+      "prompt": "Đặc điểm nổi bật nhất của thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+      "options": [
+        "Kết cấu giai cấp trong xã hội đa dạng và phức tạp, đan xen tồn tại nhiều giai cấp, tầng lớp",
+        "Tồn tại nhiều yếu tố văn hóa và tư tưởng khác nhau trong xã hội mới",
+        "Tồn tại nền kinh tế nhiều thành phần trong một hệ thống kinh tế quốc dân thống nhất",
+        "Tồn tại những yếu tố của xã hội cũ bên cạnh những nhân tố mới của xã hội mới"
+      ],
+      "answer": 3,
+      "explanation": "Đặc điểm nổi bật nhất, bao trùm thời kỳ quá độ là sự tồn tại đan xen giữa những yếu tố của xã hội cũ và những nhân tố của xã hội mới, tạo nên tính chất “cũ – mới xen kẽ”. Kết cấu giai cấp đa dạng, kinh tế nhiều thành phần hay nhiều tư tưởng văn hóa khác nhau đều là biểu hiện cụ thể của sự đan xen đó, nên không phải đặc điểm nổi bật nhất mang tính khái quát."
+    },
+    {
+      "id": "c03-15",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 14",
+      "prompt": "Hai hình thức quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản là gì?",
+      "options": [
+        "Quá độ nhảy vọt và quá độ dần dần",
+        "Quá độ trực tiếp và quá độ gián tiếp",
+        "Quá độ khách quan và quá độ chủ quan",
+        "Quá độ cơ bản và quá độ không cơ bản"
+      ],
+      "answer": 1,
+      "explanation": "Theo quan điểm của chủ nghĩa Mác – Lênin, có hai hình thức quá độ: quá độ trực tiếp (từ các nước tư bản chủ nghĩa phát triển) và quá độ gián tiếp (từ các nước chưa trải qua chủ nghĩa tư bản phát triển, bỏ qua chế độ tư bản chủ nghĩa). Các cặp “nhảy vọt – dần dần”, “khách quan – chủ quan”, “cơ bản – không cơ bản” không phải cách phân loại hai hình thức quá độ trong giáo trình."
+    },
+    {
+      "id": "c03-16",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 15",
+      "prompt": "“Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kia. Thích ứng với thời kỳ ấy là một thời kỳ quá độ chính trị, và nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản” là nhận định của nhà tư tưởng nào?",
+      "options": [
+        "C. Mác (tác phẩm “Phê phán Cương lĩnh Gôta”)",
+        "C. Mác và Ph. Ăngghen (tác phẩm “Tuyên ngôn Đảng Cộng sản”)",
+        "Ph. Ăngghen (tác phẩm “Chống Đuy-rinh”)",
+        "V.I. Lênin (tác phẩm “Nhà nước và cách mạng”)"
+      ],
+      "answer": 0,
+      "explanation": "Đây là luận điểm nổi tiếng của C. Mác trong tác phẩm “Phê phán Cương lĩnh Gôta” (1875), nói về thời kỳ quá độ chính trị giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa, với nhà nước chuyên chính cách mạng của giai cấp vô sản. Luận điểm này thường bị ghép nhầm cho Ph. Ăngghen hoặc V.I. Lênin – những người sau đó tiếp tục phát triển lý luận về chuyên chính vô sản và thời kỳ quá độ."
+    },
+    {
+      "id": "c03-17",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 2",
+      "prompt": "Các nhà kinh điển của chủ nghĩa Mác – Lênin dùng cụm từ “những cơn đau đẻ kéo dài” để nói đến giai đoạn nào trong hình thái kinh tế – xã hội cộng sản chủ nghĩa?",
+      "options": [
+        "Thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội",
+        "Quá trình đấu tranh giành chính quyền của giai cấp vô sản",
+        "Giai đoạn cao – xã hội cộng sản chủ nghĩa",
+        "Giai đoạn thấp – xã hội xã hội chủ nghĩa"
+      ],
+      "answer": 0,
+      "explanation": "C. Mác dùng hình ảnh “những cơn đau đẻ kéo dài” để chỉ thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội – giai đoạn cải biến cách mạng sâu sắc, lâu dài và đầy khó khăn, phức tạp. Đây không phải giai đoạn đấu tranh giành chính quyền, cũng không phải bản thân xã hội xã hội chủ nghĩa hay xã hội cộng sản chủ nghĩa đã ổn định."
+    },
+    {
+      "id": "c03-18",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 5",
+      "prompt": "Mâu thuẫn kinh tế cơ bản của chủ nghĩa tư bản là gì?",
+      "options": [
+        "Mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất",
+        "Mâu thuẫn giữa giai cấp tư sản và giai cấp công nhân về quyền sở hữu tư liệu sản xuất và lợi ích kinh tế",
+        "Mâu thuẫn giữa tồn tại xã hội và ý thức xã hội trong đời sống tinh thần của xã hội loài người",
+        "Mâu thuẫn giữa cơ sở hạ tầng và kiến trúc thượng tầng trong mỗi hình thái kinh tế – xã hội"
+      ],
+      "answer": 0,
+      "explanation": "Mâu thuẫn kinh tế cơ bản của chủ nghĩa tư bản là mâu thuẫn giữa tính chất xã hội hóa ngày càng cao của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất. Mâu thuẫn giữa giai cấp tư sản và giai cấp công nhân là biểu hiện về mặt giai cấp của mâu thuẫn đó; còn mâu thuẫn giữa tồn tại xã hội – ý thức xã hội, cơ sở hạ tầng – kiến trúc thượng tầng là những quy luật chung của các hình thái kinh tế – xã hội."
+    },
+    {
+      "id": "c03-19",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 17",
+      "prompt": "Thực chất của thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+      "options": [
+        "Thời kỳ cải biến cách mạng từ xã hội tiền tư bản chủ nghĩa và tư bản chủ nghĩa sang xã hội xã hội chủ nghĩa",
+        "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+        "Tổ chức xây dựng và bảo vệ chế độ xã hội mới trên các lĩnh vực của đời sống xã hội",
+        "Công nghiệp hóa, hiện đại hóa đất nước nhằm xây dựng cơ sở vật chất – kỹ thuật"
+      ],
+      "answer": 0,
+      "explanation": "Thực chất của thời kỳ quá độ lên chủ nghĩa xã hội là thời kỳ cải biến cách mạng sâu sắc, toàn diện từ xã hội tiền tư bản chủ nghĩa và tư bản chủ nghĩa sang xã hội xã hội chủ nghĩa. Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa chỉ là một nội dung của quá độ gián tiếp; tổ chức xây dựng, bảo vệ chế độ mới và công nghiệp hóa, hiện đại hóa là những nhiệm vụ cụ thể, không khái quát được thực chất của cả thời kỳ."
+    },
+    {
+      "id": "c03-20",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 3 · Câu 2",
+      "prompt": "Thời kỳ quá độ lên chủ nghĩa xã hội bắt đầu từ khi nào?",
+      "options": [
+        "Đảng Cộng sản ra đời và lãnh đạo cách mạng",
+        "Giai cấp công nhân nắm được chính quyền nhà nước",
+        "Xây dựng xong cơ sở vật chất – kỹ thuật của chủ nghĩa xã hội",
+        "Đổi mới kinh tế bắt đầu được triển khai trên cả nước"
+      ],
+      "answer": 1,
+      "explanation": "Thời kỳ quá độ lên chủ nghĩa xã hội bắt đầu từ khi giai cấp công nhân và nhân dân lao động giành được chính quyền, tiến hành cải biến cách mạng để xây dựng xã hội mới. Đảng Cộng sản ra đời là điều kiện chính trị để lãnh đạo cách mạng, còn xây dựng xong cơ sở vật chất – kỹ thuật là mốc kết thúc về cơ bản thời kỳ quá độ; đổi mới kinh tế chỉ là một chủ trương trong quá trình đó."
+    },
+    {
+      "id": "c03-21",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 3 · Câu 4",
+      "prompt": "Nhiệm vụ chiến lược của thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+      "options": [
+        "Xây dựng nền văn hóa mới xã hội chủ nghĩa",
+        "Công nghiệp hóa, hiện đại hóa đất nước",
+        "Mở rộng hợp tác quốc tế trên nhiều lĩnh vực",
+        "Cải cách nền hành chính quốc gia"
+      ],
+      "answer": 1,
+      "explanation": "Nhiệm vụ chiến lược, trọng tâm của thời kỳ quá độ là công nghiệp hóa, hiện đại hóa nhằm xây dựng cơ sở vật chất – kỹ thuật của chủ nghĩa xã hội. Xây dựng văn hóa mới, mở rộng hợp tác quốc tế và cải cách hành chính là những nhiệm vụ quan trọng nhưng không phải nhiệm vụ chiến lược trung tâm quyết định nền tảng vật chất của xã hội mới."
+    },
+    {
+      "id": "c03-22",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Sau thắng lợi của cách mạng, một quốc gia có nền sản xuất nhỏ, nông nghiệp lạc hậu, chưa từng trải qua giai đoạn phát triển của chủ nghĩa tư bản. Theo lý luận của chủ nghĩa Mác – Lênin, quốc gia đó nên lựa chọn hình thức quá độ nào lên chủ nghĩa xã hội?",
+      "options": [
+        "Quá độ trực tiếp từ chủ nghĩa tư bản phát triển",
+        "Quá độ gián tiếp, bỏ qua chế độ tư bản chủ nghĩa phát triển",
+        "Đi thẳng vào giai đoạn cao của chủ nghĩa cộng sản, không cần quá độ",
+        "Giữ nguyên mô hình sản xuất cũ cho đến khi có đủ điều kiện"
+      ],
+      "answer": 1,
+      "explanation": "Đối với những nước chưa trải qua chủ nghĩa tư bản phát triển, V.I. Lênin khẳng định có thể đi theo con đường quá độ gián tiếp, bỏ qua chế độ tư bản chủ nghĩa để tiến lên chủ nghĩa xã hội. Quá độ trực tiếp chỉ phù hợp với các nước tư bản phát triển; còn bỏ qua thời kỳ quá độ hoặc duy trì mãi mô hình sản xuất cũ đều trái với quan điểm của chủ nghĩa Mác – Lênin."
+    },
+    {
+      "id": "c03-23",
+      "topic": "3.2 Thời kỳ quá độ lên chủ nghĩa xã hội",
+      "lo": "C3.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trên lĩnh vực tư tưởng – văn hóa, thời kỳ quá độ lên chủ nghĩa xã hội có đặc điểm nào sau đây?",
+      "options": [
+        "Đời sống văn hóa – tinh thần đồng nhất, không còn tàn dư của xã hội cũ",
+        "Tư tưởng của giai cấp công nhân giữ vị trí độc tôn, không có tư tưởng khác",
+        "Còn tồn tại nhiều tư tưởng, tâm lý và nét văn hóa khác nhau, thậm chí trái ngược",
+        "Văn hóa mới thay thế ngay lập tức toàn bộ văn hóa cũ"
+      ],
+      "answer": 2,
+      "explanation": "Về tư tưởng – văn hóa, thời kỳ quá độ còn tồn tại nhiều loại tư tưởng, tâm lý và nét văn hóa khác nhau, thậm chí trái ngược nhau, phản ánh sự đan xen giữa cũ và mới. Tư tưởng xã hội chủ nghĩa giữ vai trò chủ đạo nhưng không thể có vị trí độc tôn ngay lập tức; đời sống tinh thần chưa đồng nhất và văn hóa mới không thể thay thế văn hóa cũ trong một sớm một chiều."
+    },
+    {
+      "id": "c03-24",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 7",
+      "prompt": "Một nguyên tắc quan trọng để phát triển kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là gì?",
+      "options": [
+        "Phát triển đa thành phần sở hữu",
+        "Giảm vai trò của pháp luật trong quản lý kinh tế",
+        "Khu vực kinh tế nhà nước giữ vị trí độc tôn",
+        "Đóng cửa với thị trường quốc tế"
+      ],
+      "answer": 0,
+      "explanation": "Kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là nền kinh tế nhiều thành phần, nhiều hình thức sở hữu, trong đó các chủ thể thuộc các thành phần kinh tế bình đẳng, hợp tác và cạnh tranh theo pháp luật. Vì vậy phát triển đa thành phần sở hữu là nguyên tắc quan trọng; còn giảm vai trò pháp luật, để kinh tế nhà nước giữ vị trí độc tôn hay đóng cửa thị trường đều trái với đường lối đổi mới."
+    },
+    {
+      "id": "c03-25",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 10",
+      "prompt": "Yếu tố quyết định để thành công trong quá trình quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+      "options": [
+        "Dựa vào viện trợ kinh tế quốc tế là chính",
+        "Giảm chú trọng phát triển nguồn nhân lực",
+        "Hạn chế chuyển giao công nghệ hiện đại",
+        "Phát huy nội lực, hội nhập quốc tế sâu rộng"
+      ],
+      "answer": 3,
+      "explanation": "Thành công của quá trình quá độ phụ thuộc quyết định vào việc phát huy mạnh mẽ nội lực của đất nước, đồng thời tranh thủ ngoại lực thông qua hội nhập quốc tế sâu rộng. Viện trợ quốc tế chỉ là yếu tố hỗ trợ; coi nhẹ nguồn nhân lực hay hạn chế chuyển giao công nghệ sẽ cản trở công nghiệp hóa, hiện đại hóa."
+    },
+    {
+      "id": "c03-26",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 11",
+      "prompt": "Phương hướng phát triển văn hóa trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+      "options": [
+        "Ưu tiên truyền thống gia trưởng và tôn giáo",
+        "Phát triển nền văn hóa tiên tiến, đậm đà bản sắc",
+        "Xóa bỏ các giá trị truyền thống",
+        "Tập trung giáo dục kỹ năng sản xuất"
+      ],
+      "answer": 1,
+      "explanation": "Đảng xác định phát triển văn hóa, con người là một phương hướng cơ bản: xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc, vừa kế thừa tinh hoa truyền thống vừa tiếp thu tinh hoa văn hóa nhân loại. Xóa bỏ truyền thống, ưu tiên tư tưởng gia trưởng hay chỉ tập trung đào tạo kỹ năng sản xuất đều phiến diện, không phản ánh phương hướng đúng."
+    },
+    {
+      "id": "c03-27",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 14",
+      "prompt": "Trong quá trình xây dựng chủ nghĩa xã hội ở Việt Nam, đặc điểm nào dưới đây phản ánh đúng thực tiễn?",
+      "options": [
+        "Phát triển kinh tế quốc doanh tập trung",
+        "Kế thừa thành tựu đạt được dưới chế độ tư bản",
+        "Xóa bỏ các hình thức sở hữu nhỏ",
+        "Giữ nguyên mô hình sản xuất truyền thống"
+      ],
+      "answer": 1,
+      "explanation": "Bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng vẫn tiếp thu, kế thừa những thành tựu nhân loại đạt được dưới chủ nghĩa tư bản, đặc biệt về khoa học và công nghệ. Vì vậy kế thừa thành tựu dưới chế độ tư bản là đúng thực tiễn; còn phát triển kinh tế quốc doanh tập trung, xóa bỏ sở hữu nhỏ hay giữ nguyên mô hình sản xuất cũ đều không phù hợp."
+    },
+    {
+      "id": "c03-28",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 9",
+      "prompt": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) đã phát triển mô hình chủ nghĩa xã hội ở Việt Nam với mấy đặc trưng?",
+      "options": [
+        "Sáu",
+        "Tám",
+        "Bảy",
+        "Chín"
+      ],
+      "answer": 1,
+      "explanation": "Cương lĩnh 2011 xác định xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng có 8 đặc trưng: dân giàu, nước mạnh, dân chủ, công bằng, văn minh; do nhân dân làm chủ; có nền kinh tế thị trường định hướng xã hội chủ nghĩa; có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện; các dân tộc bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển; có Nhà nước pháp quyền xã hội chủ nghĩa do Đảng Cộng sản lãnh đạo; có quan hệ hữu nghị và hợp tác với các nước trên thế giới."
+    },
+    {
+      "id": "c03-29",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 11",
+      "prompt": "Theo Cương lĩnh 2011, xã hội xã hội chủ nghĩa ở Việt Nam là xã hội do ai làm chủ?",
+      "options": [
+        "Giai cấp công nhân làm chủ",
+        "Nhân dân Việt Nam làm chủ",
+        "Giai cấp nông dân làm chủ",
+        "Giai cấp tư sản làm chủ"
+      ],
+      "answer": 1,
+      "explanation": "Cương lĩnh 2011 khẳng định xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng là xã hội “do nhân dân làm chủ” – nhân dân là chủ thể của quyền lực xã hội, làm chủ đất nước và các lĩnh vực của đời sống. Đây không phải là xã hội do riêng giai cấp công nhân, giai cấp nông dân hay giai cấp tư sản làm chủ; giai cấp công nhân giữ vai trò lãnh đạo nhưng quyền làm chủ thuộc về nhân dân."
+    },
+    {
+      "id": "c03-30",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 17",
+      "prompt": "Việt Nam quá độ lên chủ nghĩa xã hội theo hình thức nào?",
+      "options": [
+        "Quá độ gián tiếp",
+        "Quá độ khách quan",
+        "Quá độ chủ quan",
+        "Quá độ trực tiếp"
+      ],
+      "answer": 0,
+      "explanation": "Việt Nam quá độ lên chủ nghĩa xã hội theo hình thức quá độ gián tiếp – bỏ qua chế độ tư bản chủ nghĩa phát triển, từ một nước nông nghiệp lạc hậu đi lên chủ nghĩa xã hội. “Quá độ khách quan” và “quá độ chủ quan” không phải các hình thức quá độ; còn quá độ trực tiếp là con đường của những nước đã trải qua chủ nghĩa tư bản phát triển."
+    },
+    {
+      "id": "c03-31",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 1",
+      "prompt": "Tại sao nói quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là sự lựa chọn duy nhất đúng, khoa học, phản ánh đúng quy luật phát triển khách quan của cách mạng Việt Nam trong thời đại ngày nay?",
+      "options": [
+        "Do Đảng Cộng sản Việt Nam có đường lối cách mạng đúng đắn, sáng tạo",
+        "Vì đó là xu thế tất yếu của thời đại trên phạm vi toàn thế giới hiện nay",
+        "Vì nó đáp ứng nguyện vọng của dân tộc, nhân dân và xu thế phát triển của thời đại",
+        "Do sự phát triển của lực lượng sản xuất trong nước sau khi giành chính quyền"
+      ],
+      "answer": 2,
+      "explanation": "Việc lựa chọn con đường bỏ qua chế độ tư bản chủ nghĩa xuất phát từ điều kiện lịch sử – xã hội của đất nước và xu thế của thời đại: con đường đó đáp ứng nguyện vọng của dân tộc, nhân dân và phản ánh xu thế phát triển của thời đại. Phương án nêu xu thế thời đại chung chưa bao quát được nguyện vọng dân tộc; đường lối đúng đắn của Đảng và sự phát triển của lực lượng sản xuất là những yếu tố quan trọng nhưng không tự bảo đảm tính “duy nhất đúng, khoa học” nếu tách khỏi nguyện vọng nhân dân và xu thế thời đại."
+    },
+    {
+      "id": "c03-32",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 3 · Câu 5",
+      "prompt": "Cơ chế vận hành tổng quát của hệ thống chính trị xã hội chủ nghĩa ở Việt Nam được xác định là gì?",
+      "options": [
+        "Kinh tế thị trường định hướng xã hội chủ nghĩa",
+        "Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ",
+        "Công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức",
+        "Phát triển văn hóa, con người, bảo đảm an sinh xã hội"
+      ],
+      "answer": 1,
+      "explanation": "Trong xây dựng chủ nghĩa xã hội ở Việt Nam, Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ là cơ chế vận hành tổng quát của hệ thống chính trị, bảo đảm quyền lực nhà nước thuộc về nhân dân. Kinh tế thị trường định hướng xã hội chủ nghĩa, công nghiệp hóa – hiện đại hóa, phát triển văn hóa – con người là các phương hướng, nhiệm vụ cụ thể chứ không phải cơ chế vận hành hệ thống chính trị."
+    },
+    {
+      "id": "c03-33",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 3 · Câu 6",
+      "prompt": "Giai đoạn 1975 – 1986 ở Việt Nam được gọi là gì?",
+      "options": [
+        "Thời kỳ quá độ ở miền Bắc",
+        "Thời kỳ quá độ toàn quốc (cơ chế bao cấp)",
+        "Thời kỳ đổi mới đất nước (từ năm 1986)",
+        "Thời kỳ xây dựng chủ nghĩa xã hội ở miền Nam"
+      ],
+      "answer": 1,
+      "explanation": "Sau năm 1975, cả nước bước vào thời kỳ quá độ lên chủ nghĩa xã hội trên phạm vi toàn quốc, thực hiện cơ chế kế hoạch hóa tập trung, bao cấp; giai đoạn này kéo dài đến năm 1986. Thời kỳ quá độ ở miền Bắc là 1954 – 1975; còn từ năm 1986 là thời kỳ đổi mới đất nước."
+    },
+    {
+      "id": "c03-34",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Nội hàm đúng của chủ trương “quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa” ở Việt Nam là gì?",
+      "options": [
+        "Bỏ qua toàn bộ những thành tựu khoa học – công nghệ và văn minh của nhân loại đã đạt được dưới chủ nghĩa tư bản",
+        "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu thành tựu nhân loại",
+        "Bỏ qua thời kỳ quá độ, đi thẳng từ xã hội tư bản chủ nghĩa lên giai đoạn cao của chủ nghĩa cộng sản",
+        "Bỏ qua việc phát triển nền kinh tế thị trường và chủ động, tích cực hội nhập quốc tế ngày càng sâu rộng"
+      ],
+      "answer": 1,
+      "explanation": "Bỏ qua chế độ tư bản chủ nghĩa là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng vẫn tiếp thu, kế thừa những thành tựu mà nhân loại đạt được dưới chủ nghĩa tư bản, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất. Vì vậy không thể bỏ qua thành tựu nhân loại, không bỏ qua thời kỳ quá độ và cũng không bỏ qua kinh tế thị trường, hội nhập quốc tế."
+    },
+    {
+      "id": "c03-35",
+      "topic": "3.3 Quá độ lên chủ nghĩa xã hội ở Việt Nam",
+      "lo": "C3.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong thảo luận về đường lối phát triển kinh tế ở Việt Nam, bạn A cho rằng cần “xóa bỏ ngay kinh tế tư nhân”, còn bạn B khẳng định phải phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa nhiều thành phần. Quan điểm nào phù hợp với chủ trương của Đảng?",
+      "options": [
+        "Bạn A đúng, vì kinh tế tư nhân đi ngược lại bản chất của chủ nghĩa xã hội",
+        "Bạn A đúng, vì cần đồng nhất các hình thức sở hữu trước khi xây dựng chủ nghĩa xã hội",
+        "Bạn B đúng, vì nền kinh tế thị trường định hướng xã hội chủ nghĩa có nhiều thành phần cùng phát triển",
+        "Bạn B đúng, vì kinh tế tư nhân giữ vai trò quyết định trong nền kinh tế quốc dân"
+      ],
+      "answer": 2,
+      "explanation": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam có nhiều hình thức sở hữu, nhiều thành phần kinh tế; kinh tế nhà nước giữ vai trò chủ đạo, kinh tế tư nhân là một động lực quan trọng nên không thể xóa bỏ ngay. Vì vậy quan điểm của bạn B phù hợp với chủ trương của Đảng; còn bạn A và phương án nói kinh tế tư nhân giữ vai trò quyết định đều sai."
+    },
+    {
+      "id": "c03-36",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Vì sao chủ nghĩa tư bản hiện nay vẫn còn sức sống nhất định dù đã bộc lộ nhiều khuyết tật?",
+      "options": [
+        "Vì chủ nghĩa tư bản đã xóa bỏ chế độ chiếm hữu tư nhân về tư liệu sản xuất",
+        "Vì các nước xã hội chủ nghĩa đã ngừng đấu tranh tư tưởng với chủ nghĩa tư bản",
+        "Vì chủ nghĩa tư bản có khả năng tự điều chỉnh, thích ứng với điều kiện mới",
+        "Vì mâu thuẫn cơ bản giữa lực lượng sản xuất và quan hệ sản xuất đã được giải quyết"
+      ],
+      "answer": 2,
+      "explanation": "Chủ nghĩa tư bản hiện nay còn sức sống nhất định nhờ khả năng tự điều chỉnh: ứng dụng thành tựu cách mạng khoa học – công nghệ, thích ứng với toàn cầu hóa, mở rộng phúc lợi xã hội và tăng cường vai trò điều tiết của nhà nước tư sản. Tuy nhiên, những điều chỉnh đó không xóa bỏ chế độ chiếm hữu tư nhân tư bản chủ nghĩa và không giải quyết được mâu thuẫn cơ bản của chủ nghĩa tư bản."
+    },
+    {
+      "id": "c03-37",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Biểu hiện nào sau đây cho thấy những điều chỉnh của chủ nghĩa tư bản hiện nay không giải quyết được mâu thuẫn cơ bản của nó?",
+      "options": [
+        "Khủng hoảng kinh tế định kỳ, phân hóa giàu nghèo và xung đột xã hội vẫn tiếp diễn",
+        "Các nước tư bản phát triển vẫn đạt được tiến bộ về khoa học – công nghệ",
+        "Nhà nước tư sản mở rộng các chương trình phúc lợi xã hội cho người dân",
+        "Các công ty xuyên quốc gia mở rộng đầu tư ra nhiều khu vực trên thế giới"
+      ],
+      "answer": 0,
+      "explanation": "Dù tự điều chỉnh, chủ nghĩa tư bản vẫn thường xuyên lâm vào khủng hoảng, phân hóa giàu nghèo sâu sắc và xung đột xã hội gia tăng – đó là biểu hiện của mâu thuẫn giữa tính xã hội hóa lực lượng sản xuất với chiếm hữu tư nhân tư bản chủ nghĩa chưa được giải quyết. Tiến bộ khoa học – công nghệ, phúc lợi xã hội hay mở rộng đầu tư toàn cầu là biểu hiện sức sống và khả năng thích ứng, không phải bằng chứng khắc phục được mâu thuẫn cơ bản."
+    },
+    {
+      "id": "c03-38",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Những điều chỉnh của chủ nghĩa tư bản hiện nay có ý nghĩa như thế nào đối với xu hướng vận động lên chủ nghĩa xã hội?",
+      "options": [
+        "Chứng tỏ chủ nghĩa tư bản là nấc thang cuối cùng của lịch sử loài người",
+        "Đã giải quyết triệt để mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất",
+        "Làm chậm nhưng không xóa bỏ được tính tất yếu của xu hướng đi lên chủ nghĩa xã hội",
+        "Làm triệt tiêu sứ mệnh lịch sử của giai cấp công nhân trên toàn thế giới"
+      ],
+      "answer": 2,
+      "explanation": "Những điều chỉnh của chủ nghĩa tư bản hiện nay có thể làm dịu bớt mâu thuẫn, kéo dài đời sống của nó, nhưng không thể xóa bỏ mâu thuẫn cơ bản giữa tính xã hội hóa của lực lượng sản xuất và chế độ chiếm hữu tư nhân. Vì vậy xu hướng tất yếu đi lên chủ nghĩa xã hội vẫn được khẳng định, chỉ diễn ra qua những bước quanh co, phức tạp hơn; chủ nghĩa tư bản không phải nấc thang cuối cùng của lịch sử."
+    },
+    {
+      "id": "c03-39",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Theo C. Mác trong tác phẩm “Phê phán Cương lĩnh Gôta”, giai đoạn cao của xã hội cộng sản chủ nghĩa thực hiện nguyên tắc phân phối nào?",
+      "options": [
+        "Làm theo năng lực, hưởng theo lao động",
+        "Phân phối theo vốn đóng góp và giá trị tài sản",
+        "Làm theo năng lực, hưởng theo nhu cầu",
+        "Phân phối bình quân, không phân biệt nhu cầu và lao động"
+      ],
+      "answer": 2,
+      "explanation": "Trong “Phê phán Cương lĩnh Gôta”, C. Mác phân biệt hai giai đoạn: giai đoạn thấp (chủ nghĩa xã hội) thực hiện nguyên tắc “làm theo năng lực, hưởng theo lao động”; giai đoạn cao (chủ nghĩa cộng sản) thực hiện “làm theo năng lực, hưởng theo nhu cầu”. Phân phối theo vốn là đặc trưng của chủ nghĩa tư bản, còn phân phối bình quân không phân biệt lao động và nhu cầu là quan điểm sai lầm bị C. Mác phê phán."
+    },
+    {
+      "id": "c03-40",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Theo lý luận của chủ nghĩa Mác – Lênin, nhà nước sẽ tiêu vong khi nào?",
+      "options": [
+        "Khi xã hội phát triển tới chủ nghĩa cộng sản, không còn giai cấp đối kháng",
+        "Ngay khi giai cấp công nhân giành được chính quyền nhà nước",
+        "Khi thời kỳ quá độ kết thúc, bước vào chủ nghĩa xã hội",
+        "Khi nhà nước xã hội chủ nghĩa quản lý được nền kinh tế theo kế hoạch"
+      ],
+      "answer": 0,
+      "explanation": "Theo Ph. Ăngghen và V.I. Lênin, nhà nước là sản phẩm của mâu thuẫn giai cấp; đến giai đoạn cao của chủ nghĩa cộng sản, khi không còn giai cấp và đối kháng giai cấp thì nhà nước tiêu vong dần dần. Trong thời kỳ quá độ và cả giai đoạn thấp (chủ nghĩa xã hội), nhà nước vẫn còn tồn tại; vì vậy nhà nước không tiêu vong ngay khi giành chính quyền hay khi mới kết thúc thời kỳ quá độ."
+    },
+    {
+      "id": "c03-41",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "So với giai đoạn cao của chủ nghĩa cộng sản, xã hội xã hội chủ nghĩa (giai đoạn thấp) vẫn còn tồn tại yếu tố nào sau đây?",
+      "options": [
+        "Sự phân phối theo nhu cầu của từng thành viên",
+        "Nhà nước đã tiêu vong, xã hội tự quản lý theo nhu cầu",
+        "Sự khác biệt giữa lao động trí óc – chân tay, thành thị – nông thôn",
+        "Tình trạng người bóc lột người trong quan hệ sản xuất thống trị"
+      ],
+      "answer": 2,
+      "explanation": "Theo C. Mác và Ph. Ăngghen, xã hội xã hội chủ nghĩa vừa thoát thai từ chủ nghĩa tư bản nên còn mang những vết tích của xã hội cũ: vẫn còn giai cấp, tầng lớp, còn sự khác biệt giữa lao động trí óc và chân tay, giữa thành thị và nông thôn. Đến giai đoạn cao của chủ nghĩa cộng sản, những khác biệt đó mới dần bị xóa bỏ cùng với sự tiêu vong của nhà nước và phân phối theo nhu cầu."
+    },
+    {
+      "id": "c03-42",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Theo so sánh giữa hai giai đoạn của hình thái kinh tế – xã hội cộng sản chủ nghĩa, quy luật giá trị còn tác động trong giai đoạn nào?",
+      "options": [
+        "Trong giai đoạn cao của chủ nghĩa cộng sản",
+        "Trong cả giai đoạn thấp và giai đoạn cao",
+        "Trong giai đoạn cao, sau khi thời kỳ quá độ kết thúc",
+        "Trong giai đoạn thấp – xã hội xã hội chủ nghĩa"
+      ],
+      "answer": 3,
+      "explanation": "Trong giai đoạn thấp (chủ nghĩa xã hội), sản xuất còn mang tính hàng hóa nên quy luật giá trị vẫn còn tác động; đây là lý do các nước xã hội chủ nghĩa có thể sử dụng kinh tế thị trường trong thời kỳ quá độ. Đến giai đoạn cao của chủ nghĩa cộng sản, sản xuất nhằm trực tiếp đáp ứng nhu cầu xã hội, không còn trao đổi hàng hóa nên quy luật giá trị không còn tác động."
+    },
+    {
+      "id": "c03-43",
+      "topic": "3.4 Sức sống của chủ nghĩa tư bản hiện nay và so sánh CNXH với CNC",
+      "lo": "C3.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Một ý kiến cho rằng: “Chủ nghĩa tư bản hiện nay đã ứng dụng khoa học – công nghệ hiện đại và thực hiện nhiều chính sách phúc lợi nên mâu thuẫn cơ bản của nó đã được khắc phục, không cần thiết đi lên chủ nghĩa xã hội nữa.” Cách đánh giá nào sau đây là đúng?",
+      "options": [
+        "Đúng, vì các nước tư bản hiện nay không còn khủng hoảng kinh tế",
+        "Đúng, vì mức sống ở nhiều nước tư bản phát triển đã cao hơn trước",
+        "Sai, vì cách mạng khoa học – công nghệ hiện đại đã làm chủ nghĩa tư bản khủng hoảng toàn diện",
+        "Sai, vì mâu thuẫn cơ bản vẫn tồn tại; xu hướng đi lên chủ nghĩa xã hội vẫn là tất yếu khách quan"
+      ],
+      "answer": 3,
+      "explanation": "Nhận định trên sai vì những điều chỉnh hiện nay chỉ giúp chủ nghĩa tư bản thích ứng tạm thời, không xóa bỏ được mâu thuẫn giữa tính xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa. Khủng hoảng, phân hóa giàu nghèo và bất công xã hội vẫn tiếp diễn; do đó xu hướng tất yếu đi lên chủ nghĩa xã hội vẫn khách quan, không phụ thuộc vào việc chủ nghĩa tư bản quay lại lạc hậu hay không."
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "chapter": 4,
+  "title": "Chương 4 — Dân chủ XHCN và Nhà nước XHCN",
+  "updated": "2026-12-29",
+  "questions": [
+    {
+      "id": "c04-01",
+      "topic": "4.1 Quan niệm về dân chủ và các nền dân chủ trong lịch sử",
+      "lo": "C4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 9",
+      "prompt": "Điểm khác biệt cơ bản giữa dân chủ chủ nô, dân chủ tư sản và dân chủ xã hội chủ nghĩa nằm ở:",
+      "options": [
+        "Cách thức tổ chức bộ máy nhà nước",
+        "Sự phát triển của nền kinh tế",
+        "Sự phát triển của hệ thống pháp luật",
+        "Đối tượng sở hữu quyền lực nhà nước"
+      ],
+      "answer": 3,
+      "explanation": "Cả ba nền dân chủ đều có bộ máy nhà nước, pháp luật và trình độ kinh tế khác nhau, nhưng tiêu chí phân biệt bản chất là giai cấp nào nắm quyền lực nhà nước: chủ nô, tư sản hay nhân dân lao động. Vì vậy, điểm khác biệt cơ bản nằm ở đối tượng sở hữu quyền lực nhà nước."
+    },
+    {
+      "id": "c04-02",
+      "topic": "4.1 Quan niệm về dân chủ và các nền dân chủ trong lịch sử",
+      "lo": "C4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 7",
+      "prompt": "Sắp xếp theo trình tự từ thấp đến cao sự ra đời và phát triển của các hình thức dân chủ trong lịch sử xã hội:",
+      "options": [
+        "Dân chủ nguyên thủy, dân chủ chủ nô, dân chủ phong kiến, dân chủ vô sản",
+        "Dân chủ nguyên thủy, dân chủ phong kiến, dân chủ tư sản, dân chủ vô sản",
+        "Dân chủ nguyên thủy, dân chủ chủ nô, dân chủ tư sản, dân chủ vô sản",
+        "Dân chủ quân sự, dân chủ chủ nô, dân chủ phong kiến, dân chủ vô sản"
+      ],
+      "answer": 2,
+      "explanation": "Theo lịch sử phát triển, các hình thức dân chủ lần lượt là: dân chủ nguyên thủy (cộng sản nguyên thủy), dân chủ chủ nô (chiếm hữu nô lệ), dân chủ tư sản (tư bản chủ nghĩa) và dân chủ vô sản/XHCN. Chế độ phong kiến là chuyên chế nên không có nền dân chủ phong kiến; “dân chủ quân sự” chỉ là tên gọi khác của dân chủ nguyên thủy."
+    },
+    {
+      "id": "c04-03",
+      "topic": "4.1 Quan niệm về dân chủ và các nền dân chủ trong lịch sử",
+      "lo": "C4.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 17",
+      "prompt": "Thuật ngữ dân chủ ra đời vào khoảng thời gian nào?",
+      "options": [
+        "Thế kỷ VII–VI TCN",
+        "Thế kỷ VI–V TCN",
+        "Thế kỷ V–IV TCN",
+        "Thế kỷ IV–III TCN"
+      ],
+      "answer": 0,
+      "explanation": "Các nhà tư tưởng Hy Lạp cổ đại đã dùng cụm từ “demoskratos” (demos: nhân dân; kratos: cai trị) vào khoảng thế kỷ VII–VI TCN để chỉ việc nhân dân cai trị. Các mốc thế kỷ VI–V, V–IV hay IV–III TCN đều muộn hơn thời điểm thuật ngữ ra đời."
+    },
+    {
+      "id": "c04-04",
+      "topic": "4.1 Quan niệm về dân chủ và các nền dân chủ trong lịch sử",
+      "lo": "C4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 18",
+      "prompt": "Theo chủ nghĩa Mác – Lênin, xét về phương diện quyền lực, dân chủ là:",
+      "options": [
+        "Quyền lực thuộc về giai cấp công nhân",
+        "Quyền lực thuộc về giai cấp thống trị",
+        "Quyền lực thuộc về nhân dân",
+        "Quyền lực thuộc về người lao động"
+      ],
+      "answer": 2,
+      "explanation": "Xét về phương diện quyền lực, chủ nghĩa Mác – Lênin khẳng định dân chủ là quyền lực thuộc về nhân dân, nhân dân là chủ nhân của nhà nước. Các phương án còn lại thu hẹp khái niệm dân chủ vào một giai cấp hay tầng lớp nhất định."
+    },
+    {
+      "id": "c04-05",
+      "topic": "4.1 Quan niệm về dân chủ và các nền dân chủ trong lịch sử",
+      "lo": "C4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 20",
+      "prompt": "Trong lịch sử xã hội, nền dân chủ chủ nô ra đời khi nào?",
+      "options": [
+        "Khi chế độ tư hữu và giai cấp xuất hiện",
+        "Khi nhà nước đầu tiên trong lịch sử ra đời",
+        "Khi học thuyết Mác – Lênin ra đời",
+        "Khi giai cấp thống trị đầu tiên xuất hiện"
+      ],
+      "answer": 0,
+      "explanation": "Khi lực lượng sản xuất phát triển dẫn tới chế độ tư hữu và giai cấp xuất hiện, hình thức dân chủ nguyên thủy tan rã và nền dân chủ chủ nô ra đời. Học thuyết Mác ra đời muộn hơn nhiều (thế kỷ XIX); còn sự xuất hiện nhà nước hay giai cấp thống trị chỉ phản ánh một mặt của quá trình hình thành nhà nước chủ nô."
+    },
+    {
+      "id": "c04-06",
+      "topic": "4.1 Quan niệm về dân chủ và các nền dân chủ trong lịch sử",
+      "lo": "C4.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Nền dân chủ tư sản được xây dựng trên nền tảng kinh tế nào?",
+      "options": [
+        "Chế độ công hữu về tư liệu sản xuất chủ yếu",
+        "Chế độ tư hữu về tư liệu sản xuất",
+        "Chế độ sở hữu tập thể của người lao động",
+        "Chế độ phân phối theo kết quả lao động"
+      ],
+      "answer": 1,
+      "explanation": "Dân chủ tư sản ra đời trên nền tảng chế độ tư hữu về tư liệu sản xuất, nên quyền lực thực tế thuộc về thiểu số những người nắm giữ tư liệu sản xuất. Công hữu về tư liệu sản xuất chủ yếu và phân phối theo kết quả lao động là đặc trưng kinh tế của nền dân chủ XHCN."
+    },
+    {
+      "id": "c04-07",
+      "topic": "4.1 Quan niệm về dân chủ và các nền dân chủ trong lịch sử",
+      "lo": "C4.1",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong xã hội chiếm hữu nô lệ, bộ phận nào thực sự được tham gia vào công việc nhà nước?",
+      "options": [
+        "Các tầng lớp nhân dân lao động",
+        "Nô lệ và những người làm thuê trong xã hội",
+        "Giai cấp chủ nô và một bộ phận công dân tự do",
+        "Toàn bộ cư dân sống trong thành bang"
+      ],
+      "answer": 2,
+      "explanation": "Trong nền dân chủ chủ nô, “dân” theo quy định của giai cấp cầm quyền chỉ gồm giai cấp chủ nô và một bộ phận công dân tự do (tăng lữ, thương gia, một số trí thức). Nô lệ và nhân dân lao động chiếm đa số không được tham gia công việc nhà nước, nên đây thực chất vẫn là nền dân chủ của thiểu số."
+    },
+    {
+      "id": "c04-08",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 4",
+      "prompt": "Nhận định nào dưới đây thể hiện sự khác biệt về bản chất giai cấp giữa dân chủ xã hội chủ nghĩa và dân chủ tư sản?",
+      "options": [
+        "Dân chủ xã hội chủ nghĩa phát triển các tổ chức xã hội độc lập",
+        "Dân chủ tư sản đề cao quyền tự do kinh doanh, quyền tự do ngôn luận, bầu cử",
+        "Dân chủ xã hội chủ nghĩa bảo đảm quyền lợi của đa số nhân dân lao động",
+        "Dân chủ tư sản dựa trên sự thống nhất quyền lực nhà nước"
+      ],
+      "answer": 2,
+      "explanation": "Về bản chất giai cấp, dân chủ XHCN bảo đảm quyền lợi của đại đa số nhân dân lao động, còn dân chủ tư sản thực chất là dân chủ của thiểu số nắm giữ tư liệu sản xuất. Phương án B chỉ nêu biểu hiện bề ngoài của dân chủ tư sản; phương án D sai vì dân chủ tư sản dựa trên phân quyền, đối trọng quyền lực chứ không phải sự thống nhất quyền lực."
+    },
+    {
+      "id": "c04-09",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 5",
+      "prompt": "Nền dân chủ xã hội chủ nghĩa dựa trên hệ tư tưởng của giai cấp nào?",
+      "options": [
+        "Giai cấp công nhân",
+        "Giai cấp tư sản",
+        "Các giai cấp trong xã hội",
+        "Tầng lớp trí thức"
+      ],
+      "answer": 0,
+      "explanation": "Nền dân chủ XHCN lấy hệ tư tưởng Mác – Lênin, tức hệ tư tưởng của giai cấp công nhân, làm chủ đạo. Giai cấp tư sản gắn với hệ tư tưởng của nền dân chủ tư sản; tầng lớp trí thức không phải giai cấp giữ vai trò lãnh đạo hệ tư tưởng."
+    },
+    {
+      "id": "c04-10",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 12",
+      "prompt": "Điền vào chỗ trống để hoàn thiện mệnh đề: “Dân chủ vừa là mục tiêu, vừa là …… của công cuộc xây dựng chủ nghĩa xã hội”.",
+      "options": [
+        "Kết quả",
+        "Động lực",
+        "Bản chất",
+        "Phương tiện"
+      ],
+      "answer": 1,
+      "explanation": "Mệnh đề chuẩn trong giáo trình là: “Dân chủ vừa là mục tiêu, vừa là động lực của công cuộc xây dựng chủ nghĩa xã hội”. Phát huy dân chủ sẽ khơi dậy sức mạnh và tính sáng tạo của nhân dân; “kết quả”, “bản chất” hay “phương tiện” không đúng với mệnh đề này."
+    },
+    {
+      "id": "c04-11",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 9",
+      "prompt": "Đặc trưng cơ bản của nền dân chủ xã hội chủ nghĩa là gì?",
+      "options": [
+        "Thực hiện quyền lực của nhân dân",
+        "Xây dựng nhà nước chuyên chính",
+        "Xây dựng chế độ công hữu về tư liệu sản xuất",
+        "Đấu tranh chống giai cấp tư sản"
+      ],
+      "answer": 0,
+      "explanation": "Giáo trình xác định đặc trưng cơ bản của nền dân chủ XHCN là thực hiện quyền lực của nhân dân: dân làm chủ nhà nước và xã hội, bảo vệ quyền lợi của đại đa số nhân dân. Công hữu về tư liệu sản xuất là bản chất kinh tế; xây dựng nhà nước chuyên chính hay đấu tranh chống giai cấp tư sản không phải đặc trưng cơ bản của nền dân chủ."
+    },
+    {
+      "id": "c04-12",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 12",
+      "prompt": "Cuộc cách mạng nào thắng lợi đã thiết lập nên nền dân chủ vô sản?",
+      "options": [
+        "Cách mạng Tân Hợi (Trung Quốc)",
+        "Cách mạng Tháng Tám (Việt Nam)",
+        "Phong trào Công xã Pari (Pháp)",
+        "Cách mạng Tháng Mười Nga (1917)"
+      ],
+      "answer": 3,
+      "explanation": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 đã lập nên nhà nước XHCN đầu tiên trên thế giới và chính thức xác lập nền dân chủ vô sản (dân chủ XHCN). Công xã Pari năm 1871 chỉ là mầm mống, sự phôi thai đầu tiên; Cách mạng Tân Hợi và Cách mạng Tháng Tám không thiết lập nền dân chủ vô sản."
+    },
+    {
+      "id": "c04-13",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 19",
+      "prompt": "Quyền được tham gia rộng rãi vào công việc quản lý nhà nước chính là nội dung dân chủ trên lĩnh vực:",
+      "options": [
+        "Lĩnh vực xã hội",
+        "Lĩnh vực văn hóa",
+        "Lĩnh vực chính trị",
+        "Lĩnh vực kinh tế"
+      ],
+      "answer": 2,
+      "explanation": "Giáo trình xác định quyền được tham gia rộng rãi vào công việc quản lý nhà nước của nhân dân chính là nội dung dân chủ trên lĩnh vực chính trị. Dân chủ trên lĩnh vực kinh tế gắn với quyền làm chủ tư liệu sản xuất, quản lý sản xuất kinh doanh và phân phối; lĩnh vực văn hóa, xã hội gắn với hưởng thụ giá trị văn hóa và an sinh xã hội."
+    },
+    {
+      "id": "c04-14",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 4 · Câu 1",
+      "prompt": "Bản chất của dân chủ xã hội chủ nghĩa khác dân chủ tư sản ở điểm nào?",
+      "options": [
+        "Có bầu cử hay không có bầu cử",
+        "Có pháp luật hay không có pháp luật",
+        "Dân chủ của đa số hay của thiểu số",
+        "Có tự do báo chí hay không"
+      ],
+      "answer": 2,
+      "explanation": "Dân chủ XHCN là nền dân chủ của đại đa số nhân dân lao động, còn dân chủ tư sản thực chất là nền dân chủ của thiểu số nắm giữ tư liệu sản xuất. Cả hai nền dân chủ đều có bầu cử, pháp luật và báo chí, nên đó không phải tiêu chí phân biệt bản chất."
+    },
+    {
+      "id": "c04-15",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 4 · Câu 2",
+      "prompt": "Cơ sở kinh tế bảo đảm cho nền dân chủ xã hội chủ nghĩa là gì?",
+      "options": [
+        "Chế độ tư hữu độc chiếm tư liệu sản xuất",
+        "Chế độ công hữu về tư liệu sản xuất chủ yếu",
+        "Kinh tế thị trường tự do cạnh tranh",
+        "Đầu tư của các công ty đa quốc gia"
+      ],
+      "answer": 1,
+      "explanation": "Bản chất kinh tế của dân chủ XHCN dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu và phân phối lợi ích theo kết quả lao động là chủ yếu. Tư hữu độc chiếm là nền tảng của dân chủ tư sản; kinh tế thị trường tự do hay vốn đầu tư nước ngoài không quyết định bản chất giai cấp của nền dân chủ."
+    },
+    {
+      "id": "c04-16",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong nền dân chủ xã hội chủ nghĩa, chế độ phân phối lợi ích chủ yếu được thực hiện theo nguyên tắc nào?",
+      "options": [
+        "Theo quy mô vốn góp",
+        "Theo kết quả lao động",
+        "Bình quân cho các thành viên xã hội",
+        "Theo vị trí quản lý và chức vụ"
+      ],
+      "answer": 1,
+      "explanation": "Khác với dân chủ tư sản (phân phối chủ yếu theo tư bản, vốn góp), bản chất kinh tế của dân chủ XHCN là công hữu về tư liệu sản xuất chủ yếu và phân phối lợi ích theo kết quả lao động là chủ yếu. Phân phối bình quân hay theo chức vụ không phải nguyên tắc chủ yếu của nền dân chủ XHCN."
+    },
+    {
+      "id": "c04-17",
+      "topic": "4.2 Dân chủ xã hội chủ nghĩa",
+      "lo": "C4.2",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Nội dung nào sau đây thể hiện bản chất tư tưởng – văn hóa – xã hội của nền dân chủ xã hội chủ nghĩa?",
+      "options": [
+        "Thực hiện đa nguyên tư tưởng, để các hệ tư tưởng tự do cạnh tranh",
+        "Thay thế văn hóa truyền thống bằng các giá trị văn hóa ngoại lai",
+        "Phân phối bình quân các giá trị văn hóa tinh thần cho thành viên",
+        "Lấy hệ tư tưởng Mác – Lênin làm chủ đạo, kế thừa tinh hoa văn hóa dân tộc và nhân loại"
+      ],
+      "answer": 3,
+      "explanation": "Bản chất tư tưởng – văn hóa – xã hội của dân chủ XHCN là lấy hệ tư tưởng Mác – Lênin (hệ tư tưởng của giai cấp công nhân) làm chủ đạo, đồng thời kế thừa, phát huy tinh hoa văn hóa truyền thống dân tộc và tiếp thu giá trị văn minh của nhân loại. Đa nguyên tư tưởng trái với tính nhất nguyên về chính trị; thay thế văn hóa truyền thống hay phân phối bình quân đều sai lệch."
+    },
+    {
+      "id": "c04-18",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 15",
+      "prompt": "Trong mối quan hệ giữa dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa, nguy cơ lớn nhất khi vi phạm nguyên tắc dân chủ là:",
+      "options": [
+        "Quyền lực nhà nước bị biến thành công cụ của nhóm lợi ích",
+        "Suy giảm năng lực lãnh đạo của Đảng",
+        "Thiếu hiệu quả trong quản lý kinh tế",
+        "Sự phát triển không đồng đều về kinh tế – xã hội giữa các vùng miền"
+      ],
+      "answer": 0,
+      "explanation": "Nếu các nguyên tắc dân chủ XHCN bị vi phạm, quyền lực của nhân dân có thể bị biến thành quyền lực của một nhóm người, phục vụ lợi ích của nhóm đó. Suy giảm năng lực lãnh đạo của Đảng, hiệu quả kinh tế hay chênh lệch vùng miền là hệ quả có thể xảy ra nhưng không phải nguy cơ trực tiếp, lớn nhất mà giáo trình nhấn mạnh."
+    },
+    {
+      "id": "c04-19",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 4",
+      "prompt": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền mang bản chất của giai cấp nào?",
+      "options": [
+        "Giai cấp công nhân",
+        "Giai cấp nông dân",
+        "Toàn dân tộc",
+        "Giai cấp tư sản"
+      ],
+      "answer": 0,
+      "explanation": "Theo Hiến pháp năm 2013 và giáo trình, Nhà nước pháp quyền XHCN Việt Nam mang bản chất giai cấp công nhân, đồng thời gắn bó chặt chẽ với nhân dân và dân tộc. Bản chất giai cấp công nhân thể hiện ở nền tảng liên minh công nhân – nông dân – trí thức dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
+    },
+    {
+      "id": "c04-20",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 6",
+      "prompt": "Điền từ còn thiếu vào chỗ trống để hoàn thành luận điểm sau: “Nhà nước xã hội chủ nghĩa vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi và tính … sâu sắc”.",
+      "options": [
+        "nhân đạo",
+        "cộng đồng",
+        "giai cấp",
+        "dân tộc"
+      ],
+      "answer": 3,
+      "explanation": "Giáo trình khẳng định nhà nước XHCN vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi và tính dân tộc sâu sắc. Từ “giai cấp” đã xuất hiện ở vế trước nên không lặp lại; “nhân đạo” và “cộng đồng” không phải cụm từ chuẩn trong luận điểm này."
+    },
+    {
+      "id": "c04-21",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 01 · Câu 14",
+      "prompt": "Về chính trị, nhà nước xã hội chủ nghĩa mang bản chất của giai cấp nào?",
+      "options": [
+        "Giai cấp tư sản",
+        "Giai cấp nông dân",
+        "Giai cấp thống trị",
+        "Giai cấp công nhân"
+      ],
+      "answer": 3,
+      "explanation": "Về chính trị, nhà nước XHCN mang bản chất của giai cấp công nhân, giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động. Đây là sự thống trị của đa số đối với thiểu số giai cấp bóc lột, khác về chất so với nhà nước của các giai cấp bóc lột trước đây."
+    },
+    {
+      "id": "c04-22",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 2",
+      "prompt": "Nội dung chủ yếu và mục đích cuối cùng của nhà nước xã hội chủ nghĩa là gì?",
+      "options": [
+        "Cải tạo xã hội cũ, xây dựng thành công xã hội mới",
+        "Chăm lo, phát triển con người toàn diện",
+        "Tiến hành công nghiệp hóa, hiện đại hóa đất nước",
+        "Đưa nhân dân lao động lên địa vị làm chủ trên các mặt của đời sống"
+      ],
+      "answer": 0,
+      "explanation": "Giáo trình khẳng định cải tạo xã hội cũ, xây dựng thành công xã hội mới là nội dung chủ yếu và mục đích cuối cùng của nhà nước XHCN. Công nghiệp hóa – hiện đại hóa hay chăm lo phát triển con người là những nhiệm vụ quan trọng nhưng không phải cụm từ chỉ mục đích cuối cùng; đưa nhân dân lao động lên địa vị làm chủ là sứ mệnh, bản chất của nhà nước XHCN."
+    },
+    {
+      "id": "c04-23",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 4",
+      "prompt": "Nhà nước xã hội chủ nghĩa ra đời là kết quả của:",
+      "options": [
+        "Cuộc cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản",
+        "Cuộc đấu tranh giai cấp lâu dài của nhân dân lao động chống lại áp bức, bóc lột",
+        "Phong trào đấu tranh tự phát của giai cấp công nhân ở các nước tư bản phát triển",
+        "Sự phản kháng của quần chúng chống lại chế độ người bóc lột người trong xã hội có đối kháng giai cấp"
+      ],
+      "answer": 0,
+      "explanation": "Nhà nước XHCN ra đời là kết quả của cuộc cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản. Đấu tranh giai cấp chống áp bức, bóc lột hay phong trào tự phát của công nhân chỉ là cơ sở, tiền đề; thiếu sự lãnh đạo của Đảng Cộng sản thì cách mạng không giành được thắng lợi và không thể lập nên nhà nước XHCN."
+    },
+    {
+      "id": "c04-24",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 5",
+      "prompt": "Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước được chia thành:",
+      "options": [
+        "Chức năng đối nội và chức năng đối ngoại",
+        "Chức năng quản lý và điều chỉnh quan hệ xã hội",
+        "Chức năng trực tiếp và chức năng gián tiếp",
+        "Chức năng giai cấp và chức năng xã hội"
+      ],
+      "answer": 3,
+      "explanation": "Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước XHCN được chia thành chức năng giai cấp (trấn áp) và chức năng xã hội (tổ chức và xây dựng). Chức năng đối nội – đối ngoại phân loại theo phạm vi tác động; chức năng chính trị, kinh tế, văn hóa – xã hội phân loại theo lĩnh vực tác động."
+    },
+    {
+      "id": "c04-25",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 6",
+      "prompt": "Trong hệ thống chính trị xã hội chủ nghĩa, thiết chế có chức năng trực tiếp nhất trong việc thể chế hóa và tổ chức thực hiện những yêu cầu dân chủ chân chính của nhân dân là:",
+      "options": [
+        "Các đoàn thể chính trị – xã hội",
+        "Đảng Cộng sản cầm quyền",
+        "Nhà nước xã hội chủ nghĩa",
+        "Mặt trận Tổ quốc Việt Nam"
+      ],
+      "answer": 2,
+      "explanation": "Trong hệ thống chính trị XHCN, nhà nước là thiết chế có chức năng trực tiếp nhất trong việc thể chế hóa và tổ chức thực hiện các yêu cầu dân chủ chân chính của nhân dân, biến ý chí của nhân dân thành pháp luật và chính sách. Đảng lãnh đạo, Mặt trận Tổ quốc và các đoàn thể có vai trò tập hợp, phản biện, giám sát nhưng không thay thế chức năng thể chế hóa và quản lý nhà nước."
+    },
+    {
+      "id": "c04-26",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 4 · Câu 3",
+      "prompt": "Chức năng nào được xem là “chức năng đầu tiên” của Nhà nước xã hội chủ nghĩa?",
+      "options": [
+        "Chức năng kinh tế",
+        "Chức năng văn hóa – xã hội",
+        "Chức năng chuyên chính",
+        "Chức năng đối ngoại"
+      ],
+      "answer": 2,
+      "explanation": "Chức năng chuyên chính (trấn áp) được xem là nhiệm vụ đầu tiên nhằm bảo vệ thành quả cách mạng, giữ vững chính quyền và tạo môi trường ổn định cho các chức năng kinh tế, văn hóa – xã hội, đối ngoại. Sau khi chính quyền được củng cố, chức năng tổ chức, xây dựng – nhất là quản lý kinh tế – ngày càng trở thành nhiệm vụ trọng yếu, quyết định."
+    },
+    {
+      "id": "c04-27",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Một cán bộ lợi dụng chức vụ, quyền hạn để vụ lợi cho bản thân và nhóm lợi ích, gây thiệt hại cho nhân dân. Theo quan điểm của chủ nghĩa Mác – Lênin, hiện tượng này phản ánh điều gì?",
+      "options": [
+        "Sự tha hóa quyền lực nhà nước khi các nguyên tắc dân chủ bị vi phạm",
+        "Tính tất yếu của chức năng kinh tế trong thời kỳ quá độ",
+        "Sự cần thiết phải tăng cường bộ máy trấn áp của nhà nước",
+        "Hạn chế khách quan của nền dân chủ xã hội chủ nghĩa"
+      ],
+      "answer": 0,
+      "explanation": "Giáo trình nêu rõ: nếu các nguyên tắc của nền dân chủ XHCN bị vi phạm, quyền lực của nhân dân sẽ bị biến thành quyền lực của một nhóm người, phục vụ lợi ích của nhóm người đó – tức sự tha hóa quyền lực nhà nước. Đây là nguy cơ xuất phát từ việc buông lỏng dân chủ, pháp luật và giám sát, không phải hạn chế khách quan hay yêu cầu tất yếu của chức năng nào."
+    },
+    {
+      "id": "c04-28",
+      "topic": "4.3 Nhà nước xã hội chủ nghĩa",
+      "lo": "C4.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Nhận định nào sau đây phản ánh đúng mối quan hệ giữa dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa?",
+      "options": [
+        "Nhà nước XHCN ra đời trước, sau đó mới làm nảy sinh dân chủ XHCN",
+        "Dân chủ XHCN là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước XHCN",
+        "Dân chủ XHCN và nhà nước XHCN tồn tại độc lập, không quy định lẫn nhau",
+        "Nhà nước XHCN là điều kiện tiên quyết để dân chủ XHCN ra đời và phát triển"
+      ],
+      "answer": 1,
+      "explanation": "Giáo trình khẳng định dân chủ XHCN là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước XHCN; ngược lại, nhà nước XHCN là công cụ quan trọng để thể chế hóa và thực thi quyền làm chủ của nhân dân. Hai yếu tố gắn bó biện chứng, không tách rời; điều kiện tiên quyết cho dân chủ XHCN là vai trò lãnh đạo của Đảng Cộng sản chứ không phải chỉ là nhà nước."
+    },
+    {
+      "id": "c04-29",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 1",
+      "prompt": "Yếu tố nào sau đây là đặc điểm nổi bật của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam so với nhà nước pháp quyền tư sản?",
+      "options": [
+        "Nhà nước hoạt động trên cơ sở pháp luật tối cao",
+        "Nhà nước bảo đảm quyền tự do cá nhân không giới hạn",
+        "Quyền lực nhà nước là thống nhất và có kiểm soát lẫn nhau",
+        "Nhà nước đặt dưới sự lãnh đạo của Đảng Cộng sản"
+      ],
+      "answer": 3,
+      "explanation": "Điểm khác biệt nổi bật của Nhà nước pháp quyền XHCN Việt Nam so với nhà nước pháp quyền tư sản là đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam (Điều 4 Hiến pháp năm 2013). Hoạt động trên cơ sở pháp luật tối cao là đặc điểm chung của nhà nước pháp quyền; tự do cá nhân không giới hạn là sai; quyền lực nhà nước Việt Nam là thống nhất, có phân công, phối hợp, kiểm soát chứ không phải kiểm soát lẫn nhau theo kiểu phân quyền đối trọng."
+    },
+    {
+      "id": "c04-30",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 3",
+      "prompt": "Việc thực hiện dân chủ xã hội chủ nghĩa trong quản lý xã hội ở Việt Nam hiện nay đòi hỏi:",
+      "options": [
+        "Tăng cường vai trò của cá nhân lãnh đạo trong hệ thống chính trị",
+        "Phát triển đồng bộ các loại thị trường, chú trọng nâng cao đời sống người dân",
+        "Ưu tiên phát triển khu vực doanh nghiệp nhà nước",
+        "Thực hiện nghiêm nguyên tắc phân công, phối hợp, kiểm soát quyền lực"
+      ],
+      "answer": 3,
+      "explanation": "Trong các phương án, thực hiện nghiêm nguyên tắc phân công, phối hợp, kiểm soát quyền lực là yêu cầu trực tiếp của quá trình thực hiện dân chủ XHCN trong quản lý xã hội. Phát triển đồng bộ thị trường, nâng cao đời sống hay ưu tiên doanh nghiệp nhà nước là các nhiệm vụ phát triển kinh tế – xã hội, không trực tiếp giải quyết yêu cầu tổ chức và kiểm soát quyền lực."
+    },
+    {
+      "id": "c04-31",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 5",
+      "prompt": "Trong thực tiễn xây dựng nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam, yếu tố nào dưới đây đóng vai trò trụ cột bảo đảm quyền làm chủ của nhân dân?",
+      "options": [
+        "Hệ thống pháp luật được xây dựng và thực thi nghiêm minh",
+        "Cơ chế tập trung quyền lực vào một tổ chức chính trị",
+        "Việc thực hiện các chính sách đối ngoại",
+        "Việc tăng cường quản lý của các doanh nghiệp nhà nước"
+      ],
+      "answer": 0,
+      "explanation": "Trong xây dựng nhà nước pháp quyền XHCN, hệ thống pháp luật được xây dựng và thực thi nghiêm minh là trụ cột bảo đảm quyền làm chủ của nhân dân, vì pháp luật thể chế hóa ý chí của nhân dân và là căn cứ để giám sát quyền lực. Tập trung quyền lực vào một tổ chức chính trị, chính sách đối ngoại hay quản lý doanh nghiệp nhà nước không phải trụ cột bảo đảm quyền làm chủ."
+    },
+    {
+      "id": "c04-32",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 13",
+      "prompt": "Trong việc xây dựng Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam, để phòng ngừa sự tha hóa quyền lực, biện pháp trọng yếu là:",
+      "options": [
+        "Phân cấp mạnh mẽ cho các địa phương",
+        "Ưu tiên phát triển công nghệ thông tin trong quản lý nhà nước",
+        "Tăng cường sự lãnh đạo của các tổ chức đoàn thể",
+        "Thể chế hóa quyền lực nhà nước, giám sát của nhân dân"
+      ],
+      "answer": 3,
+      "explanation": "Để phòng ngừa sự tha hóa quyền lực, biện pháp trọng yếu là thể chế hóa quyền lực nhà nước bằng pháp luật, đồng thời tăng cường công khai, minh bạch và giám sát của nhân dân đối với cơ quan, cán bộ có chức vụ, quyền hạn. Phân cấp hay ứng dụng công nghệ thông tin chỉ là điều kiện hỗ trợ; sự lãnh đạo của các đoàn thể không thay thế cơ chế kiểm soát quyền lực."
+    },
+    {
+      "id": "c04-33",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 18",
+      "prompt": "Điều kiện cốt lõi để thực hiện quyền làm chủ của nhân dân trong nền dân chủ xã hội chủ nghĩa là:",
+      "options": [
+        "Mở rộng hợp tác quốc tế trong lĩnh vực pháp luật",
+        "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa",
+        "Xây dựng và hoàn thiện cơ chế pháp luật bảo đảm dân chủ",
+        "Tăng cường vai trò của các tổ chức phi chính phủ"
+      ],
+      "answer": 2,
+      "explanation": "Giáo trình khẳng định để quyền lực thực sự thuộc về nhân dân, ngoài sự lãnh đạo của Đảng còn cần trình độ dân trí, điều kiện vật chất và cơ chế pháp luật bảo đảm quyền tự do cá nhân, quyền làm chủ nhà nước, quyền tham gia các quyết sách. Phát triển kinh tế thị trường định hướng XHCN là cơ sở quan trọng, nhưng điều kiện cốt lõi để thực hiện quyền làm chủ được xác định là cơ chế pháp luật bảo đảm dân chủ."
+    },
+    {
+      "id": "c04-34",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 2 · Câu 10",
+      "prompt": "Nhà nước pháp quyền xã hội chủ nghĩa quản lý mọi mặt của đời sống xã hội chủ yếu bằng:",
+      "options": [
+        "Hiến pháp, pháp luật",
+        "Tuyên truyền, giáo dục",
+        "Tuyên truyền, tự nguyện",
+        "Đường lối, chính sách"
+      ],
+      "answer": 0,
+      "explanation": "Nhà nước pháp quyền XHCN quản lý xã hội chủ yếu bằng Hiến pháp và pháp luật; mọi cơ quan, tổ chức, công dân đều bình đẳng trước pháp luật và phải chấp hành nghiêm chỉnh. Tuyên truyền, giáo dục hay đường lối, chính sách có vai trò quan trọng nhưng không thay thế pháp luật với tư cách công cụ quản lý nhà nước."
+    },
+    {
+      "id": "c04-35",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 1",
+      "prompt": "Chế độ dân chủ nhân dân ở nước ta được xác lập từ khi nào?",
+      "options": [
+        "Khi bắt đầu thời kỳ quá độ lên chủ nghĩa xã hội",
+        "Khi thống nhất đất nước năm 1975",
+        "Khi nhân dân lao động giành chính quyền",
+        "Sau Cách mạng Tháng Tám năm 1945"
+      ],
+      "answer": 3,
+      "explanation": "Giáo trình khẳng định chế độ dân chủ nhân dân ở Việt Nam được xác lập sau Cách mạng Tháng Tám năm 1945, khi nhân dân giành chính quyền và thành lập nước Việt Nam Dân chủ Cộng hòa. Năm 1975 là mốc thống nhất đất nước, năm 1976 đổi tên nước thành Cộng hòa XHCN Việt Nam; đây không phải mốc xác lập chế độ dân chủ nhân dân."
+    },
+    {
+      "id": "c04-36",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 4 · Câu 4",
+      "prompt": "Nguyên tắc tổ chức và hoạt động của bộ máy Nhà nước xã hội chủ nghĩa Việt Nam là gì?",
+      "options": [
+        "Phân quyền ba nhánh độc lập",
+        "Nguyên tắc dân chủ tập trung",
+        "Tổ chức theo mô hình liên bang",
+        "Tập trung quan liêu, độc tài"
+      ],
+      "answer": 1,
+      "explanation": "Bộ máy nhà nước CHXHCN Việt Nam tổ chức và hoạt động theo nguyên tắc tập trung dân chủ: quyền lực nhà nước thống nhất, Quốc hội là cơ quan quyền lực nhà nước cao nhất, có sự phân công, phối hợp, kiểm soát giữa lập pháp, hành pháp, tư pháp. Phân quyền ba nhánh độc lập hay liên bang là mô hình của một số nhà nước khác; độc tài, chuyên chế trái với bản chất dân chủ."
+    },
+    {
+      "id": "c04-37",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 4 · Câu 5",
+      "prompt": "Theo Hiến pháp năm 2013, cơ quan quyền lực nhà nước cao nhất của Việt Nam là:",
+      "options": [
+        "Chủ tịch nước – người đứng đầu nhà nước",
+        "Thủ tướng Chính phủ – người đứng đầu Chính phủ",
+        "Quốc hội – cơ quan đại biểu cao nhất của nhân dân",
+        "Tòa án nhân dân tối cao – cơ quan xét xử cao nhất"
+      ],
+      "answer": 2,
+      "explanation": "Theo Hiến pháp năm 2013 (Điều 69), Quốc hội là cơ quan đại biểu cao nhất của nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa XHCN Việt Nam. Chủ tịch nước là người đứng đầu nhà nước, Chính phủ là cơ quan hành chính nhà nước cao nhất, Tòa án nhân dân tối cao là cơ quan xét xử cao nhất – các cơ quan này đều chịu sự giám sát tối cao của Quốc hội."
+    },
+    {
+      "id": "c04-38",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 4 · Câu 7",
+      "prompt": "Theo Hiến pháp năm 2013, công dân Việt Nam đủ bao nhiêu tuổi thì có quyền bầu cử?",
+      "options": [
+        "16 tuổi",
+        "18 tuổi",
+        "21 tuổi",
+        "25 tuổi"
+      ],
+      "answer": 1,
+      "explanation": "Hiến pháp năm 2013 quy định công dân Việt Nam đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân. Các mốc 16, 21 hay 25 tuổi không đúng với quy định về quyền bầu cử."
+    },
+    {
+      "id": "c04-39",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Theo Hiến pháp năm 2013, công dân Việt Nam đủ bao nhiêu tuổi trở lên thì có quyền ứng cử vào Quốc hội, Hội đồng nhân dân?",
+      "options": [
+        "18 tuổi",
+        "20 tuổi",
+        "21 tuổi",
+        "25 tuổi"
+      ],
+      "answer": 2,
+      "explanation": "Hiến pháp năm 2013 quy định công dân đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân các cấp; đủ 18 tuổi trở lên có quyền bầu cử. Cần phân biệt độ tuổi bầu cử (18) với độ tuổi ứng cử (21)."
+    },
+    {
+      "id": "c04-40",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Ủy ban nhân dân xã tổ chức họp người dân để lấy ý kiến trước khi quyết định phương án sử dụng đất công của xã. Cách làm này thể hiện hình thức dân chủ nào?",
+      "options": [
+        "Dân chủ gián tiếp thông qua đại biểu Quốc hội",
+        "Dân chủ trực tiếp bằng việc dân bàn, dân quyết",
+        "Dân chủ đại diện thông qua Hội đồng nhân dân",
+        "Dân chủ tập trung theo nguyên tắc bầu cử"
+      ],
+      "answer": 1,
+      "explanation": "Việc dân trực tiếp tham gia bàn bạc, góp ý và quyết định các công việc của địa phương như phương án sử dụng đất công là biểu hiện của dân chủ trực tiếp, theo phương châm “dân biết, dân bàn, dân làm, dân kiểm tra”. Dân chủ gián tiếp (đại diện) được thực hiện thông qua cơ quan, đại biểu mà nhân dân bầu ra như Quốc hội, Hội đồng nhân dân."
+    },
+    {
+      "id": "c04-41",
+      "topic": "4.4 Dân chủ XHCN và Nhà nước pháp quyền XHCN Việt Nam",
+      "lo": "C4.4",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Nội dung nào sau đây là một trong những giải pháp tiếp tục xây dựng và hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam?",
+      "options": [
+        "Tách Nhà nước khỏi sự lãnh đạo của Đảng Cộng sản Việt Nam",
+        "Thực hiện phân quyền cứng theo mô hình ba nhánh độc lập",
+        "Đấu tranh phòng, chống tham nhũng, lãng phí, thực hành tiết kiệm",
+        "Thu hẹp hoạt động giám sát, phản biện xã hội của nhân dân"
+      ],
+      "answer": 2,
+      "explanation": "Trong các giải pháp xây dựng, hoàn thiện Nhà nước pháp quyền XHCN Việt Nam, đấu tranh phòng, chống tham nhũng, lãng phí và thực hành tiết kiệm được xác định là nhiệm vụ cấp bách, lâu dài. Nhà nước pháp quyền XHCN đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, quyền lực thống nhất có phân công, phối hợp, kiểm soát, nên tách Đảng hay phân quyền cứng, thu hẹp giám sát xã hội đều trái với định hướng."
+    }
+  ]
+}

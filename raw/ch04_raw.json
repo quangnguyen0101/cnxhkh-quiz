@@ -1,0 +1,550 @@
+{
+ "chapter": 4,
+ "rawCount": 34,
+ "items": [
+  {
+   "code": "C4.1",
+   "short": "Quan niệm dân chủ & các nền dân chủ trong lịch sử",
+   "examCount": 1,
+   "bankCount": 5,
+   "targetBank": 7,
+   "authorNew": 2
+  },
+  {
+   "code": "C4.2",
+   "short": "Dân chủ XHCN: ra đời, bản chất",
+   "examCount": 2,
+   "bankCount": 9,
+   "targetBank": 8,
+   "authorNew": 0
+  },
+  {
+   "code": "C4.3",
+   "short": "Nhà nước XHCN: ra đời, bản chất, chức năng",
+   "examCount": 1,
+   "bankCount": 9,
+   "targetBank": 6,
+   "authorNew": 0
+  },
+  {
+   "code": "C4.4",
+   "short": "Dân chủ XHCN & Nhà nước pháp quyền XHCN Việt Nam",
+   "examCount": 2,
+   "bankCount": 11,
+   "targetBank": 8,
+   "authorNew": 0
+  }
+ ],
+ "questions": [
+  {
+   "source": "HK261",
+   "src_id": "c345-01",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Yếu tố nào sau đây là đặc điểm nổi bật của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam so với nhà nước pháp quyền tư sản?",
+   "options": [
+    "Nhà nước hoạt động trên cơ sở pháp luật tối cao",
+    "Nhà nước bảo đảm quyền tự do cá nhân tuyệt đối",
+    "Quyền lực nhà nước là thống nhất và có kiểm soát lẫn nhau",
+    "Nhà nước đặt dưới sự lãnh đạo của Đảng Cộng sản"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-03",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Việc thực hiện dân chủ xã hội chủ nghĩa trong quản lý xã hội ở Việt Nam hiện nay đòi hỏi:",
+   "options": [
+    "Tăng cường vai trò của cá nhân lãnh đạo trong hệ thống chính trị",
+    "Phát triển đồng bộ các loại thị trường, chú trọng nâng cao đời sống người dân",
+    "Ưu tiên phát triển khu vực doanh nghiệp nhà nước",
+    "Thực hiện nghiêm nguyên tắc phân công, phối hợp, kiểm soát quyền lực"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-04",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Nhận định nào dưới đây thể hiện sự khác biệt về bản chất giai cấp giữa dân chủ xã hội chủ nghĩa và dân chủ tư sản?",
+   "options": [
+    "Dân chủ xã hội chủ nghĩa phát triển các tổ chức xã hội độc lập",
+    "Dân chủ tư sản đề cao quyền tự do kinh doanh, quyền tự do ngôn luận, bầu cử",
+    "Dân chủ xã hội chủ nghĩa bảo đảm quyền lợi của đa số nhân dân lao động",
+    "Dân chủ tư sản dựa trên sự thống nhất quyền lực nhà nước"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-05",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Trong thực tiễn xây dựng nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam, yếu tố nào dưới đây đóng vai trò trụ cột bảo đảm quyền làm chủ của nhân dân?",
+   "options": [
+    "Hệ thống pháp luật được xây dựng và thực thi nghiêm minh",
+    "Cơ chế tập trung quyền lực vào một tổ chức chính trị",
+    "Việc thực hiện các chính sách đối ngoại",
+    "Việc tăng cường quản lý của các doanh nghiệp nhà nước"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-09",
+   "chapter": 4,
+   "item": "C4.1",
+   "prompt": "Điểm khác biệt cơ bản giữa dân chủ chủ nô, dân chủ tư sản và dân chủ xã hội chủ nghĩa nằm ở:",
+   "options": [
+    "Cách thức tổ chức bộ máy nhà nước",
+    "Sự phát triển của nền kinh tế",
+    "Sự phát triển của hệ thống pháp luật",
+    "Đối tượng sở hữu quyền lực nhà nước"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-13",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Trong việc xây dựng Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam, để phòng ngừa sự tha hóa quyền lực, biện pháp trọng yếu là:",
+   "options": [
+    "Phân cấp mạnh mẽ cho các địa phương",
+    "Ưu tiên phát triển công nghệ thông tin trong quản lý nhà nước",
+    "Tăng cường sự lãnh đạo của các tổ chức đoàn thể",
+    "Thể chế hóa quyền lực nhà nước, giám sát của nhân dân"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-15",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Trong mối quan hệ giữa dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa, nguy cơ lớn nhất khi vi phạm nguyên tắc dân chủ là:",
+   "options": [
+    "Quyền lực nhà nước bị biến thành công cụ của nhóm lợi ích",
+    "Suy giảm năng lực lãnh đạo của Đảng",
+    "Thiếu hiệu quả trong quản lý kinh tế",
+    "Sự phát triển không đồng đều về kinh tế – xã hội giữa các vùng miền"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c345-18",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Điều kiện cốt lõi để thực hiện quyền làm chủ của nhân dân trong nền dân chủ xã hội chủ nghĩa là:",
+   "options": [
+    "Mở rộng hợp tác quốc tế trong lĩnh vực pháp luật",
+    "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa",
+    "Xây dựng và hoàn thiện cơ chế pháp luật bảo đảm dân chủ",
+    "Tăng cường vai trò của các tổ chức phi chính phủ"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t2-04",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền mang bản chất của",
+   "options": [
+    "giai cấp công nhân",
+    "giai cấp nông dân",
+    "toàn dân tộc",
+    "giai cấp tư sản"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t2-05",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Nền dân chủ xã hội chủ nghĩa dựa trên hệ tư tưởng của giai cấp nào?",
+   "options": [
+    "Giai cấp công nhân",
+    "Giai cấp tư sản",
+    "Toàn bộ các giai cấp",
+    "Tầng lớp trí thức"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t2-06",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Điền từ còn thiếu vào chỗ trống để hoàn thành luận điểm sau: “Nhà nước xã hội chủ nghĩa vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi và tính … sâu sắc”.",
+   "options": [
+    "nhân đạo",
+    "cộng đồng",
+    "giai cấp",
+    "dân tộc"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t2-07",
+   "chapter": 4,
+   "item": "C4.1",
+   "prompt": "Sắp xếp theo trình tự từ thấp đến cao sự ra đời và phát triển của các các hình thức dân chủ trong lịch sử xã hội:",
+   "options": [
+    "Dân chủ nguyên thủy, dân chủ chủ nô, dân chủ phong kiến, dân chủ vô sản",
+    "Dân chủ nguyên thủy, dân chủ phong kiến, dân chủ tư sản, dân chủ vô sản",
+    "Dân chủ nguyên thủy, dân chủ chủ nô, dân chủ tư sản, dân chủ vô sản",
+    "Dân chủ quân sự, dân chủ chủ nô, dân chủ phong kiến, dân chủ vô sản"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t2-10",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Nhà nước pháp quyền xã hội chủ nghĩa quản lý mọi mặt của đời sống xã hội chủ yếu bằng",
+   "options": [
+    "hiến pháp, pháp luật",
+    "tuyên truyền, giáo dục",
+    "tuyên truyền, tự nguyện",
+    "đường lối, chính sách"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t2-12",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Điền vào chỗ trống để hoàn thiện mệnh đề: “Dân chủ vừa là mục tiêu, vừa là...... của công cuộc xây dựng chủ nghĩa xã hội”.",
+   "options": [
+    "kết quả",
+    "động lực",
+    "bản chất",
+    "phương tiện"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-14",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Về chính trị, nhà nước xã hội chủ nghĩa mang bản chất của giai cấp nào?",
+   "options": [
+    "Giai cấp tư sản",
+    "Giai cấp nông dân",
+    "Giai cấp thống trị",
+    "Giai cấp công nhân"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-01",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Chế độ dân chủ nhân dân ở nước ta được xác lập từ khi nào ?",
+   "options": [
+    "Khi bắt đầu thời kỳ quá độ lên chủ nghĩa xã hội",
+    "Khi thống nhất đất nước năm 1975",
+    "Khi nhân dân lao động giành chính quyền",
+    "Sau Cách mạng Tháng Tám năm 1945"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-02",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Nội dung chủ yếu và mục đích cuối cùng của nhà nước xã hội chủ nghĩa là gì?",
+   "options": [
+    "Cải tạo xã hội cũ, xây dựng thành công xã hội mới",
+    "Chăm lo, phát triển con người toàn diện",
+    "Tiến hành công nghiệp hoá, hiện đại hoá đất nước",
+    "Đưa nhân dân lao động lên địa vị làm chủ trên tất cả các mặt của đời sống"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-04",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Nhà nước xã hội chủ nghĩa ra đời là kết quả của",
+   "options": [
+    "Cuộc cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản",
+    "Cuộc đấu tranh giai cấp, chống lại sự áp bức bóc lột",
+    "Phong trào đấu tranh của giai cấp công nhân",
+    "Sự phản kháng chống lại chế độ người bóc lột người trong xã hội có đối kháng về giai cấp"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-05",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước được chia thành:",
+   "options": [
+    "Chức năng đối nội và chức năng đối ngoại",
+    "Chức năng quản lý và điều chỉnh quan hệ xã hội",
+    "Chức năng trực tiếp và chức năng gián tiếp",
+    "Chức năng giai cấp và chức năng xã hội"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-06",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Trong hệ thống chính trị xã hội chủ nghĩa, thiết chế có chức năng trực tiếp nhất trong việc thể chế hóa và tổ chức thực hiện những yêu cầu dân chủ chân chính của nhân dân là ?",
+   "options": [
+    "Các đoàn thể chính trị xã hội",
+    "Đảng cộng sản",
+    "Nhà nước",
+    "Mặt trận tổ quốc"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-09",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Đặc trưng cơ bản của nền dân chủ xã hội chủ nghĩa là gì?",
+   "options": [
+    "Thực hiện quyền lực của nhân dân",
+    "Xây dựng nhà nước chuyên chính",
+    "Xây dựng chế độ công hữu về tư liệu sản xuất",
+    "Đấu tranh chống giai cấp tư sản"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-12",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Cuộc cách mạng nào thắng lợi đã thiết lập nên nền dân chủ vô sản?",
+   "options": [
+    "Cách mạng Tân Hợi",
+    "Cách mạng Tháng Tám",
+    "Công xã Pari",
+    "Cách mạng Tháng 10 Nga"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-16",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Bản chất dân chủ xã hội chủ nghĩa Việt Nam được thực hiện thông qua các hình thức nào?",
+   "options": [
+    "dân chủ đại diện và dân chủ trực tiếp",
+    "dân chủ gián tiếp và dân chủ tập trung",
+    "dân chủ trực tiếp và dân chủ tập trung",
+    "Dân chủ trực tiếp và dân chủ gián tiếp"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-17",
+   "chapter": 4,
+   "item": "C4.1",
+   "prompt": "Thuật ngữ dân chủ ra đời vào khoảng thời gian nào?",
+   "options": [
+    "Thế kỷ VII - VI TCN",
+    "Thế kỷ VI - V TCN",
+    "Thế kỷ V - IV TCN",
+    "Thế kỷ IV - III TCN"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-18",
+   "chapter": 4,
+   "item": "C4.1",
+   "prompt": "Theo chủ nghĩa Mác - Lênin, xét về phương diện quyền lực: Dân chủ là",
+   "options": [
+    "quyền lực thuộc về giai cấp công nhân",
+    "quyền lực thuộc về giai cấp thống trị",
+    "quyền lực thuộc về nhân dân",
+    "quyền lực thuộc về người lao động"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-19",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Quyền được tham gia rộng rãi vào công việc quản lý nhà nước chính là nội dung dân chủ trên lĩnh vực:",
+   "options": [
+    "Lĩnh vực xã hội",
+    "Lĩnh vực văn hóa",
+    "lĩnh vực chính trị",
+    "Lĩnh vực kinh tế"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s2-20",
+   "chapter": 4,
+   "item": "C4.1",
+   "prompt": "Trong lịch sử xã hội, nền dân chủ chủ nô ra đời khi nào?",
+   "options": [
+    "Khi có sự xuất hiện chế độ tư hữu và giai cấp",
+    "Khi có nhà nước",
+    "Học thuyết Mác ra đời",
+    "Khi xuất hiện giai cấp thống trị"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq4-01",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Bản chất của Dân chủ XHCN khác Dân chủ TCXH ở chỗ:",
+   "options": [
+    "Có bầu cử vs không bầu cử",
+    "Có pháp luật vs không có pháp luật",
+    "Dân chủ của đại đa số vs thiểu số",
+    "Có báo chí vs không có báo chí"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq4-02",
+   "chapter": 4,
+   "item": "C4.2",
+   "prompt": "Bảo chứng KINH TẾ cho Dân chủ XHCN:",
+   "options": [
+    "Tư hữu độc chiếm",
+    "Công hữu chiếm ưu thế",
+    "Kinh tế thị trường tự do",
+    "Đa quốc gia đầu tư"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq4-03",
+   "chapter": 4,
+   "item": "C4.3",
+   "prompt": "Chức năng \"đầu tiên\" của Nhà nước XHCN:",
+   "options": [
+    "Kinh tế",
+    "Văn hóa - Xã hội",
+    "Chuyên chính",
+    "Đối ngoại"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq4-04",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Nguyên tắc tổ chức bộ máy Nhà nước XHCN VN:",
+   "options": [
+    "Phân quyền 3 quyền",
+    "Dân chủ tập trung",
+    "Liên bang",
+    "Độc tài"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq4-05",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Cơ quan quyền lực nhà nước CAO NHẤT tại VN (Hiến pháp 2013):",
+   "options": [
+    "Chủ tịch Nước",
+    "Thủ tướng Chính phủ",
+    "Quốc hội",
+    "Tòa án Nhân dân Tối cao"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq4-06",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Nhà nước XHCN quản lý xã hội bằng:",
+   "options": [
+    "Chính sách",
+    "Pháp luật",
+    "Mệnh lệnh",
+    "Truyền thống"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq4-07",
+   "chapter": 4,
+   "item": "C4.4",
+   "prompt": "Quyền bầu cử của công dân VN (Hiến pháp 2013):",
+   "options": [
+    "16 tuổi",
+    "18 tuổi",
+    "21 tuổi",
+    "25 tuổi"
+   ],
+   "answer": 1,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+  "chapter": 5,
+  "title": "Chương 5 — Cơ cấu XH-GC và liên minh giai cấp, tầng lớp",
+  "updated": "2026-12-29",
+  "questions": [
+    {
+      "id": "c05-01",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 19",
+      "prompt": "Biến đổi của cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội chịu tác động trực tiếp nhất từ:",
+      "options": [
+        "Tác động của hệ thống giáo dục đại chúng",
+        "Ảnh hưởng của các trào lưu văn hóa quốc tế",
+        "Sự thay đổi của phương thức sản xuất",
+        "Các yếu tố tự nhiên và điều kiện địa lý vùng miền"
+      ],
+      "answer": 2,
+      "explanation": "Sự biến đổi của cơ cấu xã hội – giai cấp gắn liền và bị quy định bởi sự biến đổi của cơ cấu kinh tế, suy đến cùng là bởi sự thay đổi của phương thức sản xuất. Giáo dục, văn hóa hay điều kiện tự nhiên có tác động gián tiếp nhưng không phải yếu tố trực tiếp quyết định."
+    },
+    {
+      "id": "c05-02",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 3 · Câu 16",
+      "prompt": "Chủ nghĩa xã hội khoa học tập trung nghiên cứu cơ cấu xã hội nào?",
+      "options": [
+        "Cơ cấu xã hội – giai cấp",
+        "Cơ cấu xã hội – dân tộc",
+        "Cơ cấu xã hội – dân cư",
+        "Cơ cấu xã hội – nghề nghiệp"
+      ],
+      "answer": 0,
+      "explanation": "Trong hệ thống cơ cấu xã hội, cơ cấu xã hội – giai cấp giữ vị trí trung tâm, cơ bản nhất và chi phối các loại hình cơ cấu khác nên Chủ nghĩa xã hội khoa học tập trung nghiên cứu loại cơ cấu này. Cơ cấu dân tộc, dân cư và nghề nghiệp vẫn được quan tâm nhưng không phải đối tượng nghiên cứu trung tâm."
+    },
+    {
+      "id": "c05-03",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 8",
+      "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta, cơ cấu xã hội – giai cấp cũng vận động, biến đổi theo đúng quy luật nào?",
+      "options": [
+        "Sự biến đổi của cơ cấu xã hội – giai cấp bị chi phối bởi những biến đổi trong cơ cấu kinh tế",
+        "Tồn tại xã hội quyết định ý thức xã hội, ý thức xã hội tác động trở lại tồn tại xã hội",
+        "Kinh tế tác động đến chính trị và chính trị tác động trở lại đối với kinh tế",
+        "Quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất"
+      ],
+      "answer": 0,
+      "explanation": "Một trong những biến đổi có tính quy luật của cơ cấu xã hội – giai cấp là nó gắn liền và bị quy định, chi phối bởi sự biến đổi của cơ cấu kinh tế trong thời kỳ quá độ. Các phương án còn lại là những quy luật chung của chủ nghĩa duy vật lịch sử, đúng về lý luận nhưng không trực tiếp mô tả quy luật vận động của cơ cấu xã hội – giai cấp."
+    },
+    {
+      "id": "c05-04",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong hệ thống cơ cấu xã hội, cơ cấu xã hội – giai cấp giữ vị trí như thế nào?",
+      "options": [
+        "Là một loại cơ cấu ngang hàng, không chi phối các loại cơ cấu khác",
+        "Có ý nghĩa bổ trợ cho cơ cấu dân cư và cơ cấu nghề nghiệp",
+        "Giữ vị trí thứ yếu vì phản ánh chủ yếu đặc điểm nhân khẩu – xã hội",
+        "Giữ vị trí trung tâm, cơ bản nhất, chi phối các loại hình cơ cấu xã hội khác"
+      ],
+      "answer": 3,
+      "explanation": "Cơ cấu xã hội – giai cấp giữ vị trí trung tâm, cơ bản nhất trong cơ cấu xã hội và chi phối các loại hình cơ cấu xã hội khác như dân cư, dân tộc, tôn giáo, nghề nghiệp. Tuy nhiên, không thể xem nhẹ các loại cơ cấu xã hội khác vì chúng có quan hệ biện chứng, tác động qua lại lẫn nhau."
+    },
+    {
+      "id": "c05-05",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Cơ cấu xã hội – giai cấp được hình thành trên cơ sở những mối quan hệ cơ bản nào dưới đây?",
+      "options": [
+        "Quan hệ về huyết thống, dòng họ và quan hệ láng giềng, cộng đồng cư trú",
+        "Quan hệ về trình độ học vấn, nghề nghiệp và thu nhập bình quân đầu người",
+        "Quan hệ về sở hữu tư liệu sản xuất, vai trò tổ chức quản lý sản xuất và địa vị chính trị",
+        "Quan hệ về tín ngưỡng, tôn giáo và phong tục tập quán của các cộng đồng dân cư"
+      ],
+      "answer": 2,
+      "explanation": "Cơ cấu xã hội – giai cấp là hệ thống các giai cấp, tầng lớp tồn tại khách quan trong một chế độ xã hội nhất định, được xác định chủ yếu qua quan hệ về sở hữu tư liệu sản xuất, vai trò trong tổ chức quản lý sản xuất và địa vị chính trị – xã hội. Học vấn, nghề nghiệp, thu nhập hay tôn giáo phản ánh các chiều cạnh khác của cơ cấu xã hội, không phải tiêu chí cơ bản nhất."
+    },
+    {
+      "id": "c05-06",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Ngoài việc gắn liền với biến đổi cơ cấu kinh tế, sự biến đổi cơ cấu xã hội – giai cấp trong thời kỳ quá độ còn diễn ra theo đặc điểm nào?",
+      "options": [
+        "Diễn ra đơn giản, tuần tự và không xuất hiện tầng lớp xã hội mới",
+        "Diễn ra phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới",
+        "Diễn ra theo chiều thu hẹp dần số lượng các giai cấp, tầng lớp trong xã hội",
+        "Diễn ra tự phát, không chịu tác động của thể chế và chính sách xã hội"
+      ],
+      "answer": 1,
+      "explanation": "Sự biến đổi cơ cấu xã hội – giai cấp trong thời kỳ quá độ diễn ra phức tạp, đa dạng, đan xen giữa cái cũ và cái mới, làm xuất hiện các tầng lớp xã hội mới như doanh nhân, tầng lớp trung lưu, lao động phi chính thức... Đây là biến đổi có tính quy luật chứ không diễn ra đơn giản, tuần tự hay theo chiều thu hẹp."
+    },
+    {
+      "id": "c05-07",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, quan hệ giữa các giai cấp, tầng lớp trong cơ cấu xã hội – giai cấp biến đổi theo xu hướng nào?",
+      "options": [
+        "Vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng và xích lại gần nhau",
+        "Hợp tác thay thế cho mâu thuẫn, các khác biệt về lợi ích được xóa bỏ ngay lập tức",
+        "Đấu tranh gay gắt để loại bỏ nhau, không có sự hợp tác giữa các tầng lớp",
+        "Tách biệt theo từng nhóm nghề nghiệp, thu nhập và khu vực sinh sống"
+      ],
+      "answer": 0,
+      "explanation": "Quan hệ giữa các giai cấp, tầng lớp trong thời kỳ quá độ là quan hệ vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội để dẫn đến sự xích lại gần nhau. Đây là đặc trưng thứ ba của sự biến đổi cơ cấu xã hội – giai cấp; các phương án còn lại phủ nhận sự khác biệt lợi ích khách quan hoặc tuyệt đối hóa đấu tranh, tách rời các tầng lớp."
+    },
+    {
+      "id": "c05-08",
+      "topic": "5.1 Cơ cấu XH-GC và sự biến đổi có tính quy luật",
+      "lo": "C5.1",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Một nhóm sinh viên khi tìm hiểu cơ cấu xã hội Việt Nam cho rằng: chỉ cần nghiên cứu cơ cấu xã hội – giai cấp vì các loại cơ cấu dân tộc, tôn giáo, nghề nghiệp là những vấn đề phụ, không có quan hệ gì với nhau. Cách lập luận đó cần được đánh giá thế nào?",
+      "options": [
+        "Đúng, vì cơ cấu xã hội – giai cấp quan trọng nhất, các loại cơ cấu khác không đáng quan tâm",
+        "Đúng một nửa, vì cơ cấu dân tộc, tôn giáo thực chất là biểu hiện của cơ cấu giai cấp",
+        "Chưa đúng, vì cơ cấu xã hội – giai cấp giữ vị trí trung tâm nhưng vẫn cần coi trọng các cơ cấu khác",
+        "Sai, vì cơ cấu dân cư và nghề nghiệp mới là loại cơ cấu giữ vị trí trung tâm của xã hội"
+      ],
+      "answer": 2,
+      "explanation": "Cơ cấu xã hội – giai cấp giữ vị trí trung tâm, cơ bản nhất và chi phối các loại hình cơ cấu xã hội khác, nhưng các loại cơ cấu dân cư, dân tộc, tôn giáo, nghề nghiệp vẫn có vị trí và tác động qua lại lên cơ cấu xã hội – giai cấp. Vì vậy không thể xem nhẹ các cơ cấu xã hội khác; phương án đúng phản ánh quan điểm biện chứng này, còn các phương án còn lại đều tuyệt đối hóa hoặc đảo ngược vị trí trung tâm."
+    },
+    {
+      "id": "c05-09",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 8",
+      "prompt": "Vì sao liên minh giữa giai cấp công nhân, nông dân và đội ngũ trí thức có ý nghĩa quyết định đối với sự nghiệp xây dựng chủ nghĩa xã hội ở Việt Nam?",
+      "options": [
+        "Tạo thành nền tảng chính trị – xã hội vững chắc cho đổi mới",
+        "Xóa bỏ ngay tình trạng phân hóa giàu nghèo trong xã hội",
+        "Hạn chế triệt để mâu thuẫn nội bộ trong các tổ chức kinh tế",
+        "Xóa bỏ nhanh chóng sự khác biệt về trình độ học vấn"
+      ],
+      "answer": 0,
+      "explanation": "Liên minh công – nông – trí thức là nền tảng chính trị – xã hội vững chắc của khối đại đoàn kết toàn dân tộc, tạo sức mạnh tổng hợp cho sự nghiệp đổi mới và xây dựng chủ nghĩa xã hội. Các phương án còn lại nêu những kết quả cực đoan mà liên minh giai cấp, tầng lớp không thể và không nhằm đạt tới ngay."
+    },
+    {
+      "id": "c05-10",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 3 · Câu 3",
+      "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội, nguyên nhân nào quyết định sự liên minh giữa giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức?",
+      "options": [
+        "Do có những lợi ích cơ bản thống nhất với nhau",
+        "Do giai cấp công nhân mong muốn",
+        "Do mục tiêu về chính trị của giai cấp công nhân",
+        "Do cùng mâu thuẫn với giai cấp tư sản"
+      ],
+      "answer": 0,
+      "explanation": "Cơ sở khách quan, quyết định nhất của liên minh là các giai cấp, tầng lớp có những lợi ích cơ bản thống nhất với nhau trong mục tiêu xây dựng chủ nghĩa xã hội. Mong muốn hay mục tiêu chính trị của giai cấp công nhân mới là yếu tố chủ quan một phía, còn việc cùng mâu thuẫn với giai cấp tư sản không phải nguyên nhân quyết định trong thời kỳ quá độ."
+    },
+    {
+      "id": "c05-11",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 3 · Câu 15",
+      "prompt": "Theo C. Mác và Ph. Ăngghen, những “người bạn đồng minh tự nhiên” của giai cấp công nhân là",
+      "options": [
+        "Tầng lớp trí thức",
+        "Giai cấp vô sản",
+        "Giai cấp tư sản",
+        "Giai cấp nông dân"
+      ],
+      "answer": 3,
+      "explanation": "C. Mác và Ph. Ăngghen chỉ rõ nguyên nhân thất bại của các phong trào công nhân nửa đầu thế kỷ XIX là do giai cấp công nhân chưa liên minh được với “người bạn đồng minh tự nhiên” của mình là giai cấp nông dân. Tầng lớp trí thức là lực lượng đồng minh quan trọng nhưng không mang danh xưng này; giai cấp vô sản chính là giai cấp công nhân, còn giai cấp tư sản là đối tượng đấu tranh."
+    },
+    {
+      "id": "c05-12",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 5 · Câu 4",
+      "prompt": "Trong một buổi thảo luận, có ý kiến cho rằng liên minh giai cấp, tầng lớp ở Việt Nam được quyết định chủ yếu bởi sự lãnh đạo của Đảng Cộng sản Việt Nam và sự tổ chức của Mặt trận Tổ quốc. Cần đánh giá ý kiến đó như thế nào?",
+      "options": [
+        "Đúng, vì Đảng lãnh đạo và Mặt trận tổ chức là cơ sở khách quan của liên minh",
+        "Sai, vì cơ sở khách quan là lợi ích cơ bản thống nhất; Đảng lãnh đạo, Mặt trận là nhân tố chủ quan",
+        "Đúng, vì thiếu tổ chức của Mặt trận thì các giai cấp khó có lợi ích chung",
+        "Sai, vì liên minh giai cấp, tầng lớp dựa vào lợi ích trước mắt của từng nhóm xã hội"
+      ],
+      "answer": 1,
+      "explanation": "Cơ sở khách quan của liên minh là nhu cầu và lợi ích cơ bản thống nhất giữa các giai cấp, tầng lớp trong mục tiêu độc lập dân tộc và xây dựng chủ nghĩa xã hội. Sự lãnh đạo của Đảng, Mặt trận Tổ quốc hay pháp luật là những nhân tố chủ quan, hình thức tổ chức và cơ chế bảo đảm, có vai trò rất quan trọng nhưng không thể thay thế cơ sở khách quan."
+    },
+    {
+      "id": "c05-13",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 5 · Câu 6",
+      "prompt": "Nhận định nào đúng về sự thống nhất trong liên minh giai cấp, tầng lớp ở thời kỳ quá độ lên chủ nghĩa xã hội?",
+      "options": [
+        "Các giai cấp, tầng lớp trong liên minh không có khác biệt nào về lợi ích và quan điểm",
+        "Các giai cấp, tầng lớp có khác biệt nhưng đoàn kết trên cơ sở lợi ích chung",
+        "Liên minh là sự liên kết tạm thời, sẽ tự tan rã khi hết mục tiêu trước mắt",
+        "Liên minh giới hạn trong hai giai cấp công nhân và nông dân"
+      ],
+      "answer": 1,
+      "explanation": "Liên minh không xóa bỏ sự khác biệt về lợi ích, quan điểm giữa các giai cấp, tầng lớp mà là sự đoàn kết, hợp tác trên cơ sở lợi ích chung, kết hợp hài hòa lợi ích và giải quyết mâu thuẫn bằng đấu tranh chính trị – tư tưởng đúng đắn. Vì vậy liên minh vừa thống nhất vừa có khác biệt, không phải sự đồng nhất máy móc hay liên kết tạm thời."
+    },
+    {
+      "id": "c05-14",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội được xây dựng trên những nguyên tắc cơ bản nào?",
+      "options": [
+        "Bình đẳng, tự nguyện, hợp tác, cùng có lợi và kết hợp hài hòa lợi ích",
+        "Phụ thuộc, tự giác, tập trung và ưu tiên lợi ích của giai cấp công nhân",
+        "Tự nguyện, chia đều lợi ích và yêu cầu các bên đồng nhất quan điểm",
+        "Hợp tác toàn diện, gạt bỏ quyền lợi riêng của từng giai cấp, tầng lớp"
+      ],
+      "answer": 0,
+      "explanation": "Liên minh phải dựa trên nguyên tắc bình đẳng, tự nguyện, hợp tác, cùng có lợi và kết hợp hài hòa lợi ích giữa các giai cấp, tầng lớp. Các phương án còn lại đòi hỏi sự phụ thuộc, chia đều lợi ích hoặc phủ nhận lợi ích chính đáng của từng bên, trái với bản chất của liên minh."
+    },
+    {
+      "id": "c05-15",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "V.I. Lênin nhấn mạnh nguyên tắc cao nhất của chuyên chính vô sản là duy trì khối liên minh giữa giai cấp công nhân với giai cấp nông dân nhằm mục đích gì?",
+      "options": [
+        "Để giai cấp nông dân trở thành giai cấp lãnh đạo cách mạng",
+        "Để xóa bỏ sự khác biệt giữa thành thị và nông thôn ngay lập tức",
+        "Để thay thế vai trò lãnh đạo của chính đảng của giai cấp công nhân",
+        "Để giai cấp công nhân giữ được vai trò lãnh đạo và chính quyền nhà nước"
+      ],
+      "answer": 3,
+      "explanation": "Theo V.I. Lênin, duy trì khối liên minh giữa giai cấp vô sản với nông dân là nguyên tắc cao nhất của chuyên chính vô sản, giúp giai cấp công nhân giữ được vai trò lãnh đạo và chính quyền nhà nước. Đây là bài học từ thắng lợi của Cách mạng Tháng Mười Nga và là sự phát triển lý luận liên minh giai cấp của C. Mác, Ph. Ăngghen."
+    },
+    {
+      "id": "c05-16",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Xét dưới góc độ chính trị, vì sao các giai cấp đứng ở vị trí trung tâm trong một chế độ xã hội phải tìm cách liên minh với các giai cấp, tầng lớp xã hội khác?",
+      "options": [
+        "Vì các giai cấp, tầng lớp khác tự nguyện từ bỏ lợi ích riêng để đi theo",
+        "Vì cần tập hợp lực lượng có lợi ích phù hợp để thực hiện thắng lợi cuộc cách mạng",
+        "Vì uy tín cá nhân của người đứng đầu giai cấp trung tâm quyết định toàn bộ thắng lợi",
+        "Vì giai cấp trung tâm không còn mục tiêu chính trị riêng cần theo đuổi"
+      ],
+      "answer": 1,
+      "explanation": "Xét dưới góc độ chính trị, trong một chế độ xã hội, cuộc đấu tranh giai cấp đặt ra nhu cầu tất yếu khách quan: mỗi giai cấp đứng ở vị trí trung tâm đều phải liên minh với các giai cấp, tầng lớp có lợi ích phù hợp để tập hợp lực lượng và thực hiện thắng lợi mục tiêu cách mạng. Đây là nhu cầu khách quan xuất phát từ lợi ích và tương quan lực lượng, không phải kết quả của thiện chí cá nhân hay sự thay thế vai trò lãnh đạo."
+    },
+    {
+      "id": "c05-17",
+      "topic": "5.2 Liên minh giai cấp, tầng lớp trong TKQĐ",
+      "lo": "C5.2",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Một hợp tác xã nông nghiệp nhận chuyển giao kỹ thuật từ nhóm nghiên cứu của trường đại học, ký hợp đồng bao tiêu với doanh nghiệp chế biến và chia lợi nhuận theo tỷ lệ đóng góp; nhờ đó thu nhập của nông dân tăng, doanh nghiệp mở rộng được vùng nguyên liệu, nhóm nghiên cứu có điều kiện ứng dụng thành tựu. Mô hình này biểu hiện rõ nhất điều gì?",
+      "options": [
+        "Sự phân hóa lợi ích gay gắt, khó giải quyết giữa công nhân và nông dân",
+        "Việc xóa bỏ khác biệt về thu nhập giữa các nhóm xã hội trong ngắn hạn",
+        "Liên minh giai cấp, tầng lớp dựa trên hợp tác, cùng có lợi và kết hợp hài hòa lợi ích",
+        "Sự thay thế vai trò lãnh đạo của giai cấp công nhân bằng đội ngũ trí thức"
+      ],
+      "answer": 2,
+      "explanation": "Mô hình cho thấy nông dân, trí thức, doanh nghiệp và người lao động hợp tác trên cơ sở cùng có lợi, chia sẻ lợi ích theo đóng góp và cùng phát triển, đúng với nguyên tắc kết hợp hài hòa lợi ích của liên minh giai cấp, tầng lớp. Các phương án còn lại phủ nhận khả năng hợp tác, nói quá về xóa bỏ khác biệt thu nhập hoặc đảo ngược vai trò lãnh đạo của giai cấp công nhân."
+    },
+    {
+      "id": "c05-18",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 16",
+      "prompt": "Sự biến đổi cơ cấu xã hội – giai cấp trong quá trình phát triển kinh tế thị trường định hướng xã hội chủ nghĩa tại Việt Nam đòi hỏi giải pháp nào dưới đây?",
+      "options": [
+        "Xây dựng chính sách bảo đảm công bằng và phát triển bền vững",
+        "Ưu tiên phát triển công nghiệp nặng, thu hẹp nhanh nông nghiệp",
+        "Tăng cường tập trung quyền lực vào một nhóm lãnh đạo chính trị",
+        "Giảm thiểu các hình thức sở hữu đa thành phần trong nền kinh tế"
+      ],
+      "answer": 0,
+      "explanation": "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa làm cơ cấu xã hội – giai cấp biến đổi sâu sắc, do đó cần xây dựng chính sách bảo đảm công bằng, tiến bộ xã hội và phát triển bền vững, hài hòa lợi ích giữa các nhóm. Thu hẹp nhanh nông nghiệp, tập trung quyền lực hay giảm các hình thức sở hữu đa thành phần đều trái với chủ trương phát triển nền kinh tế nhiều thành phần."
+    },
+    {
+      "id": "c05-19",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 17",
+      "prompt": "Khó khăn lớn nhất trong việc duy trì khối liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+      "options": [
+        "Xuất hiện mâu thuẫn lợi ích mới giữa các nhóm xã hội",
+        "Tối ưu hóa vai trò của cá nhân trong phát triển xã hội",
+        "Tăng cường hợp tác giữa các tổ chức xã hội truyền thống",
+        "Đơn giản hóa các hình thức sở hữu trong nền kinh tế"
+      ],
+      "answer": 0,
+      "explanation": "Trong thời kỳ quá độ với kinh tế nhiều thành phần và lợi ích đa dạng, sự xuất hiện những mâu thuẫn lợi ích mới giữa các nhóm xã hội là thách thức lớn nhất đối với việc duy trì khối liên minh, đòi hỏi kết hợp hài hòa lợi ích. Các phương án còn lại là những xu hướng tích cực hoặc nội dung không phù hợp, không phải khó khăn của liên minh."
+    },
+    {
+      "id": "c05-20",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK261",
+      "sourceRef": "HK261 · Trắc nghiệm Chương 3+4+5 · Câu 20",
+      "prompt": "Chính sách xã hội nào sau đây góp phần trực tiếp thúc đẩy sự đồng thuận trong khối liên minh giai cấp, tầng lớp?",
+      "options": [
+        "Đảm bảo quyền lợi chính đáng và giải quyết hài hòa lợi ích",
+        "Tăng cường kiểm soát sản xuất của các doanh nghiệp nhà nước",
+        "Phân bổ nguồn lực xã hội dựa vào lợi thế địa lý truyền thống",
+        "Ưu tiên đầu tư chủ yếu cho các ngành công nghiệp nặng"
+      ],
+      "answer": 0,
+      "explanation": "Bảo đảm quyền lợi chính đáng và giải quyết hài hòa lợi ích giữa các giai cấp, tầng lớp là cách trực tiếp tạo sự đồng thuận, củng cố khối liên minh. Kiểm soát doanh nghiệp nhà nước, phân bổ theo lợi thế địa lý hay ưu tiên công nghiệp nặng không trực tiếp giải quyết quan hệ lợi ích giữa các nhóm xã hội."
+    },
+    {
+      "id": "c05-21",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK221",
+      "sourceRef": "HK221 · Trắc nghiệm số 3 · Câu 19",
+      "prompt": "Trong cơ cấu xã hội – giai cấp của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, giai cấp nào giữ vai trò chủ đạo, tiên phong trong quá trình công nghiệp hóa, hiện đại hóa đất nước, cải tạo xã hội cũ, xây dựng xã hội mới?",
+      "options": [
+        "Tầng lớp trí thức",
+        "Giai cấp nông dân",
+        "Giai cấp tư sản",
+        "Giai cấp công nhân"
+      ],
+      "answer": 3,
+      "explanation": "Giai cấp công nhân là giai cấp lãnh đạo cách mạng thông qua đội tiên phong là Đảng Cộng sản Việt Nam, đại diện cho phương thức sản xuất tiên tiến và giữ vị trí tiên phong trong sự nghiệp công nghiệp hóa, hiện đại hóa, xây dựng chủ nghĩa xã hội. Trí thức là lực lượng tiên phong trên mặt trận trí tuệ, nông dân là lực lượng chủ lực ở nông nghiệp, nông thôn, còn giai cấp tư sản không giữ vai trò lãnh đạo."
+    },
+    {
+      "id": "c05-22",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 3",
+      "prompt": "Đội ngũ nào được xem là rường cột của nước nhà, chủ nhân tương lai của đất nước?",
+      "options": [
+        "Đội ngũ lao động",
+        "Đội ngũ thanh niên",
+        "Đội ngũ trí thức",
+        "Đội ngũ doanh nhân"
+      ],
+      "answer": 1,
+      "explanation": "Trong cơ cấu xã hội – giai cấp ở Việt Nam, tầng lớp thanh niên được xác định là rường cột của nước nhà, chủ nhân tương lai của đất nước, lực lượng xung kích trong xây dựng và bảo vệ Tổ quốc. Trí thức, doanh nhân hay người lao động có vai trò quan trọng nhưng không mang danh xưng này."
+    },
+    {
+      "id": "c05-23",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 7",
+      "prompt": "Nội dung nào mang tính quyết định nhất trong các nội dung của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+      "options": [
+        "Nội dung chính trị của liên minh",
+        "Nội dung kinh tế của liên minh",
+        "Nội dung xã hội của liên minh",
+        "Nội dung văn hóa của liên minh"
+      ],
+      "answer": 1,
+      "explanation": "Nội dung kinh tế là nội dung cơ bản, quyết định nhất của liên minh vì nó tạo cơ sở vật chất kỹ thuật, giải quyết lợi ích kinh tế thiết thân của các giai cấp, tầng lớp và là điều kiện bảo đảm cho các nội dung chính trị, văn hóa – xã hội. Nội dung chính trị, văn hóa – xã hội có vai trò quan trọng nhưng phụ thuộc vào nền tảng kinh tế."
+    },
+    {
+      "id": "c05-24",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 11",
+      "prompt": "Hiện nay, trước yêu cầu đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức và cuộc cách mạng công nghiệp lần thứ tư, vai trò của lực lượng nào càng trở nên quan trọng?",
+      "options": [
+        "Đội ngũ trí thức",
+        "Giai cấp công nhân",
+        "Nhân dân lao động",
+        "Đội ngũ doanh nhân"
+      ],
+      "answer": 0,
+      "explanation": "Trong điều kiện đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức và Cách mạng công nghiệp lần thứ tư, đội ngũ trí thức – lực lượng lao động sáng tạo đặc biệt quan trọng – càng có vai trò nổi bật trong đổi mới sáng tạo và phát triển khoa học – công nghệ. Công nhân, nhân dân lao động và doanh nhân đều là các lực lượng quan trọng của khối liên minh, nhưng luận điểm này nhấn mạnh trực tiếp vai trò của trí thức."
+    },
+    {
+      "id": "c05-25",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "HK211",
+      "sourceRef": "HK211 · Trắc nghiệm số 03 · Câu 15",
+      "prompt": "Nội dung văn hóa, xã hội của liên minh giai cấp, tầng lớp ở nước ta hiện nay đòi hỏi phải bảo đảm điều gì?",
+      "options": [
+        "Không ngừng nâng cao đời sống vật chất và tinh thần của nhân dân lao động",
+        "Gắn kết chặt chẽ việc nâng cao chất lượng nguồn nhân lực với xóa đói, giảm nghèo bền vững",
+        "Gắn tăng trưởng kinh tế với phát triển văn hóa, xây dựng con người, tiến bộ và công bằng xã hội",
+        "Bảo đảm vai trò lãnh đạo của Đảng Cộng sản Việt Nam đối với khối liên minh"
+      ],
+      "answer": 2,
+      "explanation": "Nội dung văn hóa – xã hội của liên minh đòi hỏi gắn tăng trưởng kinh tế với phát triển văn hóa, xây dựng con người và thực hiện tiến bộ, công bằng xã hội, chăm lo đời sống vật chất, tinh thần của nhân dân. Các phương án khác là những nhiệm vụ cụ thể hoặc nội dung chính trị, không phải yêu cầu khái quát của nội dung văn hóa – xã hội."
+    },
+    {
+      "id": "c05-26",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 5 · Câu 1",
+      "prompt": "Trong liên minh giai cấp, tầng lớp ở Việt Nam hiện nay, lực lượng nào giữ vai trò nòng cốt, lãnh đạo?",
+      "options": [
+        "Giai cấp nông dân",
+        "Đội ngũ trí thức",
+        "Giai cấp công nhân",
+        "Đội ngũ doanh nhân"
+      ],
+      "answer": 2,
+      "explanation": "Giai cấp công nhân là giai cấp lãnh đạo cách mạng thông qua đội tiên phong là Đảng Cộng sản Việt Nam, đồng thời là lực lượng nòng cốt trong liên minh với giai cấp nông dân và đội ngũ trí thức. Nông dân là lực lượng chủ lực, trí thức là lực lượng tiên phong, doanh nhân là lực lượng quan trọng của khối đại đoàn kết toàn dân tộc."
+    },
+    {
+      "id": "c05-27",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 5 · Câu 2",
+      "prompt": "Trong liên minh giai cấp, tầng lớp ở Việt Nam, lực lượng nào được xem là chủ lực trong phát triển nông nghiệp, nông thôn và xây dựng nông thôn mới?",
+      "options": [
+        "Giai cấp công nhân",
+        "Giai cấp nông dân",
+        "Đội ngũ trí thức",
+        "Đội ngũ doanh nhân"
+      ],
+      "answer": 1,
+      "explanation": "Giai cấp nông dân có vị trí chiến lược trong sự nghiệp công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn và là lực lượng chủ lực trong phát triển nông nghiệp, nông thôn, xây dựng nông thôn mới. Trí thức là lực lượng tiên phong về trí tuệ, công nhân là giai cấp lãnh đạo, còn doanh nhân đóng góp vào phát triển kinh tế – xã hội."
+    },
+    {
+      "id": "c05-28",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 5 · Câu 3",
+      "prompt": "Ở Việt Nam, tổ chức nào là hình thức tổ chức rộng nhất của khối liên minh giai cấp, tầng lớp?",
+      "options": [
+        "Đảng Cộng sản Việt Nam",
+        "Mặt trận Tổ quốc Việt Nam",
+        "Quốc hội Việt Nam",
+        "Hội Nông dân Việt Nam"
+      ],
+      "answer": 1,
+      "explanation": "Mặt trận Tổ quốc Việt Nam là hình thức tổ chức liên minh giai cấp, tầng lớp rộng nhất, tập hợp đông đảo các giai cấp, tầng lớp, tôn giáo, dân tộc và người Việt Nam ở nước ngoài. Đảng Cộng sản Việt Nam lãnh đạo Mặt trận, Quốc hội là cơ quan quyền lực nhà nước, còn Hội Nông dân là một tổ chức thành viên."
+    },
+    {
+      "id": "c05-29",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "easy",
+      "type": "single",
+      "source": "Chuong",
+      "sourceRef": "Quiz chương 5 · Câu 7",
+      "prompt": "Tổ chức nào dưới đây không phải là tổ chức thành viên của Mặt trận Tổ quốc Việt Nam?",
+      "options": [
+        "Hội Nông dân Việt Nam",
+        "Hội Liên hiệp Phụ nữ Việt Nam",
+        "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+        "Đảng Cộng sản Việt Nam"
+      ],
+      "answer": 3,
+      "explanation": "Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Mặt trận Tổ quốc Việt Nam, không phải tổ chức thành viên của Mặt trận. Hội Nông dân, Hội Liên hiệp Phụ nữ, Đoàn Thanh niên Cộng sản Hồ Chí Minh cùng nhiều tổ chức chính trị – xã hội khác là các tổ chức thành viên."
+    },
+    {
+      "id": "c05-30",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Nội dung chính trị của liên minh giai cấp, tầng lớp ở nước ta hiện nay thể hiện tập trung ở việc:",
+      "options": [
+        "Mở rộng hợp tác quốc tế, thu hút vốn đầu tư nước ngoài vào nông nghiệp",
+        "Giữ vững lập trường chính trị – tư tưởng của giai cấp công nhân và vai trò lãnh đạo của Đảng",
+        "Bảo đảm an sinh xã hội, xóa đói giảm nghèo và nâng cao dân trí cho nhân dân",
+        "Phát triển kinh tế tri thức, đẩy mạnh ứng dụng khoa học – công nghệ vào sản xuất"
+      ],
+      "answer": 1,
+      "explanation": "Nội dung chính trị của liên minh thể hiện ở việc giữ vững lập trường chính trị – tư tưởng của giai cấp công nhân, giữ vững vai trò lãnh đạo của Đảng Cộng sản Việt Nam đối với khối liên minh và toàn xã hội, bảo vệ chế độ chính trị và định hướng xã hội chủ nghĩa. Các phương án còn lại thuộc nội dung kinh tế hoặc văn hóa – xã hội."
+    },
+    {
+      "id": "c05-31",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "medium",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Trong cơ cấu xã hội – giai cấp ở Việt Nam hiện nay, đội ngũ doanh nhân có vai trò nào dưới đây?",
+      "options": [
+        "Là lực lượng lãnh đạo cách mạng thông qua chính đảng của mình",
+        "Là lực lượng chủ lực giữ gìn bản sắc văn hóa ở nông thôn",
+        "Là lực lượng chủ lực trong phát triển nông nghiệp và xây dựng nông thôn mới",
+        "Góp phần tích cực vào phát triển kinh tế, tạo việc làm và thực hiện an sinh xã hội"
+      ],
+      "answer": 3,
+      "explanation": "Đảng và Nhà nước xác định đội ngũ doanh nhân có vị trí, vai trò quan trọng, đóng góp tích cực vào thực hiện chiến lược phát triển kinh tế – xã hội, giải quyết việc làm cho người lao động và tham gia giải quyết các vấn đề an sinh xã hội, xóa đói giảm nghèo. Vai trò lãnh đạo thuộc về giai cấp công nhân, còn chủ lực phát triển nông nghiệp, nông thôn là giai cấp nông dân."
+    },
+    {
+      "id": "c05-32",
+      "topic": "5.3 Cơ cấu XH-GC và liên minh ở Việt Nam hiện nay",
+      "lo": "C5.3",
+      "difficulty": "hard",
+      "type": "single",
+      "source": "BienSoan",
+      "sourceRef": "Biên soạn",
+      "prompt": "Sau nhiều năm đổi mới, ở Việt Nam xuất hiện đội ngũ doanh nhân, tầng lớp trí thức đông đảo, một bộ phận nông dân chuyển sang công nghiệp và dịch vụ, đồng thời hình thành tầng lớp trung lưu và lao động phi chính thức. Nhận định nào sau đây phản ánh đúng đặc điểm biến đổi cơ cấu xã hội – giai cấp ở nước ta?",
+      "options": [
+        "Cơ cấu xã hội – giai cấp đa dạng, phức tạp hơn, có sự chuyển hóa giữa các tầng lớp và tác động trở lại kinh tế",
+        "Cơ cấu xã hội – giai cấp thu hẹp dần, các giai cấp, tầng lớp cũ không còn tồn tại trong xã hội",
+        "Cơ cấu xã hội – giai cấp biến đổi theo hướng đồng nhất, không còn chênh lệch về trình độ phát triển",
+        "Sự biến đổi cơ cấu xã hội – giai cấp diễn ra độc lập, tách rời với quá trình đổi mới kinh tế đất nước"
+      ],
+      "answer": 0,
+      "explanation": "Sự biến đổi cơ cấu xã hội – giai cấp ở Việt Nam diễn ra phức tạp, đa dạng, có sự chuyển hóa lẫn nhau giữa các giai cấp, tầng lớp và xuất hiện những tầng lớp xã hội mới; các biến đổi này tác động trở lại, làm nền kinh tế phát triển năng động hơn. Các phương án còn lại phủ nhận tính đa dạng, mô tả sai xu hướng thu hẹp hay đồng nhất, hoặc tách rời biến đổi xã hội khỏi đổi mới kinh tế."
+    }
+  ]
+}

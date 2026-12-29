@@ -1,0 +1,610 @@
+{
+ "chapter": 2,
+ "rawCount": 38,
+ "items": [
+  {
+   "code": "C2.1",
+   "short": "Khái niệm & đặc điểm giai cấp công nhân",
+   "examCount": 2,
+   "bankCount": 12,
+   "targetBank": 8,
+   "authorNew": 0
+  },
+  {
+   "code": "C2.2",
+   "short": "Nội dung sứ mệnh lịch sử",
+   "examCount": 2,
+   "bankCount": 7,
+   "targetBank": 8,
+   "authorNew": 1
+  },
+  {
+   "code": "C2.3",
+   "short": "Điều kiện khách quan & chủ quan quy định SMLS",
+   "examCount": 2,
+   "bankCount": 8,
+   "targetBank": 8,
+   "authorNew": 0
+  },
+  {
+   "code": "C2.4",
+   "short": "GCCN Việt Nam & thực hiện SMLS hiện nay",
+   "examCount": 1,
+   "bankCount": 11,
+   "targetBank": 7,
+   "authorNew": 0
+  }
+ ],
+ "questions": [
+  {
+   "source": "HK261",
+   "src_id": "c12-01",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Sứ mệnh lịch sử của giai cấp công nhân trước hết được xác định bởi yếu tố nào?",
+   "options": [
+    "Địa vị kinh tế trong sản xuất hiện đại",
+    "Sự tăng trưởng về số lượng công nhân",
+    "Trình độ phát triển ý thức giai cấp",
+    "Vai trò trong lĩnh vực chính trị – xã hội"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-02",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Mâu thuẫn cơ bản giữa giai cấp công nhân và tư sản trong chủ nghĩa tư bản chủ yếu thể hiện ở khía cạnh nào?",
+   "options": [
+    "Quan hệ với tổ chức công đoàn truyền thống",
+    "Phân phối các nguồn lực thị trường lao động",
+    "Đối lập lợi ích về sở hữu tư liệu sản xuất",
+    "Định hướng phát triển ngành nghề lao động"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-05",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Theo chủ nghĩa xã hội khoa học, điều kiện kinh tế – xã hội nào dẫn đến sự xuất hiện của giai cấp vô sản với tư cách lực lượng chính trị độc lập?",
+   "options": [
+    "Giáo dục phổ biến rộng rãi",
+    "Đại công nghiệp phát triển",
+    "Đô thị hóa mạnh mẽ",
+    "Tăng trưởng dân số nhanh"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-06",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Theo chủ nghĩa Mác – Lênin, đặc điểm nổi bật nhất giúp giai cấp công nhân trở thành lực lượng cách mạng là gì?",
+   "options": [
+    "Đại diện lực lượng sản xuất tiên tiến",
+    "Có số lượng đông đảo trong xã hội",
+    "Tham gia công nghiệp hóa, hiện đại hóa",
+    "Sở hữu tri thức khoa học công nghệ"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-10",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Một điều kiện chủ quan quan trọng để thực hiện sứ mệnh lịch sử của giai cấp công nhân là gì?",
+   "options": [
+    "Trưởng thành về ý thức chính trị – xã hội",
+    "Ổn định sản xuất trong nền kinh tế mở",
+    "Gia tăng phúc lợi cho các tầng lớp khác",
+    "Mở rộng số lượng các doanh nghiệp mới"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-13",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Trong điều kiện hiện nay, yêu cầu hàng đầu để giai cấp công nhân thực hiện sứ mệnh lịch sử là gì?",
+   "options": [
+    "Mở rộng giao lưu kinh tế quốc tế",
+    "Tăng cường đầu tư vào công nghệ",
+    "Nâng cao chất lượng nguồn nhân lực",
+    "Đổi mới phương thức quản lý sản xuất"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-14",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Đảng Cộng sản giữ vai trò then chốt trong việc thực hiện sứ mệnh lịch sử của giai cấp công nhân vì lý do gì?",
+   "options": [
+    "Là đội tiền phong của giai cấp công nhân",
+    "Lãnh đạo phát triển lực lượng sản xuất",
+    "Đại diện quyền lợi của giới lao động",
+    "Quản lý mọi lĩnh vực xã hội hiện đại"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-15",
+   "chapter": 2,
+   "item": "C2.2",
+   "prompt": "Ý nghĩa cơ bản nhất của \"giải phóng giai cấp công nhân\" trong chủ nghĩa Mác – Lênin là gì?",
+   "options": [
+    "Tăng thu nhập cho người lao động sản xuất",
+    "Đấu tranh giành quyền lợi cá nhân kinh tế",
+    "Xóa bỏ chế độ bóc lột người lao động thuê",
+    "Loại bỏ mọi hình thức phân biệt giai cấp"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-16",
+   "chapter": 2,
+   "item": "C2.2",
+   "prompt": "Nội dung văn hóa – tư tưởng trong sứ mệnh lịch sử của giai cấp công nhân thể hiện chủ yếu ở khía cạnh nào?",
+   "options": [
+    "Xây dựng mạng lưới truyền thông mới",
+    "Thực hiện tự do kinh doanh sản xuất",
+    "Phát triển nền giáo dục phổ thông",
+    "Đấu tranh chống lại ý thức hệ tư sản"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-18",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Vai trò lãnh đạo của giai cấp công nhân tại Việt Nam hiện nay chủ yếu thể hiện qua nội dung nào?",
+   "options": [
+    "Thực hiện công nghiệp hóa, hiện đại hóa",
+    "Phát triển mạng lưới giao thông vận tải",
+    "Nâng cao mức sống cho dân cư đô thị",
+    "Mở rộng thị trường xuất khẩu lao động"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c12-20",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Điểm mới của giai cấp công nhân Việt Nam trong thời kỳ đổi mới thể hiện rõ ở khía cạnh nào?",
+   "options": [
+    "Tập trung vào các ngành dịch vụ tự do",
+    "Chủ động tiếp cận công nghệ hiện đại",
+    "Phát triển sản xuất nhỏ lẻ truyền thống",
+    "Gia tăng hoạt động ngoại thương xuất khẩu"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-02",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Điểm khác biệt của giai cấp công nhân hiện đại so với công nhân thế kỷ XIX là gì?",
+   "options": [
+    "Là lực lượng sản xuất hàng đầu của xã hội hiện đại",
+    "Tồn tại xung đột về lợi ích cơ bản giữa giai cấp tư sản và giai cấp công nhân",
+    "Phong trào cộng sản và công nhân ở nhiều nước luôn là lực lượng đi đầu trong các cuộc đấu tranh vì hòa bình, hợp tác và phát triển",
+    "Gắn liền với cách mạng khoa học và công nghệ hiện đại, với sự phát triển kinh tế tri thức, có xu hướng trí tuệ hóa"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-03",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Đại bộ phận công nhân Việt Nam xuất thân từ đâu?",
+   "options": [
+    "Từ nông dân và các tầng lớp lao động khác",
+    "Từ tầng lớp tri thức và học sinh - sinh viên",
+    "Từ hàng ngũ tay sai của thực dân",
+    "Từ tầng lớp buôn bán nhỏ"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-04",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Tổ chức nào sau đây được xem là có vai trò quan trọng trực tiếp trong chăm lo xây dựng giai cấp công nhân?",
+   "options": [
+    "Nhà nước",
+    "Đoàn thanh niên",
+    "Đảng Cộng sản",
+    "Công đoàn"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-05",
+   "chapter": 2,
+   "item": "C2.2",
+   "prompt": "Gắn liền công nghiệp hóa với hiện đại hóa, đẩy mạnh công nghiệp hóa gắn với bảo vệ tài nguyên, môi trường là việc thực hiện nội dung nào trong sứ mệnh lịch sử của giai cấp công nhân?",
+   "options": [
+    "Nội dung kinh tế",
+    "Nội dung an ninh - quốc phòng",
+    "Nội dung văn hóa - tư tưởng",
+    "Nội dung chính trị - xã hội"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-07",
+   "chapter": 2,
+   "item": "C2.2",
+   "prompt": "Nhận định nào sau đây là đúng?",
+   "options": [
+    "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ triệt để mọi chế độ sở hữu",
+    "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ chế độ công hữu về tư liệu sản xuất",
+    "Sứ mệnh lịch sử của giai cấp công nhân là thay thế chế độ sở hữu tư nhân này bằng một chế độ sở hữu tư nhân khác",
+    "Sứ mệnh lịch sử của giai cấp công nhân là xóa bỏ triệt để chế độ tư hữu về tư liệu sản xuất"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-09",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Tổ chức nào sau đây được xem là đội tiên phong của giai cấp công nhân Việt Nam?",
+   "options": [
+    "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+    "Hội Liên hiệp Thanh niên Việt Nam",
+    "Đảng Cộng sản Việt Nam",
+    "Mặt trận tổ quốc Việt Nam"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-11",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Công nhân nước nào được C.Mác và Ph.Ăngghen xem là “đứa con đầu lòng của nền công nghiệp hiện đại”?",
+   "options": [
+    "Đức",
+    "Mỹ",
+    "Anh",
+    "Pháp"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-12",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Vấn đề nổi bật nhất đối với việc thực hiện sứ mệnh lịch sử giai cấp công nhân Việt Nam hiện nay là gì?",
+   "options": [
+    "Phát huy sức mạnh đại đoàn kết dân tộc",
+    "Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+    "Phát huy vai trò của giai cấp tiên phong",
+    "Thực hiện khối liên minh công - nông - tri thức"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-13",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Điền vào chỗ trống từ còn thiếu để hoàn thành quan điểm của Đảng ta khi nói về giai cấp công nhân Việt Nam: “Giai cấp công nhân Việt Nam là một lực lượng xã hội to lớn, đang phát triển, bao gồm những người lao động …… và ……, làm công hưởng lương trong các loại hình sản xuất kinh doanh và dịch vụ công nghiệp hoặc sản xuất, kinh doanh, dịch vụ có tính chất công nghiệp.”",
+   "options": [
+    "Chân tay - trí óc",
+    "Chân tay - máy móc",
+    "Giản đơn - phức tạp",
+    "Thủ công - máy móc"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-14",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa về mặt xã hội được biểu hiện thành mâu thuẫn nào sau đây?",
+   "options": [
+    "Mâu thuẫn giữa các nhà tư bản với nhau",
+    "Mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất",
+    "Mâu thuẫn giữa giai cấp công nhân và giai cấp tư sản",
+    "Mâu thuẫn giữa những người lao động với nhau"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-15",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Giai cấp nào sau đây được xem là sản phẩm của bản thân nền đại công nghiệp, là chủ thể của quá trình sản xuất vật chất hiện đại?",
+   "options": [
+    "Giai cấp công nhân",
+    "Giai cấp nông dân",
+    "Giai cấp chủ nô",
+    "Giai cấp tư sản"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-16",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Điền vào chỗ trống từ còn thiếu để hoàn chỉnh nhận định sau của C.Mác và Ph.Ăngghen: “Các giai cấp khác đều suy tàn và tiêu vong cùng với sự phát triển của nền đại công nghiệp, còn …… lại là sản phẩm của bản thân nền đại công nghiệp.”?",
+   "options": [
+    "Giai cấp tư sản",
+    "Tầng lớp tri thức",
+    "Giai cấp nông dân",
+    "Giai cấp vô sản"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-17",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Khái niệm giai cấp công nhân được các nhà kinh điển xác định trên những phương diện cơ bản nào?",
+   "options": [
+    "Phương diện văn hóa - xã hội và phương diện tự nhiên - xã hội",
+    "Phương diện chính trị - xã hội và phương diện văn hóa xã hội",
+    "Phương diện kinh tế - xã hội và phương diện văn hóa xã hội",
+    "Phương diện kinh tế - xã hội và phương diện chính trị - xã hội"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t1-20",
+   "chapter": 2,
+   "item": "C2.2",
+   "prompt": "Bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin, chống lại những quan điểm sai trái, những sự xuyên tạc của các thế lực thù địch là biểu hiện của việc giải quyết các nhiệm vụ cụ thể thuộc nội dung sứ mệnh lịch sử của giai cấp công nhân trong lĩnh vực nào sau đây?",
+   "options": [
+    "Lĩnh vực chính trị - xã hội",
+    "Lĩnh vực văn hóa tư tưởng",
+    "Lĩnh vực kinh tế",
+    "Lĩnh vực an ninh quốc phòng"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t2-16",
+   "chapter": 2,
+   "item": "C2.2",
+   "prompt": "Mục tiêu cuối cùng của giai cấp công nhân, của cuộc cách mạng xã hội chủ nghĩa là",
+   "options": [
+    "đánh đổ chủ nghĩa tư bản",
+    "giành chính quyền về tay giai cấp bị bóc lột",
+    "giành quyền lãnh đạo cho giai cấp công nhân",
+    "giải phóng con người, giải phóng xã hội"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-03",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Quy luật chung, phổ biến cho sự ra đời của Đảng Cộng sản là sự kết hợp giữa những yếu tố nào?",
+   "options": [
+    "Chủ nghĩa Mác-Lênin với phong trào yêu nước",
+    "Phong trào công nhân và phong trào yêu nước",
+    "Chủ nghĩa Mác-Lênin với phong trào công nhân",
+    "Chủ nghĩa Mác-Lênin với phong trào công nhân và phong trào yêu nước"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-11",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Xét trên phương diện kinh tế - xã hội, giai cấp công nhân là những người:",
+   "options": [
+    "Chỉ đơn giản là những người lao động chân tay",
+    "Trực tiếp hoặc gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao",
+    "Trực tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao",
+    "Gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-12",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Đặc điểm nổi bật của giai cấp công nhân:",
+   "options": [
+    "Là lao động bằng phương thức công nghiệp với đặc trưng công cụ lao động là máy móc, tạo ra năng suất lao động cao, quá trình lao động mang tính chất xã hội hoá",
+    "Là giai cấp cách mạng và có tinh thần cách mạng triệt để nhất",
+    "Là giai cấp có những phẩm chất đặc biệt về tính tổ chức, kỷ luật lao động, tinh thần hợp tác và tâm lý lao động công nghiệp, chủ thể của của quá trình sản xuất vật chất hiện đại",
+    "Là sản phẩm của bản thân nền đại công nghiệp, là chủ thể của của quá trình sản xuất vật chất hiện đại"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-15",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Nhân tố chủ quan quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình?",
+   "options": [
+    "Sự liên minh giữa giai cấp công nhân với các giai cấp và tầng lớp khác",
+    "Sự lãnh đạo của Đảng Cộng sản",
+    "Sự phát triển của bản thân giai cấp công nhân về số lượng và chất lượng",
+    "Sự phát triển của lực lượng sản xuất hiện đại"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-19",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Vấn đề nổi bật nhất đối với việc thực hiện sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay là gì?",
+   "options": [
+    "Đi đầu trong sự nghiệp công nghiệp hoá, hiện đại hoá đất nước",
+    "Tăng cường hội nhập quốc tế trước xu thế toàn cầu hoá",
+    "Chú trọng chăm lo đời sống vật chất và tinh thần",
+    "Không ngừng nâng cao chất lượng và bản lĩnh chính trị của mình"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK211",
+   "src_id": "s1-20",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Sứ mệnh lịch sử của giai cấp công nhân do các yếu tố khách quan nào quy định?",
+   "options": [
+    "Sự phát triển của lực lượng sản xuất hiện đại",
+    "Sự lãnh đạo của Đảng Cộng sản",
+    "Địa vị kinh tế và địa vị chính trị - xã hội",
+    "Điều kiện kinh tế - xã hội"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq2-01",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Cơ sở xác định sứ mệnh lịch sử GCCN KHÔNG bao gồm:",
+   "options": [
+    "Vị trí trong sản xuất",
+    "Vai trò trong sản xuất",
+    "Số lượng lớn",
+    "Đặc điểm tổ chức, kỷ luật"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq2-02",
+   "chapter": 2,
+   "item": "C2.3",
+   "prompt": "Nhân tố QUYẾT ĐỊNH để GCCN hoàn thành sứ mệnh lịch sử:",
+   "options": [
+    "Liên minh công - nông - trí thức",
+    "Hỗ trợ quốc tế",
+    "Đảng Cộng sản lãnh đạo",
+    "Mức độ phát triển LLSX"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq2-03",
+   "chapter": 2,
+   "item": "C2.2",
+   "prompt": "Nội dung sứ mệnh lịch sử GCCN KHÔNG bao gồm:",
+   "options": [
+    "Xóa bỏ tư bản chủ nghĩa",
+    "Xây dựng CNXH - CNC",
+    "Xây dựng kinh tế thị trường tự do",
+    "Giải phóng toàn thể nhân loại"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq2-04",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Sứ mệnh tức thời của GCCN tại Việt Nam (giai đoạn 1930-1945):",
+   "options": [
+    "Xây dựng CNXH",
+    "Cách mạng dân tộc dân chủ nhân dân",
+    "Công nghiệp hóa",
+    "Hội nhập quốc tế"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq2-05",
+   "chapter": 2,
+   "item": "C2.4",
+   "prompt": "Quan hệ giữa Sứ mệnh lịch sử (SMLS) và Sứ mệnh tức thời (SMTT):",
+   "options": [
+    "SMLS là bước đệm cho SMTT",
+    "SMTT là bước đệm, chuẩn bị cho SMLS",
+    "Hai sứ mệnh song song, không liên quan",
+    "SMTT thay thế SMLS"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq2-06",
+   "chapter": 2,
+   "item": "C2.1",
+   "prompt": "Đặc điểm tổ chức của GCCN do đâu tạo nên?",
+   "options": [
+    "Do Đảng tổ chức",
+    "Do tập trung trong sản xuất lớn, xã hội hóa cao",
+    "Do quy luật tự nhiên",
+    "Do tư tưởng Mác - Lênin"
+   ],
+   "answer": 1,
+   "note": ""
+  }
+ ]
+}

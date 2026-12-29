@@ -1,0 +1,460 @@
+{
+ "chapter": 6,
+ "rawCount": 28,
+ "items": [
+  {
+   "code": "C6.1",
+   "short": "Dân tộc & quan điểm Mác – Lênin (Cương lĩnh dân tộc)",
+   "examCount": 2,
+   "bankCount": 5,
+   "targetBank": 8,
+   "authorNew": 3
+  },
+  {
+   "code": "C6.2",
+   "short": "Đặc điểm dân tộc Việt Nam & chính sách dân tộc",
+   "examCount": 2,
+   "bankCount": 6,
+   "targetBank": 8,
+   "authorNew": 2
+  },
+  {
+   "code": "C6.3",
+   "short": "Tôn giáo: bản chất, nguồn gốc, nguyên tắc giải quyết",
+   "examCount": 1,
+   "bankCount": 7,
+   "targetBank": 7,
+   "authorNew": 0
+  },
+  {
+   "code": "C6.4",
+   "short": "Tôn giáo ở Việt Nam, chính sách & quan hệ dân tộc – tôn giáo",
+   "examCount": 2,
+   "bankCount": 10,
+   "targetBank": 8,
+   "authorNew": 0
+  }
+ ],
+ "questions": [
+  {
+   "source": "HK261",
+   "src_id": "c67-04",
+   "chapter": 6,
+   "item": "C6.2",
+   "prompt": "Để nâng cao đoàn kết các dân tộc trong điều kiện Việt Nam là quốc gia đa dân tộc, chính sách ưu tiên hàng đầu cần thực hiện là:",
+   "options": [
+    "Tập trung xây dựng hạ tầng kỹ thuật tại các vùng đô thị phát triển",
+    "Tổ chức các sự kiện giao lưu văn hóa cấp quốc gia thường xuyên",
+    "Phát triển kinh tế - xã hội toàn diện, thu hẹp khoảng cách vùng miền",
+    "Đẩy mạnh truyền bá ngôn ngữ dân tộc đa số đến các tộc người khác"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-05",
+   "chapter": 6,
+   "item": "C6.1",
+   "prompt": "Đặc trưng cơ bản nào sau đây thể hiện rõ nhất bản sắc của mỗi dân tộc trong cộng đồng quốc gia đa dân tộc Việt Nam?",
+   "options": [
+    "Có chung một lãnh thổ ổn định và đặc quyền về chính trị",
+    "Có chung một nền kinh tế sản xuất hiện đại",
+    "Có chung một ngôn ngữ và truyền thống văn hóa đặc thù",
+    "Có chung một hệ thống chính trị do nhà nước kiểm soát"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-06",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Để giải quyết hiệu quả mối quan hệ dân tộc và tôn giáo ở Việt Nam hiện nay, chủ trương nhất quán của Đảng và Nhà nước ta là:",
+   "options": [
+    "Ưu tiên phát triển vùng dân tộc thiểu số thông qua các dự án hợp tác quốc tế",
+    "Thực hiện quyền tự do tín ngưỡng, không tín ngưỡng và bảo đảm quyền bình đẳng giữa các dân tộc",
+    "Tăng cường kiểm soát các hoạt động tôn giáo và hạn chế truyền đạo trái phép",
+    "Xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa, đồng thời kiểm soát mọi hoạt động tôn giáo"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-07",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Một số nhóm tôn giáo mới phát triển mạnh trong cộng đồng dân tộc thiểu số gây ảnh hưởng xấu tới đoàn kết toàn dân. Biện pháp phù hợp nhất về mặt chính sách là:",
+   "options": [
+    "Áp dụng các biện pháp cưỡng chế hành chính đối với toàn bộ các nhóm tôn giáo mới lợi dụng chính sách tôn giáo để chống phá",
+    "Kết hợp vận động quần chúng, tăng cường giáo dục pháp luật và phát triển kinh tế - xã hội vùng dân tộc",
+    "Loại bỏ các yếu tố tôn giáo trong các vùng dân tộc thiểu số",
+    "Cắt giảm toàn bộ hỗ trợ kinh tế - xã hội cho địa bàn có tôn giáo mới"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-08",
+   "chapter": 6,
+   "item": "C6.3",
+   "prompt": "Quan điểm của chủ nghĩa Mác - Lênin về việc phát huy giá trị tôn giáo trong công cuộc xây dựng xã hội mới là:",
+   "options": [
+    "Khuyến khích tôn giáo phát triển không giới hạn",
+    "Loại bỏ hoàn toàn tôn giáo khỏi đời sống xã hội",
+    "Đặt tôn giáo dưới sự kiểm soát tuyệt đối của nhà nước",
+    "Tôn trọng quyền tự do tín ngưỡng, tôn giáo"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-09",
+   "chapter": 6,
+   "item": "C6.2",
+   "prompt": "Khi có mâu thuẫn lợi ích kinh tế giữa các dân tộc thiểu số tại một địa phương đa dân tộc, chính sách tổng thể cần được áp dụng là:",
+   "options": [
+    "Đẩy mạnh di cư nội bộ giữa các dân tộc để tái phân bố nguồn lực",
+    "Khuyến khích các dân tộc tự giải quyết thông qua truyền thống phong tục riêng",
+    "Phát triển các chương trình đầu tư chung, đảm bảo công bằng và tạo điều kiện phát triển cho từng dân tộc",
+    "Ưu tiên phát triển cho dân tộc có dân số đông nhất trong khu vực, đầu tư tài chính, nguồn lực chăm lo cho đồng bào tất cả các dân tộc"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-13",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Để phòng ngừa hiện tượng các thế lực lợi dụng vấn đề tôn giáo, dân tộc chống phá nhà nước, biện pháp quản lý hiệu quả nhất là:",
+   "options": [
+    "Tăng cường phối hợp giữa chính quyền, lực lượng an ninh và tổ chức tôn giáo, kết hợp vận động quần chúng",
+    "Thực hiện kiểm duyệt toàn bộ tài liệu tôn giáo trên cả nước",
+    "Đưa tất cả các hoạt động tín ngưỡng, tôn giáo về phạm vi địa phương, phát huy sự chủ động của địa phương",
+    "Áp đặt các hạn chế nghiêm ngặt đối với mọi hoạt động tôn giáo"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-14",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Ở Việt Nam, giải quyết hài hòa quan hệ dân tộc và tôn giáo trong quá trình xây dựng chủ nghĩa xã hội cần:",
+   "options": [
+    "Coi tín ngưỡng, tôn giáo là yếu tố cần kiểm soát tuyệt đối trong mọi lĩnh vực",
+    "Xóa bỏ các đặc trưng riêng về văn hóa của từng dân tộc, từng tôn giáo, từng vùng miền",
+    "Đặt lợi ích của một dân tộc, một tôn giáo lên trên toàn thể lợi ích của quốc gia-dân tộc",
+    "Thực hiện nhất quán chính sách đại đoàn kết dân tộc, bảo đảm tự do tín ngưỡng"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-15",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Khi xuất hiện hiện tượng một nhóm tôn giáo mới có hoạt động mê tín, trái pháp luật tại vùng đồng bào dân tộc thiểu số, giải pháp tối ưu cần áp dụng là:",
+   "options": [
+    "Hạn chế quyền tự do tín ngưỡng của cộng đồng dân tộc thiểu số đó",
+    "Đình chỉ toàn bộ các hoạt động tôn giáo trong khu vực có nhóm mới xuất hiện",
+    "Tiến hành xử lý hành chính và tuyên truyền pháp luật về tín ngưỡng, tôn giáo",
+    "Phân biệt đối xử với nhóm tôn giáo mới để bảo vệ truyền thống dân tộc"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "c67-19",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Trong bối cảnh hội nhập quốc tế sâu rộng, vấn đề dân tộc và tôn giáo ở Việt Nam có nguy cơ bị các thế lực thù địch lợi dụng nhằm:",
+   "options": [
+    "Kích động ly khai, chia rẽ khối đại đoàn kết dân tộc",
+    "Củng cố sự đồng thuận xã hội trên nền tảng tôn giáo",
+    "Thúc đẩy các giá trị văn hóa truyền thống dân tộc phát triển",
+    "Khơi dậy truyền thống yêu nước của các dân tộc thiểu số"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-01",
+   "chapter": 6,
+   "item": "C6.2",
+   "prompt": "Theo nghĩa hẹp, Việt Nam có bao nhiêu dân tộc?",
+   "options": [
+    "54",
+    "56",
+    "55",
+    "52"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-02",
+   "chapter": 6,
+   "item": "C6.1",
+   "prompt": "Theo V.I.Lênin, các xu hướng khách quan của sự phát triển quan hệ dân tộc là",
+   "options": [
+    "xu hướng tách ra và liên minh của các dân tộc",
+    "xu hướng liên minh và bình đẳng của các dân tộc",
+    "xu hướng bình đẳng và tự quyết của các dân tộc",
+    "xu hướng tách ra và tự do của các của dân tộc"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-04",
+   "chapter": 6,
+   "item": "C6.1",
+   "prompt": "Điền vào chỗ trống từ còn thiếu để hoàn chỉnh khái quát Cương lĩnh dân tộc của Lênin: “Các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền ……, liên hiệp công nhân tất cả các dân tộc lại.”",
+   "options": [
+    "độc lập",
+    "hạnh phúc",
+    "tự quyết",
+    "tự do"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-05",
+   "chapter": 6,
+   "item": "C6.1",
+   "prompt": "Trong các hình thức cộng đồng người sau đây, hình thức nào là sơ khai nhất?",
+   "options": [
+    "Bộ tộc",
+    "Bộ lạc",
+    "Dân tộc",
+    "Thị tộc"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-06",
+   "chapter": 6,
+   "item": "C6.3",
+   "prompt": "Hình thức thờ cúng tổ tiên, thờ anh hùng dân tộc được gọi là",
+   "options": [
+    "mê tín",
+    "mê tín dị đoan",
+    "tôn giáo",
+    "tín ngưỡng"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-07",
+   "chapter": 6,
+   "item": "C6.3",
+   "prompt": "Về phương diện thế giới quan, các tôn giáo mang thế giới quan",
+   "options": [
+    "duy vật",
+    "duy tâm",
+    "duy lý",
+    "duy nghiệm"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-10",
+   "chapter": 6,
+   "item": "C6.3",
+   "prompt": "“Tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo vào trong đầu óc của con người - của những lực lượng ở bên ngoài chi phối cuộc sống hàng ngày của họ, chỉ là sự phản ánh trong đó những lực lượng ở trần thế đã mang hình thức những lực lượng siêu trần thế.” Câu nói trên là của nhà tư tưởng nào?",
+   "options": [
+    "C.Mác",
+    "V.I.Lênin",
+    "Hồ Chí Minh",
+    "Ph.Ăngghen"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-11",
+   "chapter": 6,
+   "item": "C6.3",
+   "prompt": "Mê tín là",
+   "options": [
+    "niềm tin mê muội, viễn vông, không dựa trên một cơ sở khoa học nào",
+    "một hình thái ý thức xã hội phản ánh một cách hoang đường và hư ảo hiện thực khách quan vào đầu óc của con người",
+    "niềm tin của con người vào các lực lượng xã hội, thần thánh đến mức độ mê muội, cuồng tín, dẫn đến những hành vi cực đoan, sai lệch quá mức",
+    "hệ thống những niềm tin, sự ngưỡng mộ của con người trước các sự vật hiện tượng, lực lượng có tính thần thánh, linh thiêng để cầu mong sự che chở giúp đỡ"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-13",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Theo quan điểm chính sách tôn giáo của Đảng và Nhà nước Việt Nam hiện nay thì công tác tôn giáo là trách nhiệm của",
+   "options": [
+    "hàng ngũ chức sắc",
+    "hệ thống chính trị",
+    "Đảng Cộng sản",
+    "giáo dân"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK221",
+   "src_id": "t3-14",
+   "chapter": 6,
+   "item": "C6.3",
+   "prompt": "Chủ nghĩa Mác - Lênin chỉ rõ bản chất của tôn giáo là",
+   "options": [
+    "một hiện tượng xã hội - văn hóa do con người sáng tạo ra",
+    "hệ thống những niềm tin, sự ngưỡng mộ trước các sự vật hiện tượng, lực lượng thần thánh linh thiêng để cầu mong sự che chở, giúp đỡ",
+    "niềm tin của con người vào các lực lượng siêu nhiên, thần thánh đến mức mê muội, cuồng tín",
+    "sự suy đoán, hành động một cách tùy tiện, sai lệch những điều bình thường, chuẩn mực trong cuộc sống"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-01",
+   "chapter": 6,
+   "item": "C6.2",
+   "prompt": "Nguyên tắc KHÔNG phải của đường lối dân tộc Đảng ta:",
+   "options": [
+    "Bình đẳng",
+    "Đoàn kết",
+    "Tự quyết (đến mức tách lập)",
+    "Tôn trọng"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-02",
+   "chapter": 6,
+   "item": "C6.1",
+   "prompt": "Quyền tự quyết dân tộc theo quan điểm Mác - Lênin:",
+   "options": [
+    "Chỉ quyền tự trị",
+    "Quyền tách lập thành nhà nước độc lập",
+    "Quyền tham gia chính phủ",
+    "Quyền giáo dục tiếng dân tộc"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-03",
+   "chapter": 6,
+   "item": "C6.2",
+   "prompt": "Số dân tộc tại Việt Nam:",
+   "options": [
+    "53",
+    "54",
+    "55",
+    "56"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-04",
+   "chapter": 6,
+   "item": "C6.2",
+   "prompt": "Dân tộc đông dân nhất tại VN:",
+   "options": [
+    "Tày",
+    "Thái",
+    "Mường",
+    "Kinh (Việt)"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-05",
+   "chapter": 6,
+   "item": "C6.3",
+   "prompt": "Nguyên tắc \"Tách biệt tôn giáo - Nhà nước\" có nghĩa:",
+   "options": [
+    "Nhà nước cấm tôn giáo",
+    "Tôn giáo cai quản Nhà nước",
+    "Nhà nước không can thiệp nội bộ tôn giáo; Tôn giáo không can thiệp chính trị, giáo dục, tư pháp",
+    "Nhà nước tài trợ cho một tôn giáo"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-06",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Tôn giáo có số tín đồ lớn nhất tại VN hiện nay:",
+   "options": [
+    "Công giáo",
+    "Tin lành",
+    "Phật giáo",
+    "Cao đài"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-07",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "Luật Tôn giáo 2016 có hiệu lực từ khi:",
+   "options": [
+    "01/01/2017",
+    "01/01/2018",
+    "01/07/2017",
+    "01/07/2018"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "Chuong",
+   "src_id": "cq6-08",
+   "chapter": 6,
+   "item": "C6.4",
+   "prompt": "\"Tự do tín ngưỡng\" KHÔNG bao gồm quyền:",
+   "options": [
+    "Theo tôn giáo",
+    "Không theo tôn giáo",
+    "Thành lập đảng phái chính trị trên cơ sở tôn giáo",
+    "Tham gia hoạt động tôn giáo hợp pháp"
+   ],
+   "answer": 2,
+   "note": ""
+  }
+ ]
+}

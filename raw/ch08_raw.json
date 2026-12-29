@@ -1,0 +1,157 @@
+{
+ "chapter": 8,
+ "rawCount": 10,
+ "items": [],
+ "questions": [
+  {
+   "source": "HK261",
+   "src_id": "gt-01",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Cách tính điểm môn Chủ nghĩa xã hội khoa học bao gồm các thành phần nào?",
+   "options": [
+    "Bài tập (Khác), Bài tập lớn, Thi kết thúc học phần",
+    "Thi giữa kì, thi cuối kì",
+    "Bài tập, thi kết thúc môn",
+    "Thi kết thúc môn, bài tập lớn"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-02",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Môn học Chủ nghĩa xã hội khoa học là một trong ba bộ phận hợp thành của chủ nghĩa nào?",
+   "options": [
+    "Chủ nghĩa duy vật",
+    "Chủ nghĩa duy vật biện chứng",
+    "Chủ nghĩa duy tâm",
+    "Chủ nghĩa Mác – Lênin"
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-03",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Thời gian làm bài thi kết thúc môn Chủ nghĩa xã hội khoa học là bao nhiêu phút?",
+   "options": [
+    "70 phút",
+    "50 phút",
+    "80 phút",
+    "60 phút"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-04",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Hình thức làm bài tập lớn môn Chủ nghĩa xã hội khoa học như thế nào?",
+   "options": [
+    "Làm tiểu luận dưới sự hướng dẫn của giảng viên",
+    "Thảo luận nhóm",
+    "Làm bài tập trắc nghiệm trên lớp",
+    "Thuyết trình"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-05",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Cách tính điểm Bài tập (Khác) môn Chủ nghĩa xã hội khoa học bao gồm các thành phần nào?",
+   "options": [
+    "Thi giữa kì, thảo luận, bài tập trên lớp, bài tập trên BK-LMS",
+    "Bài tập lớn, bài tập trên lớp, bài tập trên BK-LMS",
+    "Xem tất cả các Video clip tóm tắt bài giảng và hoàn thành bài kiểm tra trắc nghiệm trên BK-LMS",
+    "Chuyên cần (chiếm 10%): điểm danh, phát biểu,... và Đánh giá tự luận (chiếm 10%): bao gồm 01 bài kiểm tra trên lớp/về nhà."
+   ],
+   "answer": 3,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-06",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Phần trăm số điểm Bài tập (Khác), Bài tập lớn, Thi kết thúc môn theo thứ tự nào dưới đây là đúng?",
+   "options": [
+    "10%, 20%, 70%",
+    "20%, 30%, 50%",
+    "10%, 10%, 80%",
+    "20%, 60%, 20%"
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-07",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Điều kiện để được dự thi kết thúc môn Chủ nghĩa xã hội khoa học là gì?",
+   "options": [
+    "Hoàn thành bài kiểm tra trắc nghiệm trên BK-LMS; xem tất cả các video hướng dẫn học tập; không vắng quá 20% số tiết của môn học.",
+    "Hoàn thành bài tập lớn (điểm > 0); xem tất cả các video hướng dẫn học tập và làm trắc nghiệm trên LMS; tham dự ít nhất 80% số buổi học trực tiếp trên lớp.",
+    "Điểm BT (Khác), BTL phải lớn hơn 0 (không); hoàn thành các bài kiểm tra trắc nghiệm trên BK-LMS (mỗi bài đạt từ 5 điểm trở); không vắng quá 20%/tổng số buổi học trực tiếp trên lớp.",
+    "Điểm BTL phải lớn hơn 0 (không); xem tất cả các video hướng dẫn học tập; hoàn thành các bài kiểm tra trắc nghiệm trên BK-LMS (đạt từ 50% số điểm trở lên/bài)."
+   ],
+   "answer": 1,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-08",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Thời gian nộp bài tập lớn môn Chủ nghĩa xã hội khoa học là khi nào?",
+   "options": [
+    "Ngày đi thi kết thúc môn học",
+    "Ngày kết thúc môn học",
+    "Trước khi kết thúc môn học từ một đến hai tuần (hoặc Trước khi kết thúc môn học hai tuần)",
+    "Sau khi kết thúc môn học hai tuần"
+   ],
+   "answer": 2,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-09",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Thi kết thúc môn Chủ nghĩa xã hội khoa học theo hình thức nào?",
+   "options": [
+    "Trắc nghiệm (không được sử dụng tài liệu)",
+    "Tự luận (loại hình đề thi mở, được sử dụng tài liệu)",
+    "Tự luận (loại hình đề thi mở, không sử dụng tài liệu)",
+    "20% trắc nghiệm, 80% tự luận (được sử dụng tài liệu)"
+   ],
+   "answer": 0,
+   "note": ""
+  },
+  {
+   "source": "HK261",
+   "src_id": "gt-10",
+   "chapter": 0,
+   "item": "GT",
+   "prompt": "Bài tập lớn môn Chủ nghĩa xã hội khoa học được thực hiện bao nhiêu sinh viên/nhóm?",
+   "options": [
+    "Đối với lớp từ 120 SV trở lên: chia 5-8 SV/nhóm; dưới 120 SV: chia 3-6 SV/nhóm",
+    "Đối với lớp từ 120 SV trở lên: chia 7-10 SV/nhóm; dưới 120 SV: chia 3-6 SV/nhóm",
+    "Đối với lớp có sĩ số từ 120 SV trở lên: chia từ 6-8 SV/nhóm; Đối với lớp có sĩ số dưới 120 SV: chia từ 3-5 SV/nhóm (tối đa 5 SV)",
+    "Đối với lớp từ 120 SV trở lên: chia từ 6-10 SV/nhóm; dưới 120 SV: chia từ 3-5 SV/nhóm"
+   ],
+   "answer": 2,
+   "note": "⚠️ *Câu chưa xác minh được – đề cương và đề cũ HK221 chỉ ghi \"tối đa 5 SV/nhóm\", không có nguồn nào xác nhận quy mô 6–8 SV cho lớp ≥120 SV. Cần kiểm chứng lại trên LMS/buổi đầu học.*"
+  }
+ ]
+}
