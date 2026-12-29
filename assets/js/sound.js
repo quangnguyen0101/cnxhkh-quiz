@@ -152,6 +152,20 @@
       tone({ freq: 1046.5, dur: 0.22, gain: 0.052, type: 'sine' });
       tone({ freq: 1568, start: 0.055, dur: 0.3, gain: 0.042, type: 'sine' });
     },
+    // Nhận vật phẩm / power-up: chuỗi 4 nốt marimba đi lên rực rỡ
+    powerup() {
+      pluck(659.25, 0, 0.07, 0.28);
+      pluck(830.61, 0.075, 0.07, 0.3);
+      pluck(987.77, 0.15, 0.075, 0.34);
+      pluck(1318.51, 0.225, 0.11, 0.5);
+      tone({ freq: 1975.53, start: 0.3, dur: 0.4, gain: 0.018, type: 'sine' });
+    },
+    // Kích hoạt vật phẩm: tiếng "vút" ngắn đi lên
+    poweruse() {
+      tone({ freq: 440, endFreq: 880, dur: 0.14, gain: 0.05, type: 'triangle' });
+      tone({ freq: 880, endFreq: 1320, start: 0.09, dur: 0.12, gain: 0.035, type: 'sine' });
+      pluck(1174.66, 0.16, 0.08, 0.32);
+    },
     // Trả lời đúng: ba nốt đi lên C5 – E5 – G5 (marimba)
     correct() {
       pluck(523.25, 0, 0.085, 0.3);

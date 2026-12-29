@@ -38,6 +38,62 @@
     BienSoan: 'Biên soạn',
   };
   const ORIGINS = ['all', 'HK261', 'HK221', 'HK211', 'Chuong', 'BienSoan'];
+
+  // ---- Trò chơi hoá: điểm, chuỗi, vật phẩm hỗ trợ (power-ups) ----
+  const POWERUPS = {
+    double: {
+      key: 'double', name: '2x', label: 'Nhân đôi điểm',
+      desc: 'Nhân đôi điểm của câu trả lời đúng tiếp theo (kể cả điểm tốc độ).',
+      icon: '⚡', kind: 'buff',
+    },
+    fifty: {
+      key: 'fifty', name: '50-50', label: 'Loại bỏ nửa đáp án sai',
+      desc: 'Loại bỏ một nửa số phương án sai của câu hiện tại.',
+      icon: '✂️', kind: 'now',
+    },
+    powerplay: {
+      key: 'powerplay', name: 'Power Play', label: 'Tăng sức mạnh',
+      desc: 'Cộng ngay 150 điểm thưởng vào tổng điểm.',
+      icon: '🎁', kind: 'instant',
+    },
+    saver: {
+      key: 'saver', name: 'Streak Saver', label: 'Bảo vệ chuỗi',
+      desc: 'Tự động kích hoạt: giữ nguyên chuỗi đúng khi bạn trả lời sai 1 câu.',
+      icon: '🛡️', kind: 'passive',
+    },
+    freeze: {
+      key: 'freeze', name: 'Time Freeze', label: 'Đóng băng thời gian',
+      desc: 'Cộng thêm 30 giây vào đồng hồ đếm ngược (chỉ dùng khi làm bài có giới hạn giờ).',
+      icon: '❄️', kind: 'instant', examOnly: true,
+    },
+    eraser: {
+      key: 'eraser', name: 'Eraser', label: 'Tẩy đáp án sai',
+      desc: 'Tự động loại bỏ 1 phương án sai của câu hiện tại.',
+      icon: '🧽', kind: 'now',
+    },
+    supersonic: {
+      key: 'supersonic', name: 'Supersonic', label: 'Siêu thanh',
+      desc: 'Trả lời đúng trong 10 giây đầu: +50 điểm; dưới 5 giây: +100 điểm.',
+      icon: '🚀', kind: 'buff',
+    },
+  };
+  const POWERUP_ORDER = ['double', 'fifty', 'powerplay', 'saver', 'freeze', 'eraser', 'supersonic'];
+  const STREAK_STEP = 3;
+  const MAX_INVENTORY = 5;
+  const BASE_POINTS = 100;
+  const STREAK_FALLBACK_POINTS = 50;
+  const POWERPLAY_BONUS = 150;
+  const FREEZE_BONUS_SEC = 30;
+  const REDEMPTION_POINTS = 50;
+  const RANK_TABLE = [
+    { min: 95, code: 'S+', label: 'Huyền thoại', tone: 'rank-legend' },
+    { min: 90, code: 'S', label: 'Xuất sắc', tone: 'rank-s' },
+    { min: 80, code: 'A', label: 'Rất tốt', tone: 'rank-a' },
+    { min: 70, code: 'B', label: 'Tốt', tone: 'rank-b' },
+    { min: 60, code: 'C', label: 'Khá', tone: 'rank-c' },
+    { min: 50, code: 'D', label: 'Đạt', tone: 'rank-d' },
+    { min: 0, code: 'F', label: 'Cần ôn thêm', tone: 'rank-f' },
+  ];
   const ICONS = {
     check: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>',
     x: '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
@@ -65,8 +121,7 @@
     totalQuestions: 0,
   };
 
-  let session = loadJson(sessionStorage, SESSION_KEY);
-  if (!session || !Array.isArray(session.qids)) session = null;
+  let session = normalizeSession(loadJson(sessionStorage, SESSION_KEY));
   let lastResult = loadJson(sessionStorage, RESULT_KEY);
   if (!lastResult || !Array.isArray(lastResult.items)) lastResult = null;
 
@@ -81,6 +136,9 @@
   let resultFilter = 'all';
   let paletteOpen = false;
   let modalResolve = null;
+  let redemptionOpen = false;
+  let redemptionPick = new Set();
+  let redemptionForId = null;
 
   // ---------------------------------------------------------------------------
   // Lưu trữ cục bộ
@@ -290,6 +348,87 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Trò chơi hoá: chuẩn hoá phiên, xếp hạng, vật phẩm
+  // ---------------------------------------------------------------------------
+  function emptyInventory() {
+    const inv = {};
+    for (const key of POWERUP_ORDER) inv[key] = 0;
+    return inv;
+  }
+
+  function normalizeEntry(e) {
+    if (!e || typeof e !== 'object') e = {};
+    if (!Array.isArray(e.selected)) e.selected = [];
+    if (!Array.isArray(e.eliminated)) e.eliminated = [];
+    if (!e.buffs || typeof e.buffs !== 'object') e.buffs = {};
+    e.checked = !!e.checked;
+    if (e.correct === undefined) e.correct = null;
+    if (e.finalized === undefined) e.finalized = false;
+    if (e.locked === undefined) e.locked = false;
+    if (!Number.isFinite(e.viewAt)) e.viewAt = null;
+    if (!Number.isFinite(e.answeredAt)) e.answeredAt = null;
+    if (!Number.isFinite(e.pointsAwarded)) e.pointsAwarded = 0;
+    return e;
+  }
+
+  function normalizeSession(s) {
+    if (!s || !Array.isArray(s.qids) || !s.qids.length) return null;
+    s.entries = s.entries && typeof s.entries === 'object' ? s.entries : {};
+    for (const id of Object.keys(s.entries)) normalizeEntry(s.entries[id]);
+    s.config = s.config && typeof s.config === 'object' ? s.config : {};
+    s.points = Number.isFinite(s.points) ? s.points : 0;
+    s.streak = Number.isFinite(s.streak) ? s.streak : 0;
+    s.maxStreak = Number.isFinite(s.maxStreak) ? s.maxStreak : 0;
+    s.inventory = s.inventory && typeof s.inventory === 'object' ? s.inventory : {};
+    for (const key of POWERUP_ORDER) {
+      s.inventory[key] = Number.isFinite(Number(s.inventory[key])) ? Number(s.inventory[key]) : 0;
+    }
+    s.usedPowerups = s.usedPowerups && typeof s.usedPowerups === 'object' ? s.usedPowerups : {};
+    s.earnedPowerups = s.earnedPowerups && typeof s.earnedPowerups === 'object' ? s.earnedPowerups : {};
+    if (!s.viewQid) { s.viewQid = s.qids[s.index] || s.qids[0]; s.viewAt = Date.now(); }
+    if (!Number.isFinite(s.viewAt)) s.viewAt = Date.now();
+    return s;
+  }
+
+  function canDropPowerup(s, key) {
+    const def = POWERUPS[key];
+    if (!def) return false;
+    if (def.examOnly) return s.mode === 'exam' && s.deadlineAt != null;
+    return true;
+  }
+
+  function inventoryTotal(s = session) {
+    if (!s) return 0;
+    return POWERUP_ORDER.reduce((sum, key) => sum + (s.inventory?.[key] || 0), 0);
+  }
+
+  function rankFor(scorePct) {
+    const p = Math.max(0, Math.min(100, Number(scorePct) || 0));
+    return RANK_TABLE.find((r) => p >= r.min) || RANK_TABLE[RANK_TABLE.length - 1];
+  }
+
+  function powerupSummary(obj) {
+    const parts = [];
+    for (const key of POWERUP_ORDER) {
+      const n = Number(obj?.[key] || 0);
+      if (n > 0) parts.push(`${POWERUPS[key].icon} ${POWERUPS[key].name} ×${n}`);
+    }
+    return parts.join(' · ');
+  }
+
+  function showRewardPop({ icon = '🎁', title = '', sub = '', tone = 'reward' } = {}) {
+    if (typeof document === 'undefined') return;
+    document.querySelectorAll('.reward-pop').forEach((el) => el.remove());
+    const el = document.createElement('div');
+    el.className = `reward-pop tone-${tone}`;
+    el.setAttribute('role', 'status');
+    el.innerHTML = `<span class="reward-pop-icon" aria-hidden="true">${esc(icon)}</span><span class="reward-pop-body"><strong>${esc(title)}</strong>${sub ? `<small>${esc(sub)}</small>` : ''}</span>`;
+    document.body.appendChild(el);
+    setTimeout(() => el.classList.add('is-out'), 1900);
+    setTimeout(() => el.remove(), 2300);
+  }
+
+  // ---------------------------------------------------------------------------
   // Theme
   // ---------------------------------------------------------------------------
   const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -305,7 +444,7 @@
     const theme = resolveTheme();
     document.documentElement.dataset.theme = theme;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b1522' : '#f3eee3');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b0d1c' : '#f5f6fc');
   }
 
   function toggleTheme() {
@@ -1441,7 +1580,7 @@
     const timeLimitSec = cfg.timeLimitSec ?? null;
     const final = !!cfg.final;
     const threshold = cfg.threshold ?? PASS_DEFAULT;
-    return {
+    const s = {
       id: `s${now}${Math.random().toString(36).slice(2, 6)}`,
       mode,
       createdAt: now,
@@ -1451,6 +1590,14 @@
       index: 0,
       entries: {},
       lastTickSec: null,
+      points: 0,
+      streak: 0,
+      maxStreak: 0,
+      inventory: emptyInventory(),
+      usedPowerups: {},
+      earnedPowerups: {},
+      viewQid: qids[0] || null,
+      viewAt: now,
       config: {
         chapters: cfg.chapters || [],
         source: cfg.source || 'all',
@@ -1460,15 +1607,27 @@
         final,
         presetId: cfg.presetId || null,
         presetTitle: cfg.presetTitle || null,
+        redemption: !!cfg.redemption,
+        redeemOf: cfg.redeemOf || null,
         finalTotal: final ? qids.length : null,
         finalThreshold: final ? threshold : null,
         finalChapters: final ? (cfg.chapters || []).slice() : null,
       },
     };
+    // Tặng 1 vật phẩm khởi đầu ngẫu nhiên cho buổi luyện/thi (không áp dụng cho lượt cứu trợ)
+    if (!cfg.redemption) {
+      const pool = POWERUP_ORDER.filter((key) => canDropPowerup(s, key));
+      if (pool.length) {
+        const starter = pool[Math.floor(Math.random() * pool.length)];
+        s.inventory[starter] = 1;
+        s.earnedPowerups[starter] = 1;
+      }
+    }
+    return s;
   }
 
   function activateSession(newSession) {
-    session = newSession;
+    session = normalizeSession(newSession);
     saveSession();
     if (parseRoute() === 'quiz') handleRoute();
     else location.hash = '#/quiz';
@@ -1489,8 +1648,10 @@
 
   function getEntry(qid) {
     if (!session) return null;
-    if (!session.entries[qid]) session.entries[qid] = { selected: [], checked: false, correct: null };
-    return session.entries[qid];
+    if (!session.entries[qid]) {
+      session.entries[qid] = normalizeEntry({ selected: [], checked: false, correct: null });
+    }
+    return normalizeEntry(session.entries[qid]);
   }
 
   function currentQuestion() {
@@ -1518,6 +1679,167 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Cơ chế trò chơi: chấm điểm, chuỗi, vật phẩm, cứu trợ
+  // ---------------------------------------------------------------------------
+  function markPowerupUsed(key) {
+    if (!session) return;
+    session.usedPowerups[key] = (session.usedPowerups[key] || 0) + 1;
+  }
+
+  function grantRandomPowerup(s = session) {
+    const pool = POWERUP_ORDER.filter((key) => canDropPowerup(s, key));
+    if (!pool.length) return null;
+    if (inventoryTotal(s) >= MAX_INVENTORY) {
+      s.points += STREAK_FALLBACK_POINTS;
+      showRewardPop({ icon: '💰', title: `Kho đã đầy → +${STREAK_FALLBACK_POINTS} điểm`, sub: `Chuỗi 🔥 ${s.streak} · vật phẩm thưởng quy đổi thành điểm`, tone: 'bonus' });
+      playSound('powerup');
+      return null;
+    }
+    const key = pool[Math.floor(Math.random() * pool.length)];
+    s.inventory[key] += 1;
+    s.earnedPowerups[key] = (s.earnedPowerups[key] || 0) + 1;
+    const def = POWERUPS[key];
+    showRewardPop({ icon: def.icon, title: `Nhận vật phẩm: ${def.name}`, sub: def.label, tone: 'reward' });
+    playSound('powerup');
+    return key;
+  }
+
+  function finalizeEntry(q, entry) {
+    if (!session) return;
+    entry = normalizeEntry(entry);
+    if (entry.finalized) return;
+    const selected = Array.from(new Set(entry.selected || [])).sort((a, b) => a - b);
+    if (!selected.length) return;
+    const correct = isCorrectSelection(q, selected);
+    entry.selected = selected;
+    entry.finalized = true;
+    entry.locked = true;
+    entry.correct = correct;
+
+    if (correct) {
+      const base = session.config.redemption ? REDEMPTION_POINTS : BASE_POINTS;
+      let pts = base;
+      const elapsedMs = Math.max(0, (entry.answeredAt || Date.now()) - (entry.viewAt || session.viewAt || Date.now()));
+      const seconds = elapsedMs / 1000;
+      if (entry.buffs && entry.buffs.supersonic) {
+        if (seconds <= 5) pts += base;
+        else if (seconds <= 10) pts += Math.round(base * 0.5);
+      }
+      if (entry.buffs && entry.buffs.double) pts *= 2;
+      entry.pointsAwarded = pts;
+      session.points += pts;
+      session.streak = (session.streak || 0) + 1;
+      session.maxStreak = Math.max(session.maxStreak || 0, session.streak);
+      if (session.streak % STREAK_STEP === 0) grantRandomPowerup(session);
+      playSound('correct');
+    } else {
+      entry.pointsAwarded = 0;
+      if ((session.streak || 0) > 0 && (session.inventory.saver || 0) > 0) {
+        session.inventory.saver -= 1;
+        session.usedPowerups.saver = (session.usedPowerups.saver || 0) + 1;
+        entry.saverUsed = true;
+        showRewardPop({ icon: '🛡️', title: 'Streak Saver đã bảo vệ chuỗi!', sub: `Giữ chuỗi 🔥 ${session.streak}`, tone: 'shield' });
+        playSound('powerup');
+      } else {
+        session.streak = 0;
+      }
+      playSound('wrong');
+    }
+    recordAnswer(q.id, correct);
+    saveSession();
+  }
+
+  function lockCurrentEntryForExam() {
+    if (!session || session.mode !== 'exam') return;
+    const q = currentQuestion();
+    if (!q) return;
+    const entry = getEntry(q.id);
+    if (entry.selected.length && !entry.finalized) finalizeEntry(q, entry);
+  }
+
+  function usePowerUp(key) {
+    if (!session) return;
+    const def = POWERUPS[key];
+    if (!def) return;
+    if ((session.inventory[key] || 0) <= 0) return;
+    const q = currentQuestion();
+    const entry = q ? getEntry(q.id) : null;
+    const finished = !entry || (session.mode === 'practice' ? entry.checked : entry.finalized);
+
+    if (key === 'saver') {
+      showToast('🛡️ Streak Saver tự động kích hoạt khi bạn trả lời sai để giữ chuỗi.');
+      return;
+    }
+    if (key === 'freeze') {
+      if (session.mode !== 'exam' || session.deadlineAt == null) {
+        showToast('❄️ Time Freeze chỉ dùng được khi bài làm có đồng hồ đếm ngược.');
+        return;
+      }
+      session.inventory.freeze -= 1;
+      session.usedPowerups.freeze = (session.usedPowerups.freeze || 0) + 1;
+      session.deadlineAt += FREEZE_BONUS_SEC * 1000;
+      session.freezeAt = Date.now();
+      playSound('poweruse');
+      showToast(`❄️ Time Freeze: đồng hồ được cộng thêm ${FREEZE_BONUS_SEC} giây!`);
+      saveSession();
+      renderQuiz();
+      return;
+    }
+    if (key === 'powerplay') {
+      session.inventory.powerplay -= 1;
+      session.usedPowerups.powerplay = (session.usedPowerups.powerplay || 0) + 1;
+      session.points += POWERPLAY_BONUS;
+      playSound('powerup');
+      showToast(`🎁 Power Play: +${POWERPLAY_BONUS} điểm thưởng!`);
+      saveSession();
+      renderQuiz();
+      return;
+    }
+    if (finished) {
+      showToast('Câu này đã được chốt — không thể dùng vật phẩm nữa.');
+      return;
+    }
+    if (key === 'double' || key === 'supersonic') {
+      if (entry.buffs[key]) {
+        showToast('Hiệu ứng này đã bật cho câu hiện tại rồi.');
+        return;
+      }
+      session.inventory[key] -= 1;
+      markPowerupUsed(key);
+      entry.buffs[key] = true;
+      playSound('poweruse');
+      showToast(key === 'double'
+        ? '⚡ 2x: câu này sẽ được nhân đôi điểm nếu trả lời đúng!'
+        : '🚀 Supersonic: trả lời đúng trong 10 giây để cộng thêm điểm tốc độ!');
+      saveSession();
+      renderQuiz();
+      return;
+    }
+    if (key === 'fifty' || key === 'eraser') {
+      const correctSet = new Set(correctIndices(q));
+      const wrongs = q.options.map((_, i) => i).filter((i) => !correctSet.has(i) && !entry.eliminated.includes(i));
+      const need = key === 'fifty' ? 2 : 1;
+      if (wrongs.length < need) {
+        showToast(key === 'fifty' ? '✂️ 50-50 cần ít nhất 2 đáp án sai chưa bị loại.' : '🧽 Eraser: không còn đáp án sai nào để tẩy.');
+        return;
+      }
+      const removeN = key === 'fifty' ? Math.ceil(wrongs.length / 2) : 1;
+      const picks = shuffle(wrongs).slice(0, removeN);
+      session.inventory[key] -= 1;
+      markPowerupUsed(key);
+      entry.eliminated = Array.from(new Set([...(entry.eliminated || []), ...picks]));
+      if (entry.selected.some((i) => picks.includes(i))) {
+        entry.selected = entry.selected.filter((i) => !picks.includes(i));
+        if (!entry.selected.length) entry.answeredAt = null;
+      }
+      playSound('poweruse');
+      showToast(key === 'fifty' ? `✂️ 50-50: đã loại ${removeN} đáp án sai!` : '🧽 Eraser: đã tẩy 1 đáp án sai!');
+      saveSession();
+      renderQuiz();
+    }
+  }
+
+  // ---------------------------------------------------------------------------
   // Hiển thị câu hỏi
   // ---------------------------------------------------------------------------
   function stopTimer() {
@@ -1538,6 +1860,8 @@
         const remaining = Math.max(0, Math.ceil((session.deadlineAt - Date.now()) / 1000));
         const text = el.querySelector('.timer-text');
         if (text) text.textContent = formatCountdown(remaining);
+        const fz = el.querySelector('.timer-freeze');
+        if (fz) fz.hidden = !(session.freezeAt && Date.now() - session.freezeAt < 9000);
         el.classList.toggle('is-low', remaining <= 60);
         if (session.lastTickSec !== remaining && remaining <= 10 && remaining > 0) {
           session.lastTickSec = remaining;
@@ -1563,28 +1887,45 @@
     const view = $('#view-quiz');
     const q = currentQuestion();
     const entry = getEntry(q.id);
+    if (session.viewQid !== q.id) {
+      session.viewQid = q.id;
+      session.viewAt = Date.now();
+    }
+    if (!entry.viewAt) entry.viewAt = session.viewAt;
+    saveSession();
+
     const chapter = chapterById(q.chapter);
     const isPractice = session.mode === 'practice';
+    const isRedemption = !!session.config.redemption;
     const checked = isPractice && entry.checked;
+    const locked = !isPractice && entry.finalized;
+    const finished = checked || locked;
     const isMulti = q.type === 'multi';
     const total2 = sessionCounts();
 
     const selectedSet = new Set(entry.selected);
     const correctSet = new Set(correctIndices(q));
+    const eliminatedSet = new Set(entry.eliminated || []);
 
     const optionsHtml = q.options.map((text, i) => {
       let cls = 'option';
       let mark = '';
+      const eliminated = eliminatedSet.has(i);
       if (checked) {
         if (correctSet.has(i)) { cls += ' is-correct'; mark = '✓'; }
-        else if (selectedSet.has(i)) { cls += ' is-wrong'; mark = '✕'; }
-        else cls += ' is-dim';
+        else if (selectedSet.has(i) || eliminated) { cls += ' is-wrong'; mark = '✕'; }
+        else { cls += ' is-dim'; }
+      } else if (eliminated) {
+        cls += ' is-eliminated';
+        mark = '✕';
       } else if (selectedSet.has(i)) {
         cls += ' is-selected';
       }
+      if (locked && selectedSet.has(i)) cls += ' is-selected is-locked-pick';
       const pressed = selectedSet.has(i) ? 'true' : 'false';
-      return `<button type="button" class="${cls}" data-action="select-option" data-index="${i}" ${checked ? 'disabled' : ''} aria-pressed="${pressed}">
-        <span class="option-key" aria-hidden="true">${LETTERS[i]}</span>
+      const disabled = checked || locked || eliminated;
+      return `<button type="button" class="${cls}" data-action="select-option" data-index="${i}" ${disabled ? 'disabled' : ''} aria-pressed="${pressed}">
+        <span class="option-key" aria-hidden="true">${eliminated && !selectedSet.has(i) ? '—' : LETTERS[i]}</span>
         <span class="option-text">${esc(text)}</span>
         ${mark ? `<span class="option-mark" aria-hidden="true">${mark}</span>` : ''}
       </button>`;
@@ -1593,11 +1934,57 @@
     let feedbackHtml = '';
     if (checked) {
       feedbackHtml = `<div class="feedback ${entry.correct ? 'is-correct' : 'is-wrong'}" role="status">
-        <div class="feedback-head"><span class="feedback-icon" aria-hidden="true">${entry.correct ? ICONS.check : ICONS.x}</span>${entry.correct ? 'Chính xác!' : 'Chưa đúng'}</div>
+        <div class="feedback-head"><span class="feedback-icon" aria-hidden="true">${entry.correct ? ICONS.check : ICONS.x}</span>${entry.correct ? 'Chính xác!' : 'Chưa đúng'}${entry.pointsAwarded ? `<span class="feedback-points">+${entry.pointsAwarded} điểm</span>` : ''}${entry.saverUsed ? '<span class="feedback-saver">🛡️ Streak Saver giữ chuỗi</span>' : ''}</div>
         <p class="feedback-answer">Đáp án đúng: ${esc(formatCorrectAnswer(q))}</p>
         <p class="feedback-explain"><strong>Giải thích:</strong> ${esc(q.explanation)}</p>
       </div>`;
+    } else if (locked) {
+      feedbackHtml = `<div class="locked-note" role="status">🔒 Đáp án đã được chốt cho câu này — bạn sẽ xem đáp án đúng và giải thích sau khi nộp bài.</div>`;
     }
+
+    const buffTags = [];
+    if (entry.buffs && entry.buffs.double) buffTags.push('<span class="buff-tag buff-double">⚡ 2x điểm</span>');
+    if (entry.buffs && entry.buffs.supersonic) buffTags.push('<span class="buff-tag buff-super">🚀 Supersonic</span>');
+    if (entry.eliminated && entry.eliminated.length) buffTags.push(`<span class="buff-tag buff-elim">🧹 Đã loại ${entry.eliminated.length} đáp án</span>`);
+    const buffHtml = buffTags.length ? `<div class="q-buffs">${buffTags.join('')}</div>` : '';
+
+    // Thanh vật phẩm hỗ trợ
+    const invTotal = inventoryTotal();
+    const chipHtml = POWERUP_ORDER.map((key) => {
+      const count = session.inventory[key] || 0;
+      if (count <= 0) return '';
+      const def = POWERUPS[key];
+      let disabled = false;
+      let active = false;
+      let tip = `${def.label}: ${def.desc}`;
+      if (key === 'double' || key === 'supersonic') {
+        active = !!(entry.buffs && entry.buffs[key]);
+        disabled = finished || active;
+        if (active) tip = `${def.label} đang bật cho câu này.`;
+      } else if (key === 'fifty' || key === 'eraser') {
+        const wrongLeft = q.options.map((_, i) => i).filter((i) => !correctSet.has(i) && !eliminatedSet.has(i)).length;
+        disabled = finished || wrongLeft < (key === 'fifty' ? 2 : 1);
+      } else if (key === 'freeze') {
+        disabled = session.mode !== 'exam' || session.deadlineAt == null;
+      }
+      return `<button type="button" class="powerup-chip pu-${key}${active ? ' is-active' : ''}" data-action="use-powerup" data-power="${key}" ${disabled ? 'disabled' : ''} title="${esc(tip)}" aria-label="${esc(`${def.name} ×${count} — ${def.label}`)}">
+        <span class="pu-icon" aria-hidden="true">${def.icon}</span><span class="pu-name">${esc(def.name)}</span><span class="pu-count">×${count}</span>
+      </button>`;
+    }).join('');
+
+    const hudHtml = `
+      <div class="game-hud" aria-label="Bảng trò chơi">
+        <div class="hud-stats">
+          <span class="hud-pill hud-points" title="Tổng điểm trò chơi">⭐ <b>${session.points}</b><small>điểm</small></span>
+          <span class="hud-pill hud-streak${session.streak >= STREAK_STEP ? ' is-hot' : ''}" title="Chuỗi trả lời đúng liên tiếp">🔥 <b>${session.streak}</b><small>chuỗi</small></span>
+          ${isRedemption
+            ? `<span class="hud-pill hud-goal" title="Mỗi câu đúng trong lượt cứu trợ gỡ thêm 50% điểm của câu đó">🩹 <small>+<b>${REDEMPTION_POINTS}</b> điểm / câu đúng</small></span>`
+            : `<span class="hud-pill hud-goal" title="Trả lời đúng liên tiếp mỗi ${STREAK_STEP} câu để nhận vật phẩm ngẫu nhiên">🎁 <small>Còn <b>${STREAK_STEP - (session.streak % STREAK_STEP)}</b> câu → vật phẩm</small></span>`}
+        </div>
+        <div class="powerup-bar" role="group" aria-label="Vật phẩm hỗ trợ">
+          ${chipHtml || '<span class="powerup-empty">Chuỗi đúng liên tiếp 3 câu để nhận vật phẩm ngẫu nhiên ✨</span>'}
+        </div>
+      </div>`;
 
     const prevBtn = session.index > 0
       ? '<button type="button" class="btn btn-ghost" data-action="prev-question">← Câu trước</button>'
@@ -1613,12 +2000,14 @@
         primaryBtn = `<button type="button" class="btn btn-primary" data-action="check-answer" ${entry.selected.length ? '' : 'disabled'}>Kiểm tra</button>`;
         hint = 'Chọn tất cả đáp án đúng rồi nhấn Kiểm tra (Enter) · M để đánh dấu ★';
       } else {
-        hint = 'Nhấn A–D hoặc phím 1–4 để chọn đáp án · M để đánh dấu ★';
+        hint = 'Nhấn A–D hoặc phím 1–4 để chọn đáp án · M để đánh dấu ★ · Bấm thẻ vật phẩm để hỗ trợ';
       }
     } else {
-      if (session.index < total - 1) primaryBtn = '<button type="button" class="btn btn-primary" data-action="next-question">Câu tiếp theo →</button>';
-      else primaryBtn = '<button type="button" class="btn btn-accent" data-action="submit-exam">Nộp bài</button>';
-      hint = 'Phím tắt: A–D để chọn · Enter cho câu tiếp theo · M để đánh dấu ★';
+      const hasSel = entry.selected.length > 0;
+      const needLock = hasSel && !entry.finalized;
+      if (session.index < total - 1) primaryBtn = `<button type="button" class="btn btn-primary" data-action="next-question">${needLock ? 'Chốt &amp; câu tiếp →' : 'Câu tiếp theo →'}</button>`;
+      else primaryBtn = `<button type="button" class="btn btn-accent" data-action="submit-exam">${needLock ? 'Chốt &amp; nộp bài' : 'Nộp bài'}</button>`;
+      hint = 'A–D / 1–4 chọn đáp án · Enter: chốt & câu tiếp · M ★ · Đáp án đã rời câu sẽ được chốt, không đổi lại được';
     }
 
     const barPrimary = primaryBtn || '<span class="quiz-bar-hint">Chọn đáp án</span>';
@@ -1632,18 +2021,21 @@
         if (e && e.checked) {
           cls += e.correct ? ' is-correct' : ' is-wrong';
           state = e.correct ? 'đúng' : 'sai';
+        } else if (e && e.selected && e.selected.length) {
+          state = 'đã chọn';
         }
-      } else if (e && e.selected.length) {
-        cls += ' is-answered';
-        state = 'đã trả lời';
+      } else if (e && e.selected && e.selected.length) {
+        cls += e.finalized ? ' is-locked' : ' is-answered';
+        state = e.finalized ? 'đã chốt' : 'đã chọn';
       }
       if (isBookmarked(id)) cls += ' is-flagged';
       const flagged = isBookmarked(id) ? ', đã đánh dấu' : '';
       return `<button type="button" class="${cls}" data-action="jump" data-index="${i}" aria-label="Câu ${i + 1}, ${state}${flagged}" ${i === session.index ? 'aria-current="true"' : ''}>${i + 1}</button>`;
     }).join('');
 
+    const freezeActive = session.freezeAt && (Date.now() - session.freezeAt < 9000);
     const timerHtml = !isPractice
-      ? `<span class="quiz-timer" id="quiz-timer" title="${session.config.final ? 'Thời gian làm bài thi cuối kỳ' : session.deadlineAt != null ? 'Thời gian còn lại' : 'Thời gian đã làm'}">${ICONS.clock}<span class="timer-text">${session.deadlineAt != null ? formatCountdown(Math.max(0, Math.ceil((session.deadlineAt - Date.now()) / 1000))) : formatCountdown(Math.floor((Date.now() - session.startedAt) / 1000))}</span></span>`
+      ? `<span class="quiz-timer" id="quiz-timer" title="${session.config.final ? 'Thời gian làm bài thi cuối kỳ' : session.deadlineAt != null ? 'Thời gian còn lại' : 'Thời gian đã làm'}">${ICONS.clock}<span class="timer-text">${session.deadlineAt != null ? formatCountdown(Math.max(0, Math.ceil((session.deadlineAt - Date.now()) / 1000))) : formatCountdown(Math.floor((Date.now() - session.startedAt) / 1000))}</span><span class="timer-freeze" ${freezeActive ? '' : 'hidden'}>❄️ +${FREEZE_BONUS_SEC}s</span></span>`
       : '';
 
     const legendHtml = isPractice
@@ -1655,19 +2047,25 @@
         </div>`
       : `<div class="pal-legend">
           <span><i class="legend-dot dot-current"></i>Hiện tại</span>
-          <span><i class="legend-dot dot-answered"></i>Đã trả lời</span>
+          <span><i class="legend-dot dot-answered"></i>Đã chốt</span>
           <span>★ Đánh dấu</span>
         </div>`;
 
     const paletteActions = isPractice
-      ? `<div class="palette-actions"><button type="button" class="btn btn-ghost btn-sm btn-block" data-action="end-early">Kết thúc &amp; xem kết quả</button></div>`
+      ? `<div class="palette-actions"><button type="button" class="btn btn-ghost btn-sm btn-block" data-action="end-early">${isRedemption ? 'Kết thúc cứu trợ &amp; xem kết quả' : 'Kết thúc &amp; xem kết quả'}</button></div>`
       : `<div class="palette-actions"><button type="button" class="btn btn-accent btn-sm btn-block" data-action="submit-exam">Nộp bài thi</button></div>`;
+
+    const modeBadge = session.config.final
+      ? 'Thi cuối kỳ'
+      : session.config.redemption
+        ? '🩹 Cứu trợ'
+        : (session.config.presetTitle ? esc(session.config.presetTitle) : MODE_LABELS[session.mode]);
 
     view.innerHTML = `
       <div class="view-inner quiz-shell">
         <div class="quiz-head">
           <div class="quiz-head-left">
-            <span class="badge ${isPractice ? 'badge-mode-practice' : 'badge-mode-exam'}">${session.config.final ? 'Thi cuối kỳ' : (session.config.presetTitle ? esc(session.config.presetTitle) : MODE_LABELS[session.mode])}</span>
+            <span class="badge ${session.config.redemption ? 'badge-mode-redemption' : isPractice ? 'badge-mode-practice' : 'badge-mode-exam'}">${modeBadge}</span>
             <span class="quiz-count">Câu ${session.index + 1} / ${total}</span>
             ${timerHtml}
           </div>
@@ -1687,6 +2085,8 @@
             : `<span>Còn ${total - total2.answered} câu chưa trả lời</span>`}
         </div>
 
+        ${hudHtml}
+
         <div class="quiz-layout">
           <article class="question-card">
             <div class="q-tags">
@@ -1696,6 +2096,7 @@
               <span class="tag tag-${esc(q.difficulty)}">${DIFF_LABELS[q.difficulty] || q.difficulty}</span>
               ${isMulti ? '<span class="tag tag-multi">Chọn nhiều đáp án</span>' : ''}
             </div>
+            ${buffHtml}
             <h1 class="q-text" id="quiz-title">${esc(q.prompt)}</h1>
             <div class="options" role="${isMulti ? 'group' : 'radiogroup'}" aria-label="Các lựa chọn đáp án">
               ${optionsHtml}
@@ -1745,21 +2146,27 @@
     const q = currentQuestion();
     if (!q || index < 0 || index >= q.options.length) return;
     const entry = getEntry(q.id);
+    if (entry.finalized) return;
+    if ((entry.eliminated || []).includes(index)) return;
     if (session.mode === 'practice' && entry.checked) return;
 
     if (q.type === 'multi') {
       const pos = entry.selected.indexOf(index);
       if (pos >= 0) entry.selected.splice(pos, 1);
       else entry.selected.push(index);
+      entry.answeredAt = entry.selected.length ? (entry.answeredAt || Date.now()) : null;
     } else {
       entry.selected = [index];
+      if (!entry.answeredAt) entry.answeredAt = Date.now();
     }
 
-    if (session.mode === 'practice' && q.type === 'single') {
-      entry.correct = isCorrectSelection(q, entry.selected);
-      entry.checked = true;
-      recordAnswer(q.id, entry.correct);
-      playSound(entry.correct ? 'correct' : 'wrong');
+    if (session.mode === 'practice') {
+      if (q.type === 'single') {
+        entry.checked = true;
+        finalizeEntry(q, entry);
+      } else {
+        playSound('select');
+      }
     } else {
       playSound('select');
     }
@@ -1771,11 +2178,9 @@
     if (!session || session.mode !== 'practice') return;
     const q = currentQuestion();
     const entry = getEntry(q.id);
-    if (entry.checked || !entry.selected.length) return;
-    entry.correct = isCorrectSelection(q, entry.selected);
+    if (entry.checked || entry.finalized || !entry.selected.length) return;
     entry.checked = true;
-    recordAnswer(q.id, entry.correct);
-    playSound(entry.correct ? 'correct' : 'wrong');
+    finalizeEntry(q, entry);
     saveSession();
     renderQuiz();
   }
@@ -1798,6 +2203,7 @@
     if (!session) return;
     const next = session.index + delta;
     if (next < 0 || next >= session.qids.length) return;
+    lockCurrentEntryForExam();
     session.index = next;
     paletteOpen = false;
     saveSession();
@@ -1808,6 +2214,7 @@
   function jumpToQuestion(index) {
     if (!session) return;
     if (index < 0 || index >= session.qids.length) return;
+    if (index !== session.index) lockCurrentEntryForExam();
     session.index = index;
     paletteOpen = false;
     saveSession();
@@ -1819,16 +2226,23 @@
     if (!session) return;
     stopTimer();
 
+    // Chốt mọi đáp án còn treo (chế độ thi) trước khi tổng kết
+    if (session.mode === 'exam') {
+      for (const qid of session.qids) {
+        const q = DATA.byId.get(qid);
+        const e = session.entries[qid];
+        if (!q || !e) continue;
+        if (e.selected && e.selected.length && !e.finalized) finalizeEntry(q, e);
+      }
+    }
+
     const items = session.qids.map((qid) => {
       const q = DATA.byId.get(qid);
       const e = session.entries[qid] || { selected: [], checked: false, correct: null };
       const selected = Array.from(new Set(e.selected)).sort((a, b) => a - b);
       const blank = selected.length === 0;
       let correct = null;
-      if (!blank) {
-        correct = isCorrectSelection(q, selected);
-        if (session.mode === 'exam') recordAnswer(qid, correct);
-      }
+      if (!blank) correct = isCorrectSelection(q, selected);
       return { qid, selected, correct, blank };
     });
 
@@ -1844,6 +2258,13 @@
     const isFinal = !!session.config.final;
     const presetId = session.config.presetId || null;
     const presetTitle = session.config.presetTitle || null;
+    const isRedemption = !!session.config.redemption;
+    const gameStats = {
+      points: session.points || 0,
+      maxStreak: session.maxStreak || 0,
+      usedPowerups: { ...(session.usedPowerups || {}) },
+      earnedPowerups: { ...(session.earnedPowerups || {}) },
+    };
     const result = {
       id: session.id,
       mode: session.mode,
@@ -1863,11 +2284,62 @@
       autoSubmitted: !!autoSubmitted,
       source: session.config.source,
       items,
+      ...gameStats,
+      rank: rankFor(scorePct).code,
     };
+
+    if (isRedemption) {
+      // Gộp kết quả cứu trợ vào kết quả gốc (không tạo lượt làm mới)
+      const prev = lastResult && lastResult.id === session.config.redeemOf ? lastResult : null;
+      const recoveredPoints = gameStats.points;
+      if (prev) {
+        const bonusPct = prev.total ? Math.round(((correctCount * 0.5) / prev.total) * 100) : 0;
+        const adjustedPct = Math.min(100, (prev.scorePct || 0) + bonusPct);
+        const adjustedPoints = (prev.points || 0) + recoveredPoints;
+        prev.redemption = {
+          date: result.date,
+          attempted: total,
+          correct: correctCount,
+          recoveredPoints,
+          bonusPct,
+          adjustedPct,
+          adjustedPoints,
+          qids: session.qids.slice(),
+          results: items.map((it) => ({ qid: it.qid, correct: it.correct === true })),
+          rankBefore: rankFor(prev.scorePct).code,
+          rankAfter: rankFor(adjustedPct).code,
+        };
+        const att = store.attempts.find((a) => a.id === prev.id);
+        if (att) {
+          att.adjustedPct = adjustedPct;
+          att.adjustedPoints = adjustedPoints;
+          att.redemptionCorrect = correctCount;
+          att.rank = rankFor(adjustedPct).code;
+        }
+        saveStore();
+        lastResult = prev;
+      } else {
+        lastResult = result;
+      }
+      saveResult();
+      playSound(correctCount > 0 ? 'pass' : 'complete');
+      session = null;
+      saveSession();
+      paletteOpen = false;
+      document.body.classList.remove('palette-open');
+      resultFilter = 'all';
+      redemptionOpen = false;
+      redemptionPick = new Set();
+      redemptionForId = lastResult.id;
+      if (parseRoute() === 'result') handleRoute();
+      else location.hash = '#/result';
+      return;
+    }
 
     store.attempts.unshift({
       id: result.id, mode: result.mode, final: isFinal, presetTitle, date: result.date, chapters: result.chapters,
       total, correct: correctCount, scorePct, durationSec, passed, threshold,
+      points: result.points, maxStreak: result.maxStreak, rank: result.rank,
     });
     store.attempts = store.attempts.slice(0, 80);
     saveStore();
@@ -1885,6 +2357,9 @@
     const staleBackdrop = document.querySelector('.palette-backdrop');
     if (staleBackdrop) staleBackdrop.classList.remove('is-open');
     resultFilter = 'all';
+    redemptionOpen = false;
+    redemptionPick = new Set();
+    redemptionForId = null;
     if (parseRoute() === 'result') handleRoute();
     else location.hash = '#/result';
   }
@@ -1912,6 +2387,7 @@
   async function handleQuizAction(action, btn) {
     if (!session) return;
     if (action === 'select-option') selectOption(Number(btn.dataset.index));
+    else if (action === 'use-powerup') usePowerUp(btn.dataset.power);
     else if (action === 'check-answer') checkCurrentMulti();
     else if (action === 'next-question') moveQuestion(1);
     else if (action === 'prev-question') moveQuestion(-1);
@@ -2057,15 +2533,43 @@
     </details>`;
   }
 
+  function startRedemption(qids) {
+    if (!lastResult) return;
+    const valid = qids.filter((id) => lastResult.items.some((it) => it.qid === id && it.correct !== true));
+    if (!valid.length) { showToast('Hãy chọn ít nhất 1 câu sai để cứu trợ.'); return; }
+    const prev = lastResult;
+    const chapters = Array.from(new Set(valid.map((id) => DATA.byId.get(id).chapter))).sort((a, b) => a - b);
+    redemptionOpen = false;
+    redemptionPick = new Set();
+    beginNewSession(buildSession('practice', shuffle(valid), {
+      chapters, source: 'redemption', difficulty: 'all', threshold: PASS_DEFAULT, timeLimitSec: null,
+      redemption: true, redeemOf: prev.id,
+    }));
+  }
+
   function renderResult() {
     if (!lastResult) { navigate('home'); return; }
     const r = lastResult;
+    if (redemptionForId !== r.id) {
+      redemptionForId = r.id;
+      redemptionOpen = false;
+      redemptionPick = new Set();
+    }
     const view = $('#view-result');
     const isExam = r.mode === 'exam';
     const isFinal = !!r.final;
     const pass = r.passed === true;
+    const redemption = r.redemption || null;
+    const gamePoints = Number.isFinite(r.points) ? r.points : 0;
+    const maxStreak = Number.isFinite(r.maxStreak) ? r.maxStreak : 0;
+    const effectivePct = redemption ? redemption.adjustedPct : r.scorePct;
+    const rank = rankFor(effectivePct);
+    const pointsTotal = redemption ? (redemption.adjustedPoints ?? (gamePoints + redemption.recoveredPoints)) : gamePoints;
+    const usedPowerups = r.usedPowerups || {};
+    const usedTotal = POWERUP_ORDER.reduce((sum, k) => sum + Number(usedPowerups[k] || 0), 0);
+    const usedSummary = powerupSummary(usedPowerups);
     const circumference = 2 * Math.PI * 62;
-    const dash = circumference * (1 - Math.max(0, Math.min(100, r.scorePct)) / 100);
+    const dash = circumference * (1 - Math.max(0, Math.min(100, effectivePct)) / 100);
 
     let title = 'Hoàn thành bài luyện tập!';
     let sub = `Bạn trả lời đúng ${r.correct}/${r.total} câu. Xem lại phần giải thích bên dưới để củng cố kiến thức nhé.`;
@@ -2110,6 +2614,7 @@
 
     const incorrectCount = r.items.filter((it) => it.correct !== true).length;
     const correctCount = r.total - incorrectCount;
+    const missedItems = r.items.map((it, i) => ({ it, number: i + 1 })).filter((x) => x.it.correct !== true);
 
     const filterDefs = [
       { key: 'all', label: `Tất cả (${r.total})` },
@@ -2125,11 +2630,62 @@
       ? filtered.map((x) => reviewItemHtml(r, x.it, x.number)).join('')
       : '<p class="empty-state">Không có câu hỏi nào trong nhóm này.</p>';
 
+    // ---- Cứu trợ: chọn lại câu sai để gỡ điểm ----
+    const MAX_PICK = 5;
+    let redemptionHtml = '';
+    if (missedItems.length) {
+      if (redemption) {
+        const redeemedHtml = (redemption.results || []).map((res) => {
+          const q = DATA.byId.get(res.qid);
+          const num = r.items.findIndex((it) => it.qid === res.qid) + 1;
+          return `<li class="${res.correct ? 'is-ok' : 'is-no'}"><span>${res.correct ? '✓' : '✕'}</span> Câu ${num}: ${esc(q ? q.prompt : res.qid)}</li>`;
+        }).join('');
+        redemptionHtml = `<section class="redemption-panel is-done">
+          <div class="redemption-head">
+            <div>
+              <p class="eyebrow">Cứu trợ đã hoàn thành</p>
+              <h2>🩹 Đã gỡ thêm ${redemption.correct}/${redemption.attempted} câu sai</h2>
+              <p>Bạn được cộng <strong>+${redemption.recoveredPoints} điểm</strong> và <strong>+${redemption.bonusPct}%</strong> tỷ lệ ước tính sau cứu trợ: <strong>${redemption.adjustedPct}%</strong> (hạng ${esc(redemption.rankBefore)} → ${esc(redemption.rankAfter)}). <small>Điểm cứu trợ mang tính luyện tập, không thay đổi kết quả chính thức của lượt làm gốc.</small></p>
+            </div>
+          </div>
+          <ul class="redemption-results">${redeemedHtml}</ul>
+        </section>`;
+      } else {
+        const listHtml = missedItems.map(({ it, number }) => {
+          const q = DATA.byId.get(it.qid);
+          const checked = redemptionPick.has(it.qid);
+          const disabled = !checked && redemptionPick.size >= MAX_PICK;
+          return `<label class="redemption-item">
+            <input type="checkbox" data-redeem-qid="${esc(it.qid)}" ${checked ? 'checked' : ''} ${disabled ? 'disabled' : ''}>
+            <span class="redemption-num">Câu ${number}</span>
+            <span class="redemption-prompt">${esc(q ? q.prompt : it.qid)}</span>
+          </label>`;
+        }).join('');
+        redemptionHtml = `<section class="redemption-panel ${redemptionOpen ? 'is-open' : ''}">
+          <div class="redemption-head">
+            <div>
+              <p class="eyebrow">Cơ chế cứu trợ &amp; sửa sai</p>
+              <h2>🩹 Cứu trợ câu sai để gỡ điểm</h2>
+              <p>Chọn lại tối đa ${MAX_PICK} câu bạn đã làm sai hoặc bỏ trống để làm lại. Mỗi câu đúng gỡ thêm <strong>50% điểm câu đó</strong> và cộng <strong>+50% tỷ lệ ước tính</strong> cho câu ấy — giúp cải thiện xếp hạng.</p>
+            </div>
+            <button type="button" class="btn ${redemptionOpen ? 'btn-ghost' : 'btn-accent'}" data-action="redemption-toggle">${redemptionOpen ? 'Đóng danh sách' : `Chọn câu cứu trợ (${missedItems.length})`}</button>
+          </div>
+          ${redemptionOpen ? `
+            <div class="redemption-list">${listHtml}</div>
+            <div class="redemption-foot">
+              <span>Đã chọn <b>${redemptionPick.size}</b>/${missedItems.length} câu (tối đa ${MAX_PICK}) · mỗi câu đúng +50 điểm</span>
+              <button type="button" class="btn btn-primary" data-action="start-redemption" ${redemptionPick.size ? '' : 'disabled'}>Bắt đầu cứu trợ →</button>
+            </div>` : ''}
+        </section>`;
+      }
+    }
+
     const badges = [];
     badges.push(`<span class="badge ${isExam ? 'badge-mode-exam' : 'badge-mode-practice'}">${isFinal ? 'Thi cuối kỳ' : esc(r.presetTitle || MODE_LABELS[r.mode])}</span>`);
     if (!isFinal && r.presetTitle) badges.push(`<span class="badge badge-neutral">${isExam ? 'Thi tính giờ' : 'Luyện tập'}</span>`);
     if (isExam) badges.push(`<span class="badge ${pass ? 'badge-good' : 'badge-bad'}">${pass ? 'Đạt' : 'Chưa đạt'} · ngưỡng ${r.threshold}%</span>`);
     if (isFinal) badges.push(`<span class="badge badge-neutral">${r.total} câu · ${Math.round((DATA.blueprint?.durationMin || 50))} phút</span>`);
+    if (redemption) badges.push(`<span class="badge badge-redemption">🩹 Cứu trợ +${redemption.bonusPct}%</span>`);
     if (r.autoSubmitted) badges.push('<span class="badge badge-neutral">Hết giờ — tự động nộp</span>');
     badges.push(`<span class="badge badge-neutral">${esc(formatDateTime(r.date))}</span>`);
 
@@ -2141,15 +2697,28 @@
         </header>
 
         <section class="result-hero">
-          <div class="ring-wrap" role="img" aria-label="Điểm số ${r.scorePct} phần trăm">
+          <div class="ring-wrap" role="img" aria-label="Điểm số ${effectivePct} phần trăm">
             <svg viewBox="0 0 150 150" width="150" height="150" aria-hidden="true">
-              <circle class="ring-track" cx="75" cy="75" r="62" fill="none" stroke-width="11"/>
-              <circle class="ring-value ${pass ? 'is-pass' : ''}" cx="75" cy="75" r="62" fill="none" stroke-width="11" stroke-linecap="round" stroke-dasharray="${circumference.toFixed(1)}" stroke-dashoffset="${dash.toFixed(1)}"/>
+              <defs>
+                <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="var(--primary)"/>
+                  <stop offset="60%" stop-color="#8b5cf6"/>
+                  <stop offset="100%" stop-color="var(--accent)"/>
+                </linearGradient>
+              </defs>
+              <circle class="ring-track" cx="75" cy="75" r="62" fill="none" stroke-width="12"/>
+              <circle class="ring-value ${pass ? 'is-pass' : ''}" cx="75" cy="75" r="62" fill="none" stroke="url(#ringGrad)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${circumference.toFixed(1)}" stroke-dashoffset="${dash.toFixed(1)}"/>
             </svg>
-            <div class="ring-label"><strong>${r.scorePct}%</strong><small>${r.correct}/${r.total} đúng</small></div>
+            <div class="ring-label"><strong>${effectivePct}%</strong><small>${r.correct}/${r.total} đúng${redemption ? ' · sau cứu trợ' : ''}</small></div>
           </div>
           <div class="result-main">
-            <h2 class="result-title">${esc(title)}</h2>
+            <div class="result-title-row">
+              <h2 class="result-title">${esc(title)}</h2>
+              <div class="rank-chip ${rank.tone}" title="Xếp hạng theo tỷ lệ đúng${redemption ? ' sau cứu trợ' : ''}">
+                <span class="rank-code">${esc(rank.code)}</span>
+                <span class="rank-text">${esc(rank.label)}</span>
+              </div>
+            </div>
             <p class="result-sub">${esc(sub)}</p>
             <div class="result-badges">${badges.join('')}</div>
           </div>
@@ -2162,6 +2731,31 @@
           <div class="result-stat"><b>${esc(formatClock(r.durationSec))}</b><span>Thời gian</span></div>
         </div>
 
+        <section class="game-result" aria-label="Thành tích trò chơi">
+          <div class="game-result-card gr-rank ${rank.tone}">
+            <span class="gr-kicker">Xếp hạng</span>
+            <div class="gr-rank-main"><span class="rank-shield">${esc(rank.code)}</span><strong>${esc(rank.label)}</strong></div>
+            <span class="gr-sub">${redemption ? `Trước cứu trợ: ${esc(redemption.rankBefore)} → ${esc(redemption.rankAfter)}` : `Tỷ lệ đúng ${r.scorePct}%`}</span>
+          </div>
+          <div class="game-result-card gr-points">
+            <span class="gr-kicker">Điểm trò chơi</span>
+            <strong class="gr-value">⭐ ${pointsTotal}</strong>
+            <span class="gr-sub">${redemption ? `${gamePoints} + ${redemption.recoveredPoints} cứu trợ` : 'Tích luỹ trong lượt này'}</span>
+          </div>
+          <div class="game-result-card gr-streak">
+            <span class="gr-kicker">Chuỗi dài nhất</span>
+            <strong class="gr-value">🔥 ${maxStreak}</strong>
+            <span class="gr-sub">câu đúng liên tiếp</span>
+          </div>
+          <div class="game-result-card gr-items">
+            <span class="gr-kicker">Vật phẩm đã dùng</span>
+            <strong class="gr-value">✨ ${usedTotal}</strong>
+            <span class="gr-sub">${usedSummary || 'Chưa dùng vật phẩm nào'}</span>
+          </div>
+        </section>
+
+        ${redemptionHtml}
+
         <div class="result-cols">
           <section class="panel">
             <h2 class="panel-title">${breakdownTitle}</h2>
@@ -2170,7 +2764,7 @@
           <section class="panel">
             <h2 class="panel-title">Làm gì tiếp theo?</h2>
             <p class="muted" style="margin:0 0 12px;font-size:.92rem">${incorrectCount
-              ? `Bạn còn ${incorrectCount} câu chưa đúng. Luyện lại ngay các câu này, hoặc ${isFinal ? 'làm một đề thi cuối kỳ mới' : 'làm một bộ mới'} để kiểm tra lại kiến thức.`
+              ? `Bạn còn ${incorrectCount} câu chưa đúng. Dùng <strong>🩹 Cứu trợ câu sai</strong> ở trên để gỡ điểm, hoặc luyện lại toàn bộ câu sai / ${isFinal ? 'làm một đề thi cuối kỳ mới' : 'làm một bộ mới'} để kiểm tra lại kiến thức.`
               : `Bạn đã trả lời đúng toàn bộ ${r.total} câu trong bài này. Hãy thử ${isFinal ? 'một đề thi cuối kỳ mới' : 'một bộ câu hỏi mới hoặc chế độ thi thử có tính giờ'}.`}</p>
             <div class="result-actions" style="margin-top:0">
               ${incorrectCount ? `<button type="button" class="btn btn-primary" data-action="retry-wrong">Luyện lại câu sai (${incorrectCount})</button>` : ''}
@@ -2209,6 +2803,23 @@
       if (action === 'go') { navigate(btn.dataset.route); return; }
       if (action === 'retry-final') { startFinalExam(); return; }
       if (action === 'retry-preset' && lastResult && lastResult.presetId) { startPreset(lastResult.presetId, lastResult.mode); return; }
+      if (action === 'redemption-toggle' && lastResult) {
+        if (redemptionOpen) {
+          redemptionOpen = false;
+        } else {
+          redemptionOpen = true;
+          if (!redemptionPick.size) {
+            const missed = lastResult.items.filter((it) => it.correct !== true).slice(0, 3).map((it) => it.qid);
+            redemptionPick = new Set(missed);
+          }
+        }
+        renderResult();
+        return;
+      }
+      if (action === 'start-redemption' && lastResult) {
+        startRedemption(Array.from(redemptionPick));
+        return;
+      }
       if (action === 'retry-wrong' && lastResult) {
         const wrongItems = lastResult.items.filter((it) => it.correct !== true);
         if (!wrongItems.length) return;
@@ -2218,6 +2829,22 @@
           chapters, source: 'wrong', difficulty: 'all', threshold: PASS_DEFAULT, timeLimitSec: null,
         }));
       }
+    });
+    view.addEventListener('change', (e) => {
+      const box = e.target.closest ? e.target.closest('input[data-redeem-qid]') : null;
+      if (!box) return;
+      const qid = box.dataset.redeemQid;
+      if (box.checked) {
+        if (redemptionPick.size >= 5) {
+          box.checked = false;
+          showToast('Tối đa 5 câu mỗi lượt cứu trợ.');
+          return;
+        }
+        redemptionPick.add(qid);
+      } else {
+        redemptionPick.delete(qid);
+      }
+      renderResult();
     });
   }
 
@@ -2386,11 +3013,19 @@
             const passBadge = a.mode === 'exam'
               ? ` <span class="badge ${a.passed ? 'badge-good' : 'badge-bad'}">${a.passed ? 'Đạt' : 'Chưa đạt'}</span>`
               : '';
+            const pctText = a.adjustedPct != null
+              ? `${a.scorePct}% <span class="hist-boost" title="Tỷ lệ ước tính sau cứu trợ">→ ${a.adjustedPct}%</span>`
+              : `${a.scorePct}%`;
+            const gameBits = [];
+            if (a.points != null) gameBits.push(`⭐ ${a.adjustedPoints ?? a.points} điểm`);
+            if (a.maxStreak) gameBits.push(`🔥 ${a.maxStreak}`);
+            if (a.rank) gameBits.push(`Hạng ${esc(a.rank)}`);
+            if (a.redemptionCorrect != null) gameBits.push(`🩹 +${a.redemptionCorrect} câu`);
             return `<tr>
               <td class="num" data-label="Thời gian">${esc(formatDateTime(a.date))}</td>
               <td data-label="Chế độ">${esc(modeLabelFor(a))}</td>
               <td data-label="Chương">${esc((a.chapters || []).map((id) => chapterName(id)).join(', '))}</td>
-              <td class="num" data-label="Điểm"><span><strong>${a.scorePct}%</strong> (${a.correct}/${a.total})${passBadge}</span></td>
+              <td class="num" data-label="Điểm"><span><strong>${pctText}</strong> (${a.correct}/${a.total})${passBadge}${gameBits.length ? `<br><small class="hist-game">${gameBits.join(' · ')}</small>` : ''}</span></td>
               <td class="num" data-label="Thời lượng">${esc(formatClock(a.durationSec || 0))}</td>
             </tr>`;
           }).join('')}</tbody>

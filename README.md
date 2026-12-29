@@ -2,6 +2,9 @@
 
 Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP1035 — Trường Đại học Bách khoa, ĐHQG-HCM), bám sát **đề cương học phần HK261**, **chuẩn đầu ra (CĐR) từng chương** và bộ đề trắc nghiệm đã thu thập từ **HK261** cùng đề các kì trước (**HK221**, **HK211**).
 
+- 🌐 **Học trực tuyến (GitHub Pages):** <https://quangnguyen0101.github.io/cnxhkh-quiz/> · **Mã nguồn:** <https://github.com/quangnguyen0101/cnxhkh-quiz>
+- 🎮 **Lớp trò chơi hoá (Aurora Arcade):** điểm số, chuỗi đúng 🔥, xếp hạng S+ → F, 7 **vật phẩm hỗ trợ** (2x, 50-50, Power Play, Streak Saver, Time Freeze, Eraser, Supersonic), **cứu trợ câu sai** để gỡ điểm và xem lại toàn bộ bài làm.
+
 - 🎯 **Thi cuối kỳ mô phỏng:** 40 câu / 50 phút, bốc ngẫu nhiên đúng số câu theo ma trận CĐR 7 chương (tỉ lệ giờ lý thuyết), không hiện đáp án khi làm, hết giờ tự nộp.
 - 📝 **Bộ đề HK261 gốc:** 3 đề 20 câu / 25 phút (Chương 1+2, 3+4+5, 6+7) + bài giới thiệu môn học 10 câu — thi tính giờ hoặc luyện có giải thích.
 - 📚 **Ngân hàng 280 câu trắc nghiệm** (4 phương án A–D), **mọi câu đều có giải thích chi tiết** và ghi rõ nguồn (`HK261`, `HK221`, `HK211`, `Quiz chương`, `Biên soạn`).
@@ -20,12 +23,36 @@ Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP103
 | **Thi cuối kỳ mô phỏng** | 40 câu / 50 phút, rút ngẫu nhiên đúng số câu từng mục tiêu CĐR (`C1.1`…`C7.4`) từ ngân hàng 280 câu. Đồng hồ đếm ngược, hết giờ tự động nộp; xem lại bài theo từng CĐR. |
 | **Bộ đề HK261 gốc** | 4 bộ: Giới thiệu môn học (10 câu), Chương 1+2, Chương 3+4+5, Chương 6+7 (mỗi đề 20 câu / 25 phút). Mỗi bộ thi tính giờ hoặc luyện có giải thích ngay. |
 | **Luyện tập** | Chọn chương (7 chương + Giới thiệu môn học), nguồn câu (tất cả / chưa nắm / sai gần nhất / đã đánh dấu), **nguồn gốc câu** (HK261 / HK221 / HK211 / Quiz chương / Biên soạn), độ khó, số câu, trộn câu. Chấm ngay kèm đáp án và giải thích. |
+| **Trò chơi hoá** | Điểm ⭐, chuỗi đúng 🔥, xếp hạng, 7 vật phẩm hỗ trợ ngẫu nhiên (xem bảng bên dưới). Trong chế độ thi, đáp án được **chốt** khi chuyển câu; kết quả có thống kê điểm, chuỗi dài nhất và vật phẩm đã dùng. |
+| **Cứu trợ câu sai** | Sau khi nộp bài, chọn tối đa 5 câu sai/bỏ trống để làm lại: mỗi câu đúng gỡ +50 điểm và +50% tỷ lệ ước tính cho câu đó, cải thiện xếp hạng hiển thị (không thay đổi kết quả chính thức của lượt gốc). |
+| **Xem lại bài làm** | Danh sách từng câu kèm đáp án đúng, phương án bạn chọn, giải thích chi tiết và nguồn câu; lọc tất cả / sai – bỏ trống / đúng; câu sai mở sẵn. |
 | **Thi thử tự thiết kế** | Tự chọn chương, số câu (20 / 30 / 40 / 50 / tất cả), thời gian (tự động 1,25 phút/câu, 15–60 phút, không giới hạn), ngưỡng đạt 50–80%. |
 | **Sổ tay ôn tập** | Ý chính, quy tắc – mô hình, cạm bẫy & hiểu nhầm thường gặp, thuật ngữ (có tìm kiếm) cho 7 chương + Giới thiệu môn học; link mở slide PDF gốc, đề cương SP1035 và bảng CĐR. |
 | **Theo dõi tiến độ** | Câu đã nắm, độ chính xác, lịch sử từng lượt làm, câu đánh dấu ★, xóa dữ liệu học tập bất cứ lúc nào. |
 | **Đa thiết bị** | Tối ưu từ điện thoại nhỏ 320px, tablet, laptop đến màn hình lớn: thanh thao tác dính đáy, bảng câu hỏi dạng bottom-sheet, vùng chạm ≥ 44px, an toàn tai thỏ/home bar. |
 | **Âm thanh học tập** | Hiệu ứng Web Audio API (gõ nhẹ khi chọn, marimba khi đúng, hai nốt trầm khi sai, “ting” khi đánh dấu ★, tick 10 giây cuối, nhạc hiệu kết thúc) + nhạc nền ambient rất nhỏ; bật/tắt và chỉnh âm lượng riêng từng kênh, phím tắt `S` / `N`. |
-| **Giao diện & tiện ích** | Sáng/tối theo hệ thống hoặc tự chọn, thao tác bàn phím (A–D / 1–4, Enter, M đánh dấu, S, N, Esc), không phụ thuộc thư viện ngoài, không cần đăng nhập. |
+| **Giao diện & tiện ích** | Giao diện **Aurora Arcade** (tím – ngọc – san hô, font Be Vietnam Pro + Bricolage Grotesque tự lưu), sáng/tối theo hệ thống hoặc tự chọn, thao tác bàn phím (A–D / 1–4, Enter, M đánh dấu, S, N, Esc), không phụ thuộc thư viện ngoài, không cần đăng nhập. |
+
+
+### Cơ chế trò chơi & vật phẩm hỗ trợ (power-ups)
+
+- **Điểm:** mỗi câu trả lời đúng được **+100 điểm** (lượt cứu trợ: +50 điểm/câu). Trả lời sai hoặc bỏ trống: 0 điểm.
+- **Chuỗi (streak):** trả lời đúng liên tiếp tăng chuỗi 🔥. Cứ mỗi **3 câu đúng liên tiếp**, bạn nhận **1 vật phẩm ngẫu nhiên**. Kho đồ tối đa 5 vật phẩm — nếu đầy, phần thưởng tự quy đổi thành **+50 điểm**.
+- **Khởi đầu:** mỗi buổi luyện/thi được tặng sẵn **1 vật phẩm ngẫu nhiên** (lượt cứu trợ không có vật phẩm khởi đầu).
+- **Thi thử / thi cuối kỳ:** đáp án được **chốt khi bạn chuyển sang câu khác hoặc nộp bài** (có thể bỏ qua câu để làm sau); câu đã chốt không đổi được và hiển thị trong bảng câu hỏi.
+
+| Vật phẩm | Cơ chế |
+| --- | --- |
+| ⚡ **2x (Nhân đôi điểm)** | Nhân đôi số điểm của câu trả lời đúng tiếp theo (kể cả điểm tốc độ). |
+| ✂️ **50-50 (Loại bỏ đáp án)** | Loại bỏ một nửa số phương án sai của câu hiện tại (câu 4 đáp án → xoá 2 đáp án sai). |
+| 🎁 **Power Play (Tăng sức mạnh)** | Cộng ngay **+150 điểm** thưởng (bản một người chơi của "thưởng cho cả phòng"). |
+| 🛡️ **Streak Saver (Bảo vệ chuỗi)** | Tự động kích hoạt: nếu bạn trả lời sai 1 câu, chuỗi 🔥 được giữ nguyên thay vì về 0. |
+| ❄️ **Time Freeze (Đóng băng thời gian)** | Cộng thêm **30 giây** vào đồng hồ đếm ngược (chỉ xuất hiện khi làm bài có giới hạn giờ). |
+| 🧽 **Eraser (Tẩy đáp án sai)** | Tự động loại bỏ 1 phương án sai của câu hiện tại. |
+| 🚀 **Supersonic (Siêu thanh)** | Trả lời đúng trong 10 giây đầu: **+50 điểm**; dưới 5 giây: **+100 điểm** tốc độ. |
+
+- **Cứu trợ (Redemption Question):** ở màn hình kết quả, chọn tối đa 5 câu sai/bỏ trống để làm lại. Mỗi câu đúng: **+50 điểm** (cộng vào điểm trò chơi) và **+50% tỷ lệ ước tính** của câu đó (ví dụ bài 20 câu: mỗi câu cứu trợ đúng +2,5% → làm tròn), giúp cải thiện **xếp hạng** (S+ ≥ 95%, S ≥ 90%, A ≥ 80%, B ≥ 70%, C ≥ 60%, D ≥ 50%, F < 50%). Điểm cứu trợ là điểm luyện tập, không thay đổi kết quả chính thức của lượt làm gốc.
+- **Xem lại (Review):** toàn bộ câu hỏi, đáp án đã chọn/đáp án đúng, giải thích và nguồn câu được hiển thị sau khi nộp bài.
 
 ### Ma trận đề thi cuối kỳ mô phỏng & độ phủ ngân hàng
 
@@ -77,9 +104,11 @@ Mỗi mục tiêu CĐR có 7–15 câu dự phòng (gấp 4–12 lần số câu
 on-tap-cnxhkh/
 ├── index.html                        # Trang duy nhất (single-page app), tải dữ liệu bằng fetch()
 ├── assets/
-│   ├── css/styles.css                # Giao diện sáng/tối, responsive
+│   ├── css/styles.css                # Bố cục & thành phần gốc
+│   ├── css/aurora.css                # Theme Aurora Arcade + giao diện game hoá (HUD, vật phẩm, cứu trợ)
+│   ├── css/*.woff2                   # Font tự lưu: Be Vietnam Pro + Bricolage Grotesque (hỗ trợ tiếng Việt)
 │   ├── img/favicon.svg
-│   ├── js/app.js                     # Toàn bộ logic quiz (không phụ thuộc thư viện ngoài)
+│   ├── js/app.js                     # Toàn bộ logic quiz + trò chơi hoá (không phụ thuộc thư viện ngoài)
 │   ├── js/sound.js                   # Hiệu ứng âm thanh + nhạc nền Web Audio API
 │   └── data/                         # ✨ DỮ LIỆU — sửa/thêm/xóa tại đây
 │       ├── README.md                 # Hướng dẫn schema & cách chỉnh sửa dữ liệu
@@ -172,12 +201,10 @@ Mẹo làm bài trắc nghiệm: đọc kỹ từ phủ định (“KHÔNG”, �
 
 ## 8. Triển khai GitHub Pages
 
-Repo được cấu hình để xuất bản trực tiếp từ nhánh `main`, thư mục gốc (`/`), không cần GitHub Actions:
+- 🌐 **Đang chạy tại:** <https://quangnguyen0101.github.io/cnxhkh-quiz/>
+- 📦 **Repo công khai:** <https://github.com/quangnguyen0101/cnxhkh-quiz> (nhánh `main`, thư mục gốc `/`, có `.nojekyll`, không cần GitHub Actions)
 
-1. Đẩy thư mục `on-tap-cnxhkh/` lên một repo public (ví dụ `cnxhkh-quiz`) hoặc đưa lên nhánh `gh-pages`.
-2. Trong **Settings → Pages**: Source = *Deploy from a branch*, Branch = `main` / `/ (root)`.
-3. File `.nojekyll` có sẵn để Pages không chạy Jekyll (giữ nguyên cấu trúc thư mục).
-4. Mọi đường dẫn trong ứng dụng đều là đường dẫn tương đối nên chạy tốt dưới thư mục con `/cnxhkh-quiz/`.
+Repo được cấu hình để xuất bản trực tiếp từ nhánh `main`, thư mục gốc (`/`). Mọi đường dẫn trong ứng dụng đều là đường dẫn tương đối nên chạy tốt dưới thư mục con `/cnxhkh-quiz/`.
 
 ---
 
