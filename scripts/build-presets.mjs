@@ -23,14 +23,6 @@ for (const ch of manifest.chapters) {
 
 const DEFS = [
   {
-    id: 'hk261-intro',
-    match: (q) => q.source === 'HK261' && /giới thiệu môn học/i.test(q.sourceRef || ''),
-    title: 'Giới thiệu môn học — HK261',
-    description: 'Cấu trúc điểm, hình thức thi, điều kiện dự thi theo đề cương SP1035 (10 câu).',
-    chapters: [8],
-    durationMin: 12,
-  },
-  {
     id: 'hk261-c12',
     match: (q) => q.source === 'HK261' && /Chương 1\+2/i.test(q.sourceRef || ''),
     title: 'HK261 · Chương 1 + 2',

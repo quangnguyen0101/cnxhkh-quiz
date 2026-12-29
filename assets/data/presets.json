@@ -3,29 +3,6 @@
   "note": "Bộ đề gốc HK261 — sinh tự động bởi scripts/build-presets.mjs từ các câu có source = HK261.",
   "sets": [
     {
-      "id": "hk261-intro",
-      "badge": "HK261",
-      "title": "Giới thiệu môn học — HK261",
-      "description": "Cấu trúc điểm, hình thức thi, điều kiện dự thi theo đề cương SP1035 (10 câu).",
-      "chapters": [
-        8
-      ],
-      "durationMin": 12,
-      "passThreshold": 50,
-      "qids": [
-        "c08-01",
-        "c08-02",
-        "c08-03",
-        "c08-04",
-        "c08-05",
-        "c08-06",
-        "c08-07",
-        "c08-08",
-        "c08-09",
-        "c08-10"
-      ]
-    },
-    {
       "id": "hk261-c12",
       "badge": "HK261",
       "title": "HK261 · Chương 1 + 2",

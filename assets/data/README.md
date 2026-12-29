@@ -18,11 +18,11 @@ Script kiểm tra JSON hợp lệ, id/đề bài trùng, đáp án hợp lệ, n
 | --- | --- |
 | `chapters.json` | Danh sách chương: tiêu đề, mô tả, trạng thái, đường dẫn file câu hỏi / sổ tay / PDF gốc. |
 | `blueprint.json` | Ma trận đề thi cuối kỳ mô phỏng: tổng số câu, thời gian, ngưỡng đạt, các nhóm chương (`C1`–`C7`) và các mục tiêu chuẩn đầu ra (`C1.1`, `C2.1`, …). |
-| `questions/chXX.json` | Ngân hàng câu hỏi của một chương (`01`–`07`, `08` = Giới thiệu môn học). |
+| `questions/chXX.json` | Ngân hàng câu hỏi của một chương (`01`–`07`). |
 | `handbook/chXX.json` | Sổ tay ôn tập của chương: ý chính, quy tắc/mô hình, cạm bẫy, thuật ngữ. |
-| `presets.json` | Các bộ đề gốc HK261 (3 đề 20 câu + bài giới thiệu môn học) để thi tính giờ hoặc luyện tập. |
+| `presets.json` | Các bộ đề gốc HK261 (3 đề 20 câu: Chương 1+2, 3+4+5, 6+7) để thi tính giờ hoặc luyện tập. |
 
-> `XX` trong tên file phải trùng với `id` chương trong `chapters.json`. Trong code, `id` chương dùng để nối câu hỏi với chương. Chương 8 (`id: 8`, `number: "0"`) là bộ câu hỏi Giới thiệu môn học – nằm ngoài ma trận đề thi cuối kỳ (`lo: "GT"`).
+> `XX` trong tên file phải trùng với `id` chương trong `chapters.json`. Trong code, `id` chương dùng để nối câu hỏi với chương. Phần *Giới thiệu môn học* (đề HK261) không nằm trong đề thi cuối kỳ nên không đưa vào ngân hàng ôn tập.
 
 ---
 
@@ -52,7 +52,7 @@ Script kiểm tra JSON hợp lệ, id/đề bài trùng, đáp án hợp lệ, n
 ## 3. `blueprint.json`
 
 - `totalQuestions` (40), `durationMin` (50), `passThreshold` (50) — cấu hình đề thi cuối kỳ mô phỏng.
-- `groups`: mỗi nhóm là một chương (`code`: `"C1"`…`"C7"`, `count`: số câu trên đề). Riêng nhóm `"GT"` có `count: 0` (không nằm trong đề thi).
+- `groups`: mỗi nhóm là một chương (`code`: `"C1"`…`"C7"`, `count`: số câu trên đề).
 - `items`: mỗi mục tiêu CĐR có `code` (ví dụ `"C2.1"`), `short`, `title`, `count` (số câu rút trên đề), `sections`, `chapters`, `assessed`.
 
 Tổng `count` các mục trong một nhóm phải bằng `group.count`; tổng các nhóm phải bằng `totalQuestions`. Ngân hàng câu cần có ít nhất `count` câu cho mỗi mục (khuyến nghị ≥ 3× để mỗi lần thi ra đề khác nhau).
@@ -88,7 +88,7 @@ Tổng `count` các mục trong một nhóm phải bằng `group.count`; tổng 
 | --- | --- | --- | --- |
 | `id` | chuỗi | ✅ | Duy nhất toàn bộ ngân hàng; dạng `cXX-NN` (`c02-01`, `c08-13`…). Đánh số tăng dần, không tái sử dụng id cũ. |
 | `topic` | chuỗi | ✅ | Mục/bài học tương ứng, hiển thị trên thẻ câu hỏi và khi xem lại. |
-| `lo` | chuỗi | ✅ | Mã mục tiêu CĐR **có trong `blueprint.json`** (`C1.1`…`C7.4`, riêng chương 8 là `GT`). Quyết định câu thuộc ô nào của ma trận đề. |
+| `lo` | chuỗi | ✅ | Mã mục tiêu CĐR **có trong `blueprint.json`** (`C1.1`…`C7.4`). Quyết định câu thuộc ô nào của ma trận đề. |
 | `difficulty` | chuỗi | ✅ | `"easy"`, `"medium"` hoặc `"hard"`. |
 | `type` | chuỗi | ✅ | `"single"` (chọn 1 đáp án) hoặc `"multi"` (chọn nhiều). |
 | `source` | chuỗi | ✅ | Nơi thu thập: `"HK261"`, `"HK221"`, `"HK211"`, `"Chuong"` (quiz chương), `"BienSoan"` (câu biên soạn). |

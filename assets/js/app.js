@@ -284,34 +284,28 @@
     return DATA.chapters.find((c) => c.id === id);
   }
 
-  function isIntroChapter(ch) {
-    return !!ch && Number(ch.id) === 8;
-  }
-
   function chapterOrdinal(ch) {
     if (!ch) return 'Chương';
-    return isIntroChapter(ch) ? 'Giới thiệu' : `Chương ${ch.number}`;
+    return `Chương ${ch.number}`;
   }
 
   function chapterName(id) {
     const ch = chapterById(id);
-    if (!ch) return isIntroChapter({ id }) ? 'Giới thiệu' : `Chương ${id}`;
-    return isIntroChapter(ch) ? 'Giới thiệu' : `Chương ${ch.number}`;
+    return ch ? `Chương ${ch.number}` : `Chương ${id}`;
   }
 
   function chapterFullName(id) {
     const ch = chapterById(id);
-    if (!ch) return `Chương ${id}`;
-    return isIntroChapter(ch) ? ch.title : `Chương ${ch.number} — ${ch.title}`;
+    return ch ? `Chương ${ch.number} — ${ch.title}` : `Chương ${id}`;
   }
 
   function chapterChipLabel(ch) {
-    return isIntroChapter(ch) ? `Giới thiệu môn học` : `Chương ${ch.number} · ${ch.title}`;
+    return `Chương ${ch.number} · ${ch.title}`;
   }
 
   function chapterTag(ch) {
     if (!ch) return '';
-    return isIntroChapter(ch) ? ch.title : `Chương ${ch.number} · ${ch.title}`;
+    return `Chương ${ch.number} · ${ch.title}`;
   }
 
   function assessedBlueprintItems() {
@@ -882,14 +876,13 @@
   // Trang chủ
   // ---------------------------------------------------------------------------
   function renderChapterCard(ch) {
-    const intro = isIntroChapter(ch);
     if (ch.status === 'available') {
       const stats = chapterStats(ch.id);
       return `
-        <article class="chapter-card${intro ? ' is-intro' : ''}">
+        <article class="chapter-card">
           <div class="chapter-card-top">
             <div>
-              <div class="chapter-num">${intro ? 'GT' : pad2(Number(ch.number) || ch.id)}</div>
+              <div class="chapter-num">${pad2(Number(ch.number) || ch.id)}</div>
               <p class="chapter-kicker">${chapterOrdinal(ch)} · ${ch.questionCount} câu hỏi</p>
             </div>
             <span class="badge badge-available">Đã mở</span>
@@ -1025,7 +1018,7 @@
               <button type="button" class="btn btn-ghost btn-lg" data-action="go" data-route="practice">Luyện theo chương</button>
             </div>
             <div class="hero-meta">
-              <span>${totalQuestions} câu · 7 chương + Giới thiệu</span>
+              <span>${totalQuestions} câu · 7 chương</span>
               <span>Thi cuối kỳ ${bp ? bp.totalQuestions : 40} câu / ${bp ? bp.durationMin : 50} phút</span>
               <span>Giải thích chi tiết, lưu tiến độ trên thiết bị</span>
             </div>
@@ -1044,7 +1037,7 @@
               </ol>
               <p class="soar-foot">Thi thử mô phỏng 40 câu / 50 phút, bám ma trận chuẩn đầu ra từng chương (CĐR).</p>
             </div>
-            <div class="soar-chip"><b>${totalQuestions}</b> câu · 7 chương + GT</div>
+            <div class="soar-chip"><b>${totalQuestions}</b> câu · 7 chương</div>
           </div>
         </section>
 
@@ -1103,7 +1096,7 @@
           <div class="section-head">
             <div>
               <h2 class="section-title">Chương học</h2>
-              <p class="section-sub">7 chương theo đề cương (C1–C7) và bộ câu hỏi Giới thiệu môn học. Mỗi chương có ngân hàng câu hỏi riêng, thanh tiến độ “đã nắm” và lối tắt luyện tập / thi thử.</p>
+              <p class="section-sub">7 chương theo đề cương (C1–C7). Mỗi chương có ngân hàng câu hỏi riêng, thanh tiến độ “đã nắm” và lối tắt luyện tập / thi thử.</p>
             </div>
             <a class="section-link" href="#/handbook">Mở sổ tay ôn tập →</a>
           </div>
@@ -1388,7 +1381,7 @@
 
       <section class="form-block">
         <h2 class="form-label"><span class="form-label-left"><span class="step-num">2</span>Chương học</span></h2>
-        <p class="form-help">${planned.length ? `${planned.map((c) => chapterChipLabel(c)).join(', ')} chưa có ngân hàng câu hỏi và sẽ xuất hiện khi được biên soạn xong.` : `Chọn một hoặc nhiều chương trong ${DATA.available.length} chương đã mở (7 chương theo đề cương + Giới thiệu môn học).`}</p>
+        <p class="form-help">${planned.length ? `${planned.map((c) => chapterChipLabel(c)).join(', ')} chưa có ngân hàng câu hỏi và sẽ xuất hiện khi được biên soạn xong.` : `Chọn một hoặc nhiều chương trong ${DATA.available.length} chương theo đề cương.`}</p>
         <div class="chip-row">
           ${chapterChips}
           <button type="button" class="chip chip-util" data-set="chapters-all">Chọn tất cả</button>
@@ -1432,7 +1425,7 @@
     const pool = baseFilter(st);
     const actual = st.count === 'all' ? pool.length : Math.min(st.count, pool.length);
     const chapterText = st.chapters.size
-      ? DATA.chapters.filter((c) => st.chapters.has(c.id)).map((c) => (isIntroChapter(c) ? 'GT' : c.number)).join(', ')
+      ? DATA.chapters.filter((c) => st.chapters.has(c.id)).map((c) => c.number).join(', ')
       : 'Chưa chọn';
 
     let timeText = '';
@@ -2949,7 +2942,7 @@
         <header class="page-head">
           <p class="eyebrow">Sổ tay ôn tập</p>
           <h1 id="handbook-title" class="page-title">Lý thuyết cô đọng, tra cứu nhanh</h1>
-          <p class="page-lead">Tóm tắt ý chính, quy tắc – mô hình, cạm bẫy thường gặp và thuật ngữ của 7 chương theo đề cương (C1–C7), kèm bộ câu hỏi Giới thiệu môn học và liên kết tới slide PDF gốc. Nội dung sổ tay được lưu trong <code>assets/data/handbook/</code>.</p>
+          <p class="page-lead">Tóm tắt ý chính, quy tắc – mô hình, cạm bẫy thường gặp và thuật ngữ của 7 chương theo đề cương (C1–C7), kèm liên kết tới slide PDF gốc. Nội dung sổ tay được lưu trong <code>assets/data/handbook/</code>.</p>
         </header>
         <div class="tab-row" role="group" aria-label="Chọn chương">${tabsHtml}</div>
         ${contentHtml}

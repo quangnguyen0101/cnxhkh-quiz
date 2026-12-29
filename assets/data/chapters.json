@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-29",
-  "note": "Manifest trung tâm của web ôn tập CNXHKH (SP1035). Chương 1–7 bám sát đề cương & slide bài giảng; chương 8 (id 8) là bộ câu hỏi Giới thiệu môn học từ đề HK261, không nằm trong ma trận thi cuối kỳ.",
+  "note": "Manifest trung tâm của web ôn tập CNXHKH (SP1035). Chương 1–7 bám sát đề cương, chuẩn đầu ra & slide bài giảng; phần Giới thiệu môn học không nằm trong đề thi cuối kỳ nên đã lược khỏi phạm vi ôn tập.",
   "chapters": [
     {
       "id": 1,
@@ -92,19 +92,6 @@
       "handbookFile": "assets/data/handbook/ch07.json",
       "pdf": "materials/chuong-07-van-de-gia-dinh.pdf",
       "pdfLabel": "Chương 7 — Slide bài giảng (PDF)"
-    },
-    {
-      "id": 8,
-      "number": "0",
-      "slug": "gioi-thieu-mon-hoc",
-      "title": "Giới thiệu môn học",
-      "fullTitle": "Giới thiệu môn học & quy định đánh giá (SP1035 — HK261)",
-      "description": "Cấu trúc điểm, hình thức thi kết thúc môn, điều kiện dự thi và các quy định của môn học theo đề cương SP1035.",
-      "status": "available",
-      "questionsFile": "assets/data/questions/ch08.json",
-      "handbookFile": "assets/data/handbook/ch08.json",
-      "pdf": "materials/de-cuong-SP1035.pdf",
-      "pdfLabel": "Đề cương học phần SP1035 (PDF)"
     }
   ]
 }
