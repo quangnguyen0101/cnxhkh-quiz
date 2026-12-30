@@ -2037,7 +2037,6 @@
       const supTime = entry.answeredAt && Number.isFinite(supStart) ? ` · ${(Math.max(0, entry.answeredAt - supStart) / 1000).toFixed(1)}s` : '';
       buffTags.push(`<span class="buff-tag buff-super">🚀 Supersonic${supTime}</span>`);
     }
-    if (session.superArmed) buffTags.push('<span class="buff-tag buff-super-armed">🚀 Supersonic đã nạp · chờ câu chưa xem tiếp theo</span>');
     if (entry.eliminated && entry.eliminated.length) buffTags.push(`<span class="buff-tag buff-elim">🧹 Đã loại ${entry.eliminated.length} đáp án</span>`);
     const buffHtml = buffTags.length ? `<div class="q-buffs">${buffTags.join('')}</div>` : '';
 
@@ -2053,6 +2052,21 @@
               <span class="super-timer-clock">10.0s</span>
             </div>
             <div class="super-timer-track" aria-hidden="true"><span class="super-timer-fill" style="width:100%"></span><span class="super-timer-mark"></span></div>
+          </div>
+        </div>`
+      : '';
+
+    const superArmedHint = session.mode === 'exam'
+      ? 'Đồng hồ 10 giây sẽ tự chạy khi bạn chuyển sang câu chưa xem tiếp theo.'
+      : finished
+        ? 'Bấm <strong>Câu tiếp theo</strong> để bắt đầu đồng hồ 10 giây.'
+        : 'Trả lời câu này rồi bấm <strong>Câu tiếp theo</strong> — đồng hồ 10 giây sẽ chạy ở câu chưa xem kế tiếp.';
+    const superArmedHtml = session.superArmed
+      ? `<div class="super-armed" id="super-armed" role="status">
+          <span class="super-armed-icon" aria-hidden="true">🚀</span>
+          <div class="super-armed-main">
+            <strong>Supersonic đã nạp cho câu chưa xem tiếp theo</strong>
+            <small>${superArmedHint}</small>
           </div>
         </div>`
       : '';
@@ -2221,7 +2235,7 @@
               <span class="tag tag-${esc(q.difficulty)}">${DIFF_LABELS[q.difficulty] || q.difficulty}</span>
               ${isMulti ? '<span class="tag tag-multi">Chọn nhiều đáp án</span>' : ''}
             </div>
-            ${superTimerHtml}
+            ${superTimerHtml}${superArmedHtml}
             ${buffHtml}
             <h1 class="q-text" id="quiz-title">${esc(q.prompt)}</h1>
             <div class="options" role="${isMulti ? 'group' : 'radiogroup'}" aria-label="Các lựa chọn đáp án">
