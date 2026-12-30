@@ -5,6 +5,7 @@ Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP103
 - 🌐 **Học trực tuyến (GitHub Pages):** <https://quangnguyen0101.github.io/cnxhkh-quiz/> · **Mã nguồn:** <https://github.com/quangnguyen0101/cnxhkh-quiz>
 - 🎮 **Lớp trò chơi hoá (Aurora Arcade):** điểm số, chuỗi đúng 🔥, xếp hạng S+ → F, 7 **vật phẩm hỗ trợ** (2x, 50-50, Power Play, Streak Saver, Time Freeze, Eraser, Supersonic), **cứu trợ câu sai** để gỡ điểm và xem lại toàn bộ bài làm.
 - 🧠 **Mindmap 7 chương:** sơ đồ tư duy tương tác (35 nhánh – 118 ý chính, kéo/thu phóng, bấm chương xem chi tiết), kèm nút luyện ngay chương tương ứng.
+- 📖 **Câu đã làm:** trang riêng để đọc lại mọi câu đã làm (đúng / sai gần nhất, số lần làm, lựa chọn cũ, đáp án đúng, giải thích), lọc theo kết quả, chương và tìm kiếm.
 
 - 🎯 **Thi cuối kỳ mô phỏng:** 40 câu / 50 phút, bốc ngẫu nhiên đúng số câu theo ma trận CĐR 7 chương (tỉ lệ giờ lý thuyết), không hiện đáp án khi làm, hết giờ tự nộp.
 - 📝 **Bộ đề HK261 gốc:** 3 đề 20 câu / 25 phút (Chương 1+2, 3+4+5, 6+7) — thi tính giờ hoặc luyện có giải thích. Phần *Giới thiệu môn học* (không nằm trong đề thi cuối kỳ) đã được lược khỏi phạm vi ôn tập.
@@ -27,6 +28,7 @@ Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP103
 | **Trò chơi hoá** | Điểm ⭐, chuỗi đúng 🔥, xếp hạng, 7 vật phẩm hỗ trợ ngẫu nhiên (xem bảng bên dưới). Trong chế độ thi, đáp án được **chốt** khi chuyển câu; kết quả có thống kê điểm, chuỗi dài nhất và vật phẩm đã dùng. |
 | **Cứu trợ câu sai** | Sau khi nộp bài, chọn tối đa 5 câu sai/bỏ trống để làm lại: mỗi câu đúng gỡ +50 điểm và +50% tỷ lệ ước tính cho câu đó, cải thiện xếp hạng hiển thị (không thay đổi kết quả chính thức của lượt gốc). |
 | **Xem lại bài làm** | Danh sách từng câu kèm đáp án đúng, phương án bạn chọn, giải thích chi tiết và nguồn câu; lọc tất cả / sai – bỏ trống / đúng; câu sai mở sẵn. |
+| **Câu đã làm (ôn lại)** | Trang `#/review` tổng hợp mọi câu bạn từng làm: lọc **Tất cả đã làm / Sai gần nhất / Đúng gần nhất**, theo chương, tìm kiếm; mở từng câu xem lựa chọn lần gần nhất, đáp án đúng, giải thích, nguồn; có nút **Luyện câu sai** và **Mở / Thu gọn tất cả**. Truy cập từ Trang chủ, Tiến độ hoặc trang Kết quả. |
 | **Mindmap 7 chương** | Sơ đồ tư duy tương tác: toàn cảnh 7 chương → chi tiết từng chương (5 nhánh trọng tâm), kéo để di chuyển, nút zoom / Ctrl + lăn chuột, tự chuyển cây dọc trên điện thoại; nút **Luyện chương N →** và **Mở sổ tay**. |
 | **Thi thử tự thiết kế** | Tự chọn chương, số câu (20 / 30 / 40 / 50 / tất cả), thời gian (tự động 1,25 phút/câu, 15–60 phút, không giới hạn), ngưỡng đạt 50–80%. |
 | **Sổ tay ôn tập** | Ý chính, quy tắc – mô hình, cạm bẫy & hiểu nhầm thường gặp, thuật ngữ (có tìm kiếm) cho 7 chương theo đề cương; link mở slide PDF gốc, đề cương SP1035 và bảng CĐR. |

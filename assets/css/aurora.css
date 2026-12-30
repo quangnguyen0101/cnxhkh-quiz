@@ -1563,3 +1563,92 @@ h1, h2, h3, h4, .brand-text strong, .page-title, .section-title, .hero h1, .resu
   .super-timer.is-fast .super-timer-icon,
   .super-timer.is-slow .super-timer-clock { animation: none; }
 }
+
+/* ==========================================================================
+   Ôn lại câu đã làm: đọc lại câu đúng / sai, đáp án & giải thích
+   ========================================================================== */
+.review-head-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+a.btn { text-decoration: none; }
+.progress-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.review-bank-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.review-bank-head .page-title { margin-bottom: 8px; }
+.review-bank-stats { margin-top: 0; }
+.stat-value.rb-good { color: var(--good); }
+.stat-value.rb-bad { color: var(--bad); }
+.stat-card-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+}
+.stat-card-action .stat-label { margin-top: 0; }
+.stat-card-action .stat-hint { margin-top: 0; }
+.stat-card-action .stat-label,
+.stat-card-action .stat-hint,
+.stat-card-action .btn { position: relative; z-index: 1; }
+.review-bank-panel {
+  padding: 18px 18px 20px;
+  border-radius: 22px;
+  margin-top: 16px;
+}
+.review-bank-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.review-bank-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: 1 1 340px;
+}
+.review-bank-tools .input {
+  min-height: 38px;
+  padding: 7px 11px;
+  font-size: 0.86rem;
+}
+.review-bank-tools select.input { flex: 0 1 190px; max-width: 210px; }
+.review-bank-tools input.input { flex: 1 1 180px; min-width: 140px; max-width: 300px; }
+.review-count { margin: 0 2px 10px; font-size: 0.82rem; color: var(--ink-3); }
+.review-count strong { color: var(--ink-2); }
+.review-more { display: flex; justify-content: center; margin-top: 14px; }
+.review-empty {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  text-align: center;
+  padding: 28px 12px 18px;
+}
+.review-empty p { margin: 0; max-width: 520px; }
+.bank-last.is-good { color: var(--good); font-weight: 750; }
+.bank-last.is-bad { color: var(--bad); font-weight: 750; }
+.review-bank .bank-item .review-summary-text { font-weight: 600; }
+.review-bank .bank-item[open] { border-color: rgba(91, 75, 245, 0.35); }
+
+@media (max-width: 760px) {
+  .review-bank-toolbar { align-items: stretch; }
+  .review-bank-tools { justify-content: flex-start; flex-basis: 100%; }
+  .review-bank-tools select.input,
+  .review-bank-tools input.input { flex: 1 1 150px; max-width: none; }
+  .review-head-tools { justify-content: flex-start; }
+  .review-bank-head .btn { align-self: flex-start; }
+}

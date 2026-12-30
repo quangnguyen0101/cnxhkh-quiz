@@ -15,7 +15,7 @@
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const DIFF_LABELS = { easy: 'Dễ', medium: 'Trung bình', hard: 'Khó' };
   const MODE_LABELS = { practice: 'Luyện tập', exam: 'Thi thử' };
-  const ROUTES = ['home', 'practice', 'exam', 'quiz', 'result', 'handbook', 'map', 'progress'];
+  const ROUTES = ['home', 'practice', 'exam', 'quiz', 'result', 'handbook', 'map', 'progress', 'review'];
   const SOURCE_LABELS = {
     all: 'Tất cả câu hỏi',
     unmastered: 'Câu chưa nắm',
@@ -149,6 +149,12 @@
   let mapView = { scale: 1, x: 0, y: 0 };
   let mapDrag = null;
   let suppressMapClick = false;
+  // Ôn lại câu đã làm
+  const REVIEW_PAGE_SIZE = 30;
+  let reviewFilter = 'all';
+  let reviewChapter = 'all';
+  let reviewQuery = '';
+  let reviewLimit = REVIEW_PAGE_SIZE;
 
   // ---------------------------------------------------------------------------
   // Lưu trữ cục bộ
@@ -713,13 +719,16 @@
     };
   }
 
-  function recordAnswer(qid, correct) {
+  function recordAnswer(qid, correct, selected) {
     const prev = progressOf(qid) || { seen: 0, correct: 0, wrong: 0, last: null, lastAt: null };
     prev.seen += 1;
     if (correct) prev.correct += 1;
     else prev.wrong += 1;
     prev.last = correct ? 'correct' : 'wrong';
     prev.lastAt = new Date().toISOString();
+    prev.lastSelected = Array.isArray(selected) && selected.length
+      ? Array.from(new Set(selected)).sort((a, b) => a - b)
+      : null;
     store.progress[qid] = prev;
     saveStore();
   }
@@ -782,7 +791,8 @@
       const nav = a.dataset.nav;
       const active = nav === route
         || (route === 'quiz' && session && nav === session.mode)
-        || (route === 'result' && lastResult && nav === lastResult.mode);
+        || (route === 'result' && lastResult && nav === lastResult.mode)
+        || (route === 'review' && nav === 'progress');
       a.classList.toggle('is-active', !!active);
       if (active) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -797,6 +807,7 @@
       case 'handbook': renderHandbook(); break;
       case 'map': renderMap(); break;
       case 'progress': renderProgress(); break;
+      case 'review': renderReview(); break;
       default: renderHome();
     }
     try { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); } catch (err) { window.scrollTo(0, 0); }
@@ -1133,6 +1144,10 @@
               </div>
             </div>
             <div class="quick-grid">
+              <button type="button" class="quick-card" data-action="go" data-route="review">
+                <span><strong>Đọc lại câu đã làm</strong><small>${stats.answered ? 'Xem lại câu đúng / sai, đáp án đúng và giải thích' : 'Làm vài câu rồi quay lại đây để đọc lại nhé'}</small></span>
+                <span class="quick-count">${stats.answered}</span>
+              </button>
               <button type="button" class="quick-card" data-action="quick-wrong" ${stats.wrongLast ? '' : 'disabled'}>
                 <span><strong>Ôn câu làm sai</strong><small>${stats.wrongLast ? 'Làm lại các câu trả lời sai ở lần gần nhất' : 'Chưa có câu nào sai — hãy luyện một bộ trước nhé'}</small></span>
                 <span class="quick-count">${stats.wrongLast}</span>
@@ -1768,7 +1783,7 @@
       }
       playSound('wrong');
     }
-    recordAnswer(q.id, correct);
+    recordAnswer(q.id, correct, selected);
     saveSession();
   }
 
@@ -2922,7 +2937,10 @@
             <h2 class="section-title" style="font-size:1.5rem">Xem lại bài làm</h2>
             <p class="section-sub" style="margin-top:4px">Nhấn vào từng câu để mở/đóng phần giải thích. Câu sai được mở sẵn.</p>
           </div>
-          <div class="filter-row" role="group" aria-label="Lọc câu hỏi xem lại">${filterChips}</div>
+          <div class="review-head-tools">
+            <div class="filter-row" role="group" aria-label="Lọc câu hỏi xem lại">${filterChips}</div>
+            <a class="btn btn-ghost btn-sm" href="#/review">📖 Mở trang câu đã làm</a>
+          </div>
         </div>
         <div class="review-list">${reviewHtml}</div>
       </div>`;
@@ -3384,6 +3402,233 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Ôn lại câu đã làm (đọc lại câu đúng / sai, đáp án & giải thích)
+  // ---------------------------------------------------------------------------
+  function reviewBankItemHtml(q, p, number) {
+    const ch = chapterById(q.chapter);
+    const correctSet = new Set(correctIndices(q));
+    const lastSelected = Array.isArray(p.lastSelected) ? p.lastSelected : [];
+    const selectedSet = new Set(lastSelected);
+    const isCorrect = p.last === 'correct';
+    const statusCls = isCorrect ? 'st-good' : 'st-bad';
+    const statusIcon = isCorrect ? '✓' : '✕';
+    const statusText = isCorrect ? 'Đúng' : 'Sai';
+    const hasChoice = lastSelected.length > 0;
+    const chosenText = hasChoice ? lettersOf(lastSelected) : '';
+    const optionsHtml = q.options.map((text, i) => {
+      const isAns = correctSet.has(i);
+      const isChosen = selectedSet.has(i);
+      let cls = 'review-opt';
+      let note = '';
+      if (isAns) {
+        cls += ' is-correct';
+        note = isChosen ? 'Bạn chọn · Đúng' : 'Đáp án đúng';
+      } else if (isChosen) {
+        cls += ' is-wrong';
+        note = 'Bạn chọn';
+      }
+      return `<div class="${cls}"><b>${LETTERS[i]}.</b><span>${esc(text)}</span>${note ? `<span class="review-opt-note">${note}</span>` : ''}</div>`;
+    }).join('');
+    const seen = Number(p.seen) || 0;
+    const corr = Number(p.correct) || 0;
+    const wr = Number(p.wrong) || 0;
+    return `<details class="review-item bank-item">
+      <summary class="review-summary">
+        <span class="review-status ${statusCls}" aria-hidden="true">${statusIcon}</span>
+        <span class="review-summary-text">Câu ${number} · ${esc(q.prompt)}<small>${esc(ch ? chapterTag(ch) : `Chương ${q.chapter}`)} · ${esc(q.topic)} · <span class="bank-last ${isCorrect ? 'is-good' : 'is-bad'}">Lần gần nhất: ${statusText}</span>${hasChoice ? ` · Bạn chọn: ${chosenText}` : ''} · ${seen} lần làm (${corr} đúng · ${wr} sai)${p.lastAt ? ` · ${esc(formatDateTime(p.lastAt))}` : ''}</small></span>
+        <span class="review-chevron">${ICONS.chevron}</span>
+      </summary>
+      <div class="review-body">
+        <p class="review-prompt">${esc(q.prompt)}</p>
+        <div class="review-options">${optionsHtml}</div>
+        <p class="review-answer-line">Đáp án đúng: ${esc(formatCorrectAnswer(q))}</p>
+        <p class="review-explain"><strong>Giải thích:</strong> ${esc(q.explanation)}</p>
+        <p class="review-source">Nguồn: ${esc(q.sourceRef || BANK_SOURCE_LABELS[q.source] || 'Biên soạn')}</p>
+      </div>
+    </details>`;
+  }
+
+  function reviewData() {
+    const done = DATA.questions
+      .map((q) => ({ q, p: progressOf(q.id) }))
+      .filter((x) => x.p && x.p.last)
+      .sort((a, b) => String(b.p.lastAt || '').localeCompare(String(a.p.lastAt || '')));
+    const counts = {
+      all: done.length,
+      correct: done.filter((x) => x.p.last === 'correct').length,
+      wrong: done.filter((x) => x.p.last === 'wrong').length,
+    };
+    const needle = reviewQuery.trim() ? normalizeText(reviewQuery.trim()) : '';
+    const filtered = done.filter((x) => {
+      if (reviewFilter === 'correct' && x.p.last !== 'correct') return false;
+      if (reviewFilter === 'wrong' && x.p.last !== 'wrong') return false;
+      if (reviewChapter !== 'all' && x.q.chapter !== Number(reviewChapter)) return false;
+      if (needle) {
+        const hay = normalizeText([x.q.prompt, x.q.topic, x.q.explanation, ...(x.q.options || [])].join(' '));
+        if (!hay.includes(needle)) return false;
+      }
+      return true;
+    });
+    return { done, counts, filtered };
+  }
+
+  function reviewResultsHtml() {
+    const data = reviewData();
+    if (!data.done.length) {
+      return `<div class="empty-state review-empty">
+        <p>Bạn chưa làm câu nào nên chưa có gì để đọc lại. Hãy luyện một bộ ngắn hoặc thi thử trước nhé.</p>
+        <div class="result-actions" style="justify-content:center;margin-top:4px">
+          <a class="btn btn-primary" href="#/practice">Luyện theo chương</a>
+          <a class="btn btn-ghost" href="#/exam">Thi thử</a>
+        </div>
+      </div>`;
+    }
+    if (!data.filtered.length) {
+      return '<p class="empty-state">Không có câu nào khớp bộ lọc hiện tại. Thử đổi chương hoặc xoá từ khoá tìm kiếm.</p>';
+    }
+    const shown = data.filtered.slice(0, reviewLimit);
+    const remaining = data.filtered.length - shown.length;
+    const scopeNote = data.filtered.length !== data.done.length
+      ? ` (trong tổng ${data.done.length} câu đã làm)`
+      : '';
+    return `<p class="review-count">Đang hiển thị <strong>${shown.length}</strong> / ${data.filtered.length} câu${scopeNote} · mới làm gần nhất xếp trước.</p>
+      <div class="review-list">${shown.map((x, i) => reviewBankItemHtml(x.q, x.p, i + 1)).join('')}</div>
+      ${remaining > 0 ? `<div class="review-more"><button type="button" class="btn btn-ghost" data-action="review-more">Xem thêm ${Math.min(REVIEW_PAGE_SIZE, remaining)} câu (còn ${remaining})</button></div>` : ''}`;
+  }
+
+  function updateReviewResults() {
+    const box = $('#review-results');
+    if (!box) return;
+    box.innerHTML = reviewResultsHtml();
+    const toggle = $('#review-toggle-all');
+    if (toggle) toggle.textContent = 'Mở tất cả';
+  }
+
+  function renderReview() {
+    const view = $('#view-review');
+    if (!view) return;
+    if (reviewChapter !== 'all' && !DATA.available.some((c) => c.id === Number(reviewChapter))) reviewChapter = 'all';
+    if (!['all', 'correct', 'wrong'].includes(reviewFilter)) reviewFilter = 'all';
+    const data = reviewData();
+    const doneCount = data.counts.all;
+    const filterDefs = [
+      { key: 'all', label: `Tất cả đã làm (${data.counts.all})` },
+      { key: 'wrong', label: `Sai gần nhất (${data.counts.wrong})` },
+      { key: 'correct', label: `Đúng gần nhất (${data.counts.correct})` },
+    ];
+    const chipsHtml = filterDefs.map((f) => `<button type="button" class="chip${reviewFilter === f.key ? ' is-active' : ''}" data-review-filter="${f.key}" aria-pressed="${reviewFilter === f.key}">${esc(f.label)}</button>`).join('');
+    const chapterOptions = ['<option value="all">Tất cả chương</option>']
+      .concat(DATA.available.map((ch) => `<option value="${ch.id}">${esc(chapterTag(ch))}</option>`))
+      .join('');
+    view.innerHTML = `
+      <div class="view-inner review-bank">
+        <header class="page-head">
+          <div class="review-bank-head">
+            <div>
+              <p class="eyebrow">Ôn tập cá nhân</p>
+              <h1 id="review-title" class="page-title">Câu đã làm</h1>
+              <p class="page-lead">Đọc lại mọi câu bạn từng làm — câu đúng để củng cố, câu sai để nhớ đáp án đúng và giải thích. Trạng thái tính theo lần làm gần nhất.</p>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="#/progress">← Về Tiến độ</a>
+          </div>
+        </header>
+
+        <section class="stats-strip review-bank-stats" style="margin-top:0" aria-label="Tóm tắt câu đã làm">
+          <div class="stat-card">
+            <div class="stat-value">${doneCount}<small>/${DATA.totalQuestions}</small></div>
+            <div class="stat-label">Câu đã làm</div>
+            <div class="stat-hint">Số câu khác nhau bạn từng trả lời</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value rb-good">${data.counts.correct}</div>
+            <div class="stat-label">Đúng gần nhất</div>
+            <div class="stat-hint">Sẵn sàng đọc lại cho chắc</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value rb-bad">${data.counts.wrong}</div>
+            <div class="stat-label">Sai gần nhất</div>
+            <div class="stat-hint">Nên đọc giải thích trước</div>
+          </div>
+          <div class="stat-card stat-card-action">
+            <div class="stat-label">Luyện lại</div>
+            <button type="button" class="btn btn-primary btn-sm" data-action="review-practice-wrong" ${data.counts.wrong ? '' : 'disabled'}>Luyện câu sai (${data.counts.wrong})</button>
+            <div class="stat-hint">${data.counts.wrong ? 'Làm lại toàn bộ câu sai gần nhất' : 'Chưa có câu sai — tuyệt vời!'}</div>
+          </div>
+        </section>
+
+        <section class="panel review-bank-panel">
+          <div class="review-bank-toolbar">
+            <div class="filter-row" role="group" aria-label="Lọc theo kết quả gần nhất">${chipsHtml}</div>
+            <div class="review-bank-tools">
+              <select id="review-chapter" class="input" aria-label="Lọc theo chương">${chapterOptions}</select>
+              <input id="review-search" class="input" type="search" placeholder="Tìm trong câu đã làm…" value="${esc(reviewQuery)}" autocomplete="off" aria-label="Tìm câu đã làm">
+              <button type="button" class="btn btn-ghost btn-sm" data-action="review-toggle-all" id="review-toggle-all">Mở tất cả</button>
+            </div>
+          </div>
+          <div id="review-results">${reviewResultsHtml()}</div>
+        </section>
+
+        <p class="setup-note">Mẹo: bấm vào từng câu để mở đáp án đúng, lựa chọn lần gần nhất và giải thích. Muốn lưu câu để xem riêng, hãy bấm ★ khi đang làm bài — câu đánh dấu có trong trang Tiến độ.</p>
+      </div>`;
+    const sel = $('#review-chapter');
+    if (sel) sel.value = String(reviewChapter);
+  }
+
+  function bindReviewEvents() {
+    const view = $('#view-review');
+    if (!view) return;
+    view.addEventListener('click', (e) => {
+      const filterBtn = e.target.closest('[data-review-filter]');
+      if (filterBtn) {
+        reviewFilter = filterBtn.dataset.reviewFilter;
+        reviewLimit = REVIEW_PAGE_SIZE;
+        view.querySelectorAll('[data-review-filter]').forEach((b) => {
+          const on = b.dataset.reviewFilter === reviewFilter;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        updateReviewResults();
+        return;
+      }
+      const btn = e.target.closest('[data-action]');
+      if (!btn || btn.disabled) return;
+      const action = btn.dataset.action;
+      if (action === 'review-more') {
+        reviewLimit += REVIEW_PAGE_SIZE;
+        const box = $('#review-results');
+        if (box) {
+          box.innerHTML = reviewResultsHtml();
+          const toggle = $('#review-toggle-all');
+          if (toggle) toggle.textContent = 'Mở tất cả';
+        }
+      } else if (action === 'review-toggle-all') {
+        const items = Array.from(view.querySelectorAll('.bank-item'));
+        if (!items.length) return;
+        const anyClosed = items.some((d) => !d.open);
+        items.forEach((d) => { d.open = anyClosed; });
+        btn.textContent = anyClosed ? 'Thu gọn tất cả' : 'Mở tất cả';
+      } else if (action === 'review-practice-wrong') {
+        const pool = DATA.questions.filter((q) => progressOf(q.id)?.last === 'wrong');
+        quickPracticeFromPool(pool, 'wrong');
+      }
+    });
+    view.addEventListener('change', (e) => {
+      if (e.target && e.target.id === 'review-chapter') {
+        reviewChapter = e.target.value;
+        reviewLimit = REVIEW_PAGE_SIZE;
+        updateReviewResults();
+      }
+    });
+    view.addEventListener('input', (e) => {
+      if (e.target && e.target.id === 'review-search') {
+        reviewQuery = e.target.value;
+        reviewLimit = REVIEW_PAGE_SIZE;
+        updateReviewResults();
+      }
+    });
+  }
+
+  // ---------------------------------------------------------------------------
   // Tiến độ
   // ---------------------------------------------------------------------------
   function renderProgress() {
@@ -3442,6 +3687,9 @@
           <p class="eyebrow">Tiến độ học tập</p>
           <h1 id="progress-title" class="page-title">Bạn đang tiến bộ đến đâu?</h1>
           <p class="page-lead">Toàn bộ số liệu bên dưới được lưu cục bộ trên trình duyệt này — không gửi đi đâu cả. Dùng nút “Xóa dữ liệu học tập” ở cuối trang nếu muốn bắt đầu lại từ đầu.</p>
+          <div class="progress-actions">
+            <a class="btn btn-primary" href="#/review">📖 Đọc lại câu đã làm (${stats.answered})</a>
+          </div>
         </header>
 
         <section class="stats-strip" style="margin-top:0" aria-label="Tổng quan tiến độ">
@@ -3598,6 +3846,7 @@
     bindHandbookEvents();
     bindMapEvents();
     bindProgressEvents();
+    bindReviewEvents();
     bindKeyboard();
 
     $('#view-home').addEventListener('click', (e) => {
