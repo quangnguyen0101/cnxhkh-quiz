@@ -51,7 +51,7 @@ Web quiz tĩnh giúp ôn tập môn **Chủ nghĩa xã hội khoa học** (SP103
 | 🛡️ **Streak Saver (Bảo vệ chuỗi)** | Tự động kích hoạt: nếu bạn trả lời sai 1 câu, chuỗi 🔥 được giữ nguyên thay vì về 0. |
 | ❄️ **Time Freeze (Đóng băng thời gian)** | Cộng thêm **30 giây** vào đồng hồ đếm ngược (chỉ xuất hiện khi làm bài có giới hạn giờ). |
 | 🧽 **Eraser (Tẩy đáp án sai)** | Tự động loại bỏ 1 phương án sai của câu hiện tại. |
-| 🚀 **Supersonic (Siêu thanh)** | Trả lời đúng trong 10 giây đầu: **+50 điểm**; dưới 5 giây: **+100 điểm** tốc độ. |
+| 🚀 **Supersonic (Siêu thanh)** | **Nạp trước cho câu chưa xem kế tiếp** (không dùng được cho câu đang nhìn thấy). Khi câu đó hiện ra, đồng hồ **10 giây** trên thẻ câu hỏi bắt đầu chạy: trả lời đúng trong **5 giây đầu +100 điểm**; trong **10 giây +50 điểm** tốc độ. Hết 10 giây thì không còn thưởng tốc độ. |
 
 - **Cứu trợ (Redemption Question):** ở màn hình kết quả, chọn tối đa 5 câu sai/bỏ trống để làm lại. Mỗi câu đúng: **+50 điểm** (cộng vào điểm trò chơi) và **+50% tỷ lệ ước tính** của câu đó (ví dụ bài 20 câu: mỗi câu cứu trợ đúng +2,5% → làm tròn), giúp cải thiện **xếp hạng** (S+ ≥ 95%, S ≥ 90%, A ≥ 80%, B ≥ 70%, C ≥ 60%, D ≥ 50%, F < 50%). Điểm cứu trợ là điểm luyện tập, không thay đổi kết quả chính thức của lượt làm gốc.
 - **Xem lại (Review):** toàn bộ câu hỏi, đáp án đã chọn/đáp án đúng, giải thích và nguồn câu được hiển thị sau khi nộp bài.

@@ -73,7 +73,7 @@
     },
     supersonic: {
       key: 'supersonic', name: 'Supersonic', label: 'Siêu thanh',
-      desc: 'Trả lời đúng trong 10 giây đầu: +50 điểm; dưới 5 giây: +100 điểm.',
+      desc: 'Nạp cho câu chưa xem kế tiếp: trả lời đúng trong 5 giây đầu +100 điểm; trong 10 giây +50 điểm tốc độ.',
       icon: '🚀', kind: 'buff',
     },
   };
@@ -84,6 +84,10 @@
   const STREAK_FALLBACK_POINTS = 50;
   const POWERPLAY_BONUS = 150;
   const FREEZE_BONUS_SEC = 30;
+  const SUPERSONIC_WINDOW_SEC = 10;
+  const SUPERSONIC_FAST_SEC = 5;
+  const SUPERSONIC_WINDOW_MS = SUPERSONIC_WINDOW_SEC * 1000;
+  const SUPERSONIC_FAST_MS = SUPERSONIC_FAST_SEC * 1000;
   const REDEMPTION_POINTS = 50;
   const RANK_TABLE = [
     { min: 95, code: 'S+', label: 'Huyền thoại', tone: 'rank-legend' },
@@ -361,6 +365,7 @@
     if (!Array.isArray(e.selected)) e.selected = [];
     if (!Array.isArray(e.eliminated)) e.eliminated = [];
     if (!e.buffs || typeof e.buffs !== 'object') e.buffs = {};
+    if (!e.buffAt || typeof e.buffAt !== 'object') e.buffAt = {};
     e.checked = !!e.checked;
     if (e.correct === undefined) e.correct = null;
     if (e.finalized === undefined) e.finalized = false;
@@ -387,6 +392,8 @@
     s.earnedPowerups = s.earnedPowerups && typeof s.earnedPowerups === 'object' ? s.earnedPowerups : {};
     if (!s.viewQid) { s.viewQid = s.qids[s.index] || s.qids[0]; s.viewAt = Date.now(); }
     if (!Number.isFinite(s.viewAt)) s.viewAt = Date.now();
+    s.superArmed = !!s.superArmed;
+    s.seen = s.seen && typeof s.seen === 'object' ? s.seen : {};
     return s;
   }
 
@@ -400,6 +407,11 @@
   function inventoryTotal(s = session) {
     if (!s) return 0;
     return POWERUP_ORDER.reduce((sum, key) => sum + (s.inventory?.[key] || 0), 0);
+  }
+
+  function hasUnseenQuestions(s = session) {
+    if (!s || !Array.isArray(s.qids)) return false;
+    return s.qids.some((id) => !s.seen || !s.seen[id]);
   }
 
   function rankFor(scorePct) {
@@ -1604,6 +1616,8 @@
       earnedPowerups: {},
       viewQid: qids[0] || null,
       viewAt: now,
+      seen: {},
+      superArmed: false,
       config: {
         chapters: cfg.chapters || [],
         source: cfg.source || 'all',
@@ -1725,11 +1739,14 @@
     if (correct) {
       const base = session.config.redemption ? REDEMPTION_POINTS : BASE_POINTS;
       let pts = base;
-      const elapsedMs = Math.max(0, (entry.answeredAt || Date.now()) - (entry.viewAt || session.viewAt || Date.now()));
-      const seconds = elapsedMs / 1000;
       if (entry.buffs && entry.buffs.supersonic) {
-        if (seconds <= 5) pts += base;
-        else if (seconds <= 10) pts += Math.round(base * 0.5);
+        const answeredAt = entry.answeredAt || Date.now();
+        const startedAt = entry.buffAt && Number.isFinite(entry.buffAt.supersonic)
+          ? entry.buffAt.supersonic
+          : (entry.viewAt || session.viewAt || answeredAt);
+        const seconds = Math.max(0, answeredAt - startedAt) / 1000;
+        if (seconds <= SUPERSONIC_FAST_SEC) pts += base;
+        else if (seconds <= SUPERSONIC_WINDOW_SEC) pts += Math.round(base * 0.5);
       }
       if (entry.buffs && entry.buffs.double) pts *= 2;
       entry.pointsAwarded = pts;
@@ -1801,22 +1818,43 @@
       renderQuiz();
       return;
     }
+    if (key === 'supersonic') {
+      if (session.superArmed) {
+        showToast('🚀 Supersonic đã nạp sẵn cho câu chưa xem tiếp theo rồi.');
+        return;
+      }
+      if (entry && entry.buffs && entry.buffs.supersonic && !finished) {
+        showToast('🚀 Supersonic đang bật cho câu này rồi.');
+        return;
+      }
+      if (!hasUnseenQuestions(session)) {
+        showToast('🚀 Không còn câu chưa xem nào để nạp Supersonic.');
+        return;
+      }
+      const superBase = session.config.redemption ? REDEMPTION_POINTS : BASE_POINTS;
+      session.inventory.supersonic -= 1;
+      markPowerupUsed('supersonic');
+      session.superArmed = true;
+      playSound('poweruse');
+      showToast(`🚀 Supersonic đã nạp! Câu chưa xem tiếp theo: 5 giây đầu +${superBase}, 10 giây +${Math.round(superBase * 0.5)} điểm tốc độ.`);
+      saveSession();
+      renderQuiz();
+      return;
+    }
     if (finished) {
       showToast('Câu này đã được chốt — không thể dùng vật phẩm nữa.');
       return;
     }
-    if (key === 'double' || key === 'supersonic') {
-      if (entry.buffs[key]) {
+    if (key === 'double') {
+      if (entry.buffs.double) {
         showToast('Hiệu ứng này đã bật cho câu hiện tại rồi.');
         return;
       }
-      session.inventory[key] -= 1;
-      markPowerupUsed(key);
-      entry.buffs[key] = true;
+      session.inventory.double -= 1;
+      markPowerupUsed('double');
+      entry.buffs.double = true;
       playSound('poweruse');
-      showToast(key === 'double'
-        ? '⚡ 2x: câu này sẽ được nhân đôi điểm nếu trả lời đúng!'
-        : '🚀 Supersonic: trả lời đúng trong 10 giây để cộng thêm điểm tốc độ!');
+      showToast('⚡ 2x: câu này sẽ được nhân đôi điểm nếu trả lời đúng!');
       saveSession();
       renderQuiz();
       return;
@@ -1855,33 +1893,61 @@
     }
   }
 
+  function updateSuperTimer() {
+    const el = document.getElementById('super-timer');
+    if (!el) return;
+    const endAt = Number(el.dataset.end);
+    if (!Number.isFinite(endAt)) return;
+    const remainMs = Math.max(0, endAt - Date.now());
+    const expired = remainMs <= 0;
+    const fast = !expired && remainMs >= SUPERSONIC_FAST_MS;
+    const fastBonus = el.dataset.fast || String(BASE_POINTS);
+    const slowBonus = el.dataset.slow || String(Math.round(BASE_POINTS * 0.5));
+    el.classList.toggle('is-fast', fast);
+    el.classList.toggle('is-slow', !expired && !fast);
+    el.classList.toggle('is-expired', expired);
+    const fill = el.querySelector('.super-timer-fill');
+    if (fill) fill.style.width = `${Math.max(0, Math.min(100, (remainMs / SUPERSONIC_WINDOW_MS) * 100))}%`;
+    const clock = el.querySelector('.super-timer-clock');
+    if (clock) clock.textContent = `${(remainMs / 1000).toFixed(1)}s`;
+    const bonus = el.querySelector('.super-timer-bonus');
+    if (bonus) bonus.textContent = expired ? 'Hết giờ tốc độ' : fast ? `+${fastBonus} điểm tốc độ` : `+${slowBonus} điểm tốc độ`;
+    el.setAttribute('aria-label', expired ? 'Supersonic: hết giờ tốc độ' : `Supersonic: còn ${(remainMs / 1000).toFixed(1)} giây, thưởng ${fast ? fastBonus : slowBonus} điểm tốc độ`);
+  }
+
   function startQuizTimer() {
     stopTimer();
-    if (!session || session.mode !== 'exam') return;
+    if (!session) return;
+    const hasSuper = !!document.getElementById('super-timer');
+    if (session.mode !== 'exam' && !hasSuper) return;
     const update = () => {
       if (!session || currentRoute !== 'quiz') return;
-      const el = document.getElementById('quiz-timer');
-      if (!el) return;
-      if (session.deadlineAt != null) {
-        const remaining = Math.max(0, Math.ceil((session.deadlineAt - Date.now()) / 1000));
-        const text = el.querySelector('.timer-text');
-        if (text) text.textContent = formatCountdown(remaining);
-        const fz = el.querySelector('.timer-freeze');
-        if (fz) fz.hidden = !(session.freezeAt && Date.now() - session.freezeAt < 9000);
-        el.classList.toggle('is-low', remaining <= 60);
-        if (session.lastTickSec !== remaining && remaining <= 10 && remaining > 0) {
-          session.lastTickSec = remaining;
-          playSound(remaining <= 3 ? 'tickUrgent' : 'tick');
+      if (session.mode === 'exam') {
+        const el = document.getElementById('quiz-timer');
+        if (el) {
+          if (session.deadlineAt != null) {
+            const remaining = Math.max(0, Math.ceil((session.deadlineAt - Date.now()) / 1000));
+            const text = el.querySelector('.timer-text');
+            if (text) text.textContent = formatCountdown(remaining);
+            const fz = el.querySelector('.timer-freeze');
+            if (fz) fz.hidden = !(session.freezeAt && Date.now() - session.freezeAt < 9000);
+            el.classList.toggle('is-low', remaining <= 60);
+            if (session.lastTickSec !== remaining && remaining <= 10 && remaining > 0) {
+              session.lastTickSec = remaining;
+              playSound(remaining <= 3 ? 'tickUrgent' : 'tick');
+            }
+            if (remaining <= 0) finishSession(true);
+          } else {
+            const elapsed = Math.max(0, Math.floor((Date.now() - session.startedAt) / 1000));
+            const text = el.querySelector('.timer-text');
+            if (text) text.textContent = formatCountdown(elapsed);
+          }
         }
-        if (remaining <= 0) finishSession(true);
-      } else {
-        const elapsed = Math.max(0, Math.floor((Date.now() - session.startedAt) / 1000));
-        const text = el.querySelector('.timer-text');
-        if (text) text.textContent = formatCountdown(elapsed);
       }
+      updateSuperTimer();
     };
     update();
-    if (session) timerId = setInterval(update, 500);
+    if (session) timerId = setInterval(update, hasSuper ? 100 : 500);
   }
 
   function renderQuiz() {
@@ -1893,11 +1959,27 @@
     const view = $('#view-quiz');
     const q = currentQuestion();
     const entry = getEntry(q.id);
-    if (session.viewQid !== q.id) {
+    const isNewQuestion = session.viewQid !== q.id;
+    if (isNewQuestion) {
       session.viewQid = q.id;
       session.viewAt = Date.now();
     }
     if (!entry.viewAt) entry.viewAt = session.viewAt;
+    if (!session.seen || typeof session.seen !== 'object') session.seen = {};
+    const superBase = session.config.redemption ? REDEMPTION_POINTS : BASE_POINTS;
+    const superFastBonus = superBase;
+    const superSlowBonus = Math.round(superBase * 0.5);
+    // Supersonic chỉ kích hoạt ở câu chưa từng xem
+    if (session.superArmed && isNewQuestion && !session.seen[q.id]) {
+      session.superArmed = false;
+      entry.buffs.supersonic = true;
+      if (!entry.buffAt || typeof entry.buffAt !== 'object') entry.buffAt = {};
+      entry.buffAt.supersonic = session.viewAt;
+      playSound('poweruse');
+      showToast(`🚀 Supersonic kích hoạt! Trả lời nhanh: 5 giây đầu +${superFastBonus}, trong 10 giây +${superSlowBonus} điểm tốc độ!`);
+    }
+    session.seen[q.id] = true;
+    const unseenLeft = hasUnseenQuestions(session);
     saveSession();
 
     const chapter = chapterById(q.chapter);
@@ -1950,9 +2032,30 @@
 
     const buffTags = [];
     if (entry.buffs && entry.buffs.double) buffTags.push('<span class="buff-tag buff-double">⚡ 2x điểm</span>');
-    if (entry.buffs && entry.buffs.supersonic) buffTags.push('<span class="buff-tag buff-super">🚀 Supersonic</span>');
+    if (entry.buffs && entry.buffs.supersonic) {
+      const supStart = entry.buffAt && Number.isFinite(entry.buffAt.supersonic) ? entry.buffAt.supersonic : entry.viewAt;
+      const supTime = entry.answeredAt && Number.isFinite(supStart) ? ` · ${(Math.max(0, entry.answeredAt - supStart) / 1000).toFixed(1)}s` : '';
+      buffTags.push(`<span class="buff-tag buff-super">🚀 Supersonic${supTime}</span>`);
+    }
+    if (session.superArmed) buffTags.push('<span class="buff-tag buff-super-armed">🚀 Supersonic đã nạp · chờ câu chưa xem tiếp theo</span>');
     if (entry.eliminated && entry.eliminated.length) buffTags.push(`<span class="buff-tag buff-elim">🧹 Đã loại ${entry.eliminated.length} đáp án</span>`);
     const buffHtml = buffTags.length ? `<div class="q-buffs">${buffTags.join('')}</div>` : '';
+
+    const superActiveNow = !!(entry.buffs && entry.buffs.supersonic) && !finished && !entry.answeredAt;
+    const superStartAt = entry.buffAt && Number.isFinite(entry.buffAt.supersonic) ? entry.buffAt.supersonic : (entry.viewAt || session.viewAt || Date.now());
+    const superTimerHtml = superActiveNow
+      ? `<div class="super-timer is-fast" id="super-timer" role="timer" aria-live="off" data-end="${superStartAt + SUPERSONIC_WINDOW_MS}" data-fast="${superFastBonus}" data-slow="${superSlowBonus}" title="Trả lời đúng trong 5 giây đầu: +${superFastBonus} điểm tốc độ; từ 5–10 giây: +${superSlowBonus} điểm.">
+          <span class="super-timer-icon" aria-hidden="true">🚀</span>
+          <div class="super-timer-main">
+            <div class="super-timer-top">
+              <span class="super-timer-title">Supersonic</span>
+              <span class="super-timer-bonus">+${superFastBonus} điểm tốc độ</span>
+              <span class="super-timer-clock">10.0s</span>
+            </div>
+            <div class="super-timer-track" aria-hidden="true"><span class="super-timer-fill" style="width:100%"></span><span class="super-timer-mark"></span></div>
+          </div>
+        </div>`
+      : '';
 
     // Thanh vật phẩm hỗ trợ
     const invTotal = inventoryTotal();
@@ -1963,10 +2066,26 @@
       let disabled = false;
       let active = false;
       let tip = `${def.label}: ${def.desc}`;
-      if (key === 'double' || key === 'supersonic') {
-        active = !!(entry.buffs && entry.buffs[key]);
+      if (key === 'double') {
+        active = !!(entry.buffs && entry.buffs.double);
         disabled = finished || active;
         if (active) tip = `${def.label} đang bật cho câu này.`;
+      } else if (key === 'supersonic') {
+        const activeThis = !!(entry.buffs && entry.buffs.supersonic) && !finished;
+        active = activeThis || !!session.superArmed;
+        if (session.superArmed) {
+          disabled = true;
+          tip = 'Supersonic đã nạp cho câu chưa xem tiếp theo.';
+        } else if (activeThis) {
+          disabled = true;
+          tip = 'Supersonic đang bật cho câu này — trả lời nhanh để nhận thưởng tốc độ!';
+        } else if (!unseenLeft) {
+          disabled = true;
+          tip = 'Không còn câu chưa xem nào để nạp Supersonic.';
+        } else {
+          disabled = false;
+          tip = `Nạp cho câu chưa xem tiếp theo: 5 giây đầu +${superFastBonus}, 10 giây +${superSlowBonus} điểm tốc độ.`;
+        }
       } else if (key === 'fifty' || key === 'eraser') {
         const wrongLeft = q.options.map((_, i) => i).filter((i) => !correctSet.has(i) && !eliminatedSet.has(i)).length;
         disabled = finished || wrongLeft < (key === 'fifty' ? 2 : 1);
@@ -2102,6 +2221,7 @@
               <span class="tag tag-${esc(q.difficulty)}">${DIFF_LABELS[q.difficulty] || q.difficulty}</span>
               ${isMulti ? '<span class="tag tag-multi">Chọn nhiều đáp án</span>' : ''}
             </div>
+            ${superTimerHtml}
             ${buffHtml}
             <h1 class="q-text" id="quiz-title">${esc(q.prompt)}</h1>
             <div class="options" role="${isMulti ? 'group' : 'radiogroup'}" aria-label="Các lựa chọn đáp án">

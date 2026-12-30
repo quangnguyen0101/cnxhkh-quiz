@@ -1405,3 +1405,145 @@ h1, h2, h3, h4, .brand-text strong, .page-title, .section-title, .hero h1, .resu
   /* 6 mục điều hướng vẫn vừa trên màn hình 320px */
   .main-nav a { padding: 7px 2px; font-size: 0.7rem; }
 }
+
+/* ==========================================================================
+   Supersonic: nạp trước cho câu chưa xem & bộ đếm 10 giây trên thẻ câu hỏi
+   ========================================================================== */
+.super-timer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 2px;
+  padding: 9px 12px;
+  border-radius: 15px;
+  border: 1px solid rgba(14, 165, 233, 0.32);
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.14), rgba(59, 130, 246, 0.08));
+  color: #0c4a6e;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, opacity 0.25s ease;
+}
+[data-theme="dark"] .super-timer {
+  color: #bae6fd;
+  border-color: rgba(125, 211, 252, 0.32);
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(59, 130, 246, 0.12));
+}
+.super-timer-icon { font-size: 1.2rem; line-height: 1; flex-shrink: 0; }
+.super-timer-main { flex: 1; min-width: 0; }
+.super-timer-top {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+.super-timer-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.86rem;
+  letter-spacing: -0.01em;
+}
+.super-timer-bonus {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.18);
+  color: #0369a1;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+[data-theme="dark"] .super-timer-bonus { background: rgba(125, 211, 252, 0.2); color: #7dd3fc; }
+.super-timer-clock {
+  margin-left: auto;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.02rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+.super-timer-track {
+  position: relative;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.16);
+  overflow: hidden;
+}
+.super-timer-fill {
+  display: block;
+  height: 100%;
+  width: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #38bdf8, #2563eb);
+  transition: width 0.12s linear;
+}
+.super-timer-mark {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--surface);
+  opacity: 0.9;
+}
+/* 5 giây đầu (còn ≥ 5s): thưởng tối đa +100 */
+.super-timer.is-fast .super-timer-icon { animation: superRocket 0.9s ease-in-out infinite; }
+@keyframes superRocket {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-2px) rotate(-6deg); }
+}
+/* Sau 5 giây đầu (còn < 5s): còn +50, cảnh báo màu cam */
+.super-timer.is-slow {
+  border-color: rgba(245, 158, 11, 0.42);
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(255, 107, 74, 0.1));
+  color: #7c2d12;
+}
+[data-theme="dark"] .super-timer.is-slow {
+  color: #fde68a;
+  border-color: rgba(251, 191, 36, 0.4);
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(255, 107, 74, 0.14));
+}
+.super-timer.is-slow .super-timer-track { background: rgba(245, 158, 11, 0.2); }
+.super-timer.is-slow .super-timer-fill { background: linear-gradient(90deg, #fbbf24, #f97316); }
+.super-timer.is-slow .super-timer-bonus { background: rgba(245, 158, 11, 0.22); color: #b45309; }
+[data-theme="dark"] .super-timer.is-slow .super-timer-bonus { color: #fcd34d; }
+.super-timer.is-slow .super-timer-clock { animation: superPulse 0.6s ease-in-out infinite; }
+@keyframes superPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}
+/* Hết 10 giây: không còn thưởng tốc độ */
+.super-timer.is-expired {
+  border-color: var(--line);
+  background: var(--surface-2);
+  color: var(--ink-3);
+  opacity: 0.9;
+}
+.super-timer.is-expired .super-timer-track { background: var(--surface-3); }
+.super-timer.is-expired .super-timer-fill { opacity: 0; }
+.super-timer.is-expired .super-timer-bonus { background: var(--surface-3); color: var(--ink-3); }
+.super-timer.is-expired .super-timer-icon { animation: none; filter: grayscale(1); }
+.super-timer.is-expired .super-timer-clock { animation: none; color: var(--ink-3); }
+
+.buff-super-armed {
+  background: rgba(14, 165, 233, 0.08);
+  color: #0369a1;
+  border: 1px dashed rgba(14, 165, 233, 0.5);
+}
+[data-theme="dark"] .buff-super-armed { color: #7dd3fc; border-color: rgba(125, 211, 252, 0.45); }
+.powerup-chip.pu-supersonic.is-active {
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  border-color: #7dd3fc;
+  color: #0c4a6e;
+  animation: none;
+  box-shadow: 0 8px 18px rgba(14, 165, 233, 0.35);
+}
+.powerup-chip.pu-supersonic.is-active .pu-count { background: #fff; color: #0369a1; }
+
+@media (max-width: 620px) {
+  .super-timer { padding: 8px 10px; gap: 8px; }
+  .super-timer-clock { font-size: 0.95rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .super-timer.is-fast .super-timer-icon,
+  .super-timer.is-slow .super-timer-clock { animation: none; }
+}
